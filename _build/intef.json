@@ -1094,7 +1094,7 @@
 {
 "c": "verde",
 "t": "Solo sin registro y sin datos personales",
-"p": 0
+"p": 82
 }
 ],
 "n": ""
@@ -1198,12 +1198,12 @@
 {
 "c": "verde",
 "t": "Sin registro, solo para jugar",
-"p": 66
+"p": 65
 },
 {
 "c": "rojo",
 "t": "No debería usarse. El docente, a título individual. El alumnado no",
-"p": 66
+"p": 65
 }
 ],
 "n": ""
@@ -1213,7 +1213,7 @@
 {
 "c": "verde",
 "t": "Sin registro",
-"p": 23
+"p": 22
 }
 ],
 "n": ""
@@ -1223,7 +1223,7 @@
 {
 "c": "amarillo",
 "t": "Requiere registro. El alumnado entra con enlace y código, sin registrarse",
-"p": 24
+"p": 23
 }
 ],
 "n": ""
@@ -1233,7 +1233,7 @@
 {
 "c": "amarillo",
 "t": "Requiere registro del docente",
-"p": 48
+"p": 47
 }
 ],
 "n": ""
@@ -1243,7 +1243,7 @@
 {
 "c": "amarillo",
 "t": "Requiere registro",
-"p": 68
+"p": 67
 }
 ],
 "n": ""
@@ -1253,7 +1253,7 @@
 {
 "c": "verde",
 "t": "Sin registro",
-"p": 62
+"p": 61
 }
 ],
 "n": ""
@@ -1263,7 +1263,7 @@
 {
 "c": "verde",
 "t": "Programa de escritorio, sin registro",
-"p": 61
+"p": 60
 }
 ],
 "n": ""
@@ -1273,7 +1273,7 @@
 {
 "c": "verde",
 "t": "Programa de escritorio, sin registro",
-"p": 87
+"p": 86
 }
 ],
 "n": ""
@@ -1283,7 +1283,7 @@
 {
 "c": "verde",
 "t": "Sin registro y sin aportar datos personales",
-"p": 142
+"p": 141
 }
 ],
 "n": ""
@@ -1293,12 +1293,12 @@
 {
 "c": "verde",
 "t": "Sin registro, solo para descargar partituras",
-"p": 187
+"p": 186
 },
 {
 "c": "rojo",
 "t": "No debería usarse. El docente, a título individual. El alumnado no",
-"p": 187
+"p": 186
 }
 ],
 "n": "El rojo es para el banco de música, que pide registro."
@@ -1308,7 +1308,7 @@
 {
 "c": "verde",
 "t": "Sin registro",
-"p": 194
+"p": 193
 }
 ],
 "n": "La guía lo recoge con su nombre anterior, «Repositorio de aplicaciones educativas»."
@@ -1322,7 +1322,7 @@
 {
 "c": "verde",
 "t": "Programa de escritorio, sin registro",
-"p": 61
+"p": 60
 }
 ],
 "n": ""
@@ -1332,7 +1332,7 @@
 {
 "c": "verde",
 "t": "Programa de escritorio, sin registro",
-"p": 43
+"p": 42
 }
 ],
 "n": ""
@@ -1342,7 +1342,7 @@
 {
 "c": "verde",
 "t": "Sin registro y sin aportar datos personales",
-"p": 197
+"p": 196
 }
 ],
 "n": ""
