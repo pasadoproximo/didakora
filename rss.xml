@@ -6,7 +6,16 @@
   <atom:link href="https://didakora.es/rss.xml" rel="self" type="application/rss+xml"/>
   <description>Noticias de educación digital para docentes: herramientas, IA, recomendaciones oficiales e ideas para clase.</description>
   <language>es-ES</language>
-  <lastBuildDate>Thu, 26 Nov 2026 00:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 01 Dec 2026 00:00:00 +0000</lastBuildDate>
+  <item>
+   <title>Hora del Código 2026: actividades para clase.</title>
+   <link>https://didakora.es/actualidad/hora-del-codigo-2026-actividades/</link>
+   <guid isPermaLink="true">https://didakora.es/actualidad/hora-del-codigo-2026-actividades/</guid>
+   <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+   <description>Este año la Hora del Código se celebra como Hora de la IA, del 7 al 11 de diciembre. Te contamos qué actividad elegir según tu clase y cómo montar la sesión.</description>
+   <author>jorgedelagui@gmail.com (Jorge Delgado Aguilera)</author>
+   <category>Calendario</category>
+  </item>
   <item>
    <title>10 creadores de tecnología educativa para seguir.</title>
    <link>https://didakora.es/actualidad/creadores-tecnologia-educativa/</link>

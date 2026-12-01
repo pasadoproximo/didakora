@@ -1,0 +1,180 @@
+{
+  "slug": "hora-del-codigo-2026-actividades",
+  "titulo": "Hora del Código 2026: actividades para clase.",
+  "fecha": "2026-12-01",
+  "numero": 12,
+  "etiqueta": "Calendario",
+  "entradilla": "Este año la Hora del Código se celebra como Hora de la IA, del 7 al 11 de diciembre. Te contamos qué actividad elegir según tu clase y cómo montar la sesión.",
+  "descripcion": "La Hora del Código 2026 llega como Hora de la IA del 7 al 11 de diciembre. Actividades gratis de una hora para clase, con o sin ordenador.",
+  "miniatura": {
+    "src": "img/miniatura.jpg"
+  },
+  "portada": {
+    "src": "img/portada.jpg",
+    "alt": "Una alumna sonríe mientras programa un robot en la pizarra digital del aula junto a un compañero",
+    "credito": "Foto: Alena Darmel · Licencia de Pexels, modificada",
+    "url_credito": "https://www.pexels.com/photo/two-kids-standing-by-an-interactive-board-7743253/"
+  },
+  "bloques": [
+    {
+      "tipo": "texto",
+      "etiqueta": "La novedad",
+      "titulo": "¿Cuándo es la Hora del Código 2026?",
+      "texto": "La Hora del Código de este año se hace como **Hora de la IA**, del 7 al 11 de diciembre de 2026. Son actividades gratuitas de una hora para todas las edades, desde Infantil. Algunas no necesitan ordenador.\n\nSi escribes hourofcode.com, ahora la web te lleva a hourofai.org. Detrás están CodeAI (el nuevo nombre de Code.org desde junio) y entidades como Minecraft Education, Google, LEGO Education, NASA o Microsoft, que firman sus propias actividades. La presentan como la evolución de la Hora del Código, que no desaparece. Las actividades de programación de siempre siguen en su propio apartado.\n\nNo hace falta saber de IA para dirigirla. Tampoco hay que hacerla esa semana, porque las actividades están disponibles todo el curso. En la web de CS Education Week, la semana de la informática con la que coincide, las fechas van del 7 al 13 de diciembre.",
+      "fuente": {
+        "nombre": "Hora de la IA · Guía para docentes",
+        "url": "https://hourofai.org/how-to"
+      }
+    },
+    {
+      "tipo": "texto",
+      "etiqueta": "Lo práctico",
+      "titulo": "¿Hace falta ordenador o cuenta?",
+      "texto": "No siempre. Hay actividades para ordenador, tablet o móvil y otras que se hacen sin ninguno. Si tienes pocos equipos, la guía para docentes propone trabajar por parejas. Así hablan de lo que hace la IA y de por qué lo hace.\n\nTodas son gratis para el alumnado y el profesorado. La mayoría no pide cuenta, que solo sirve para guardar el trabajo y seguir otro día. Mejor así, porque la guía de protección de datos del INTEF pone [Code.org](https://didakora.es/codeorg/) en verde solo si se usa sin registrarse.\n\nCada actividad dura alrededor de una hora y cabe en una clase de 45 a 60 minutos. Muchas están en varios idiomas y la web se puede poner en español de España.",
+      "fuente": {
+        "nombre": "CodeAI · La Hora de la IA",
+        "url": "https://code.org/en-US/hour-of-ai"
+      }
+    },
+    {
+      "tipo": "lista",
+      "etiqueta": "Qué elegir",
+      "titulo": "5 actividades según tu clase",
+      "intro": "Los cursos son los que indica cada actividad, pasados del sistema de Estados Unidos al nuestro.",
+      "items": [
+        {
+          "titulo": "Mix & Move with AI",
+          "texto": "Para empezar desde 1.º de Primaria. Cada estudiante diseña un bailarín, mezcla la música y monta una coreografía. La web la marca de 6 a 18 años.",
+          "url": "https://studio.code.org/s/mix-move-ai-2025/reset",
+          "ficha": null
+        },
+        {
+          "titulo": "Dance Party: AI Edition",
+          "texto": "De 3.º de Primaria a 2.º de ESO. Eligen tres emojis y la IA busca el fondo, los colores y los efectos que mejor les van comparando descripciones de texto. Da pie a preguntar cómo ha decidido.",
+          "url": "https://code.org/dance",
+          "ficha": null
+        },
+        {
+          "titulo": "AI for Oceans",
+          "texto": "De 3.º de Primaria a 2.º de Bachillerato. El alumnado entrena un modelo real de aprendizaje automático. Sirve para ver que la IA aprende de los ejemplos que le damos.",
+          "url": "https://code.org/oceans",
+          "ficha": null
+        },
+        {
+          "titulo": "Click It or Skip It!",
+          "texto": "De 3.º de Primaria a 2.º de Bachillerato, con una sola pantalla. Es de Common Sense Media. Son diez situaciones con textos, imágenes, vídeos o audios y la clase decide si fiarse o si es un timo. Se puede proyectar y no recoge el nombre del alumnado.",
+          "url": "https://www.commonsense.org/click-it-or-skip-it",
+          "ficha": null
+        },
+        {
+          "titulo": "Dance Party Unplugged",
+          "texto": "De 2.º de Primaria a 2.º de ESO, sin ningún dispositivo. Es de la Hora del Código, no de IA. El alumnado aprende a usar eventos para controlar acciones y coordinarlas entre sí.",
+          "url": "https://code.org/dance",
+          "ficha": null
+        }
+      ],
+      "fuente": {
+        "nombre": "CodeAI · La Hora de la IA",
+        "url": "https://code.org/en-US/hour-of-ai"
+      }
+    },
+    {
+      "tipo": "pasos",
+      "tono": "hielo",
+      "etiqueta": "Paso a paso",
+      "titulo": "Cómo montar la Hora del Código en 4 pasos",
+      "intro": "Una propuesta nuestra que vale para cualquier actividad de la lista.",
+      "pasos": [
+        {
+          "titulo": "Pruébala antes",
+          "texto": "Hazla tú entera y lee sus notas para el docente. Mira en qué idioma sale y quédate con una que no pida cuenta."
+        },
+        {
+          "titulo": "Empieza sin pantallas",
+          "texto": "Diez minutos para preguntar dónde ven IA en su día a día y qué creen que hace por dentro. Apunta sus ideas en la pizarra."
+        },
+        {
+          "titulo": "Por parejas",
+          "texto": "Una persona maneja y la otra cuenta en voz alta qué hace la IA y por qué. A mitad de la actividad se cambian."
+        },
+        {
+          "titulo": "Cierra con lo que les ha sorprendido",
+          "texto": "Cada pareja dice una cosa que no esperaba de cómo funciona la IA. Volved a las ideas de la pizarra y mirad cuáles se sostienen."
+        }
+      ],
+      "ejemplo": "En 4.º de Primaria, con Dance Party: AI Edition, una pareja elige un rayo, un corazón y una ola. Explican a la clase qué fondo ha puesto la IA y por qué creen que lo ha elegido. Después cambian un emoji y comprueban si aciertan."
+    },
+    {
+      "tipo": "lista",
+      "etiqueta": "Para seguir",
+      "titulo": "4 herramientas para seguir programando",
+      "intro": "No son actividades de la Hora de la IA. Son las que tenemos en Didákora para que la hora no se quede en una.",
+      "items": [
+        {
+          "titulo": "ScratchJr",
+          "texto": "Para Infantil (5 años) y el primer ciclo de Primaria. Programan historias y juegos uniendo bloques con dibujos, con una tablet por pareja y sin cuenta. Para estrenar Scratch Jr tienes lista la sesión [El camino a casa](https://didakora.es/sesion/el-camino-a-casa/).",
+          "url": null,
+          "ficha": "scratchjr"
+        },
+        {
+          "titulo": "Scratch",
+          "texto": "Para 1.º y 2.º de ESO. Juegos, animaciones e historias con bloques. La Scratch Foundation tiene en la Hora de la IA una actividad dentro del propio Scratch, con bloques que detectan la cara.",
+          "url": null,
+          "ficha": "scratch"
+        },
+        {
+          "titulo": "Snap!",
+          "texto": "Para 3.º y 4.º de ESO y Bachillerato. Bloques como en Scratch con ideas más avanzadas, como funciones y listas. Es el paso natural después de Scratch.",
+          "url": null,
+          "ficha": "snap"
+        },
+        {
+          "titulo": "MIT App Inventor",
+          "texto": "Para 3.º y 4.º de ESO y Bachillerato. Crean aplicaciones para el móvil con bloques. Con cuenta de Google propia, desde los 14 años en España. También se entra con un código, sin cuenta.",
+          "url": null,
+          "ficha": "appinventor"
+        }
+      ]
+    },
+    {
+      "tipo": "destacado",
+      "etiqueta": "Para empezar",
+      "titulo": "Todas las actividades en un mismo sitio",
+      "texto": "En hourofai.org están todas, en dos apartados. Uno es el de la Hora de la IA y otro el de la Hora del Código. Cada actividad trae sus notas para el docente.\n\nHay también carteles y diapositivas para la clase. Si quieres prepararte antes, CodeAI y Microsoft ofrecen un curso gratuito de 30 minutos para dirigir la sesión.",
+      "enlace": {
+        "url": "https://hourofai.org/activities",
+        "texto": "Ver las actividades"
+      }
+    }
+  ],
+  "fuentes": [
+    {
+      "nombre": "Hora de la IA · Portada (consultada el 01-12-2026)",
+      "url": "https://hourofai.org/"
+    },
+    {
+      "nombre": "Hora de la IA · Guía para docentes (consultada el 01-12-2026)",
+      "url": "https://hourofai.org/how-to"
+    },
+    {
+      "nombre": "Hora de la IA · Preguntas frecuentes (consultada el 01-12-2026)",
+      "url": "https://hourofai.org/faq"
+    },
+    {
+      "nombre": "CodeAI · La Hora de la IA (consultada el 01-12-2026)",
+      "url": "https://code.org/en-US/hour-of-ai"
+    },
+    {
+      "nombre": "CodeAI · Dance Party (consultada el 01-12-2026)",
+      "url": "https://code.org/dance"
+    },
+    {
+      "nombre": "Common Sense Media · Click It or Skip It! (consultada el 01-12-2026)",
+      "url": "https://www.commonsense.org/click-it-or-skip-it"
+    },
+    {
+      "nombre": "CS Education Week (consultada el 01-12-2026)",
+      "url": "https://csedweek.org/"
+    }
+  ]
+}
