@@ -159,6 +159,7 @@ Administrador web y Auditor. Actualidad (el blog): Hospitalero, Cronista, Redact
   lanza `claude -p "/boletin monasterio post <id>"` para cada uno (hasta 2 a la vez; publicar, por turnos). Las consultas se
   deciden hablando con los monjes o en la Gaceta. El catálogo (campana y Fray Ambrosio) sigue con una sesión a la vez.
 - `python _build/comprobar_enlaces.py` → comprueba las URL de `tools.js` (solo lee).
+- `python _build/comprobar_intef.py` → compara `_build/intef.json` con los datos abiertos de la «Guía de privacidad de herramientas educativas» de Juan José de Haro (guia-privacidad-edu.github.io): versión nueva, colores distintos o herramientas que el INTEF empieza a analizar (solo lee; en cada ciclo). El 1-12-2026 coincidían las 98 emparejadas. `/semaforo/` enlaza a esa web para las herramientas que no están en Didákora.
 
 Registros privados en `agentes/` (en `.gitignore`: solo en este equipo): `fuentes.md`, `estado.json`, `tareas.json`,
 `aprendizajes.md`, `ciclos/<fecha>/` y `mejoras/`. `git push` está bloqueado para Claude en `.claude/settings.json`,

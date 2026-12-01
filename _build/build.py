@@ -654,7 +654,7 @@ def pagina_semaforo():
     body = f"""
 <main class="pg">
  <div class="pg-h"><div class="pg-t">{crumbs([("Inicio", f"{B}/"), ("Semáforo de privacidad", "")])}<h1>Semáforo de privacidad</h1></div><p>Lo que dice la guía de protección de datos del INTEF sobre las herramientas de Didákora.</p></div>
- <div class="sem-p"><p>Los colores son de la <a href="{G["url"]}" target="_blank" rel="noopener">guía del INTEF</a> (versión {G["version"]}, junio de 2026), comprobada el 24 de noviembre de 2026. Es orientativa y no sustituye a tu centro: incluso en verde pide una evaluación previa y consultar a la Delegación de Protección de Datos.</p></div>
+ <div class="sem-p"><p>Los colores son de la <a href="{G["url"]}" target="_blank" rel="noopener">guía del INTEF</a> (versión {G["version"]}, junio de 2026), comprobada el 24 de noviembre de 2026. Es orientativa y no sustituye a tu centro: incluso en verde pide una evaluación previa y consultar a la Delegación de Protección de Datos.</p><p>Aquí están las herramientas de Didákora. Si buscas otra, la <a href="https://guia-privacidad-edu.github.io/" target="_blank" rel="noopener">Guía de privacidad de herramientas educativas</a> de Juan José de Haro permite consultar las 1.144 que recoge la guía del INTEF.</p></div>
  {sec}
 </main>"""
     write("semaforo/index.html", head("Semáforo de privacidad: guía del INTEF y herramientas · Didákora", "Qué color da la guía de protección de datos del INTEF a cada herramienta de Didákora y en qué condiciones se puede usar.", "/semaforo/") + body + foot())
