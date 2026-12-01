@@ -419,6 +419,10 @@ const TOOLS = [
     a:"Escucha cómo pronuncian una palabra hablantes nativos de cada idioma.",
     i:["Comprobar la pronunciación de una palabra","Comparar acentos de un mismo idioma","Preparar una lectura en voz alta"],
     c:"Toda la etapa", disp:"Uno por pareja o proyectado", cta:"No necesita" },
+  { id:"collatinus", rev:"2026-12-01", s:"aula", cat:"idiomas", st:"nueva", n:"Collatinus", url:"https://outils.biblissima.fr/en/collatinus-web/",
+    a:"Pega un texto en latín y obtiene el enunciado, el análisis y el significado de cada palabra.",
+    i:["Preparar la traducción de un fragmento con el vocabulario a mano","Comprobar el análisis morfológico hecho en el cuaderno","Declinar o conjugar una palabra para repasar"],
+    c:"4.º ESO y Bachillerato", disp:"Uno por alumno o pareja", cta:"No necesita", coste:"Gratuito y libre" },
   { id:"deepl", rev:"2026-11-23", s:"aula", cat:"idiomas", st:"nueva", n:"DeepL", url:"https://www.deepl.com/es/translator",
     a:"Traduce textos entre idiomas con IA y compara su versión con la propia.",
     i:["Comparar su traducción con la del traductor","Detectar errores en una traducción automática","Entender un texto difícil antes de trabajarlo"],
@@ -699,6 +703,7 @@ const TOOLS = [
 // herramienta, se pone la primera con un texto corto, como el de las destacadas; en q van 2 a 4 búsquedas típicas de un docente
 // (probar_buscador.js comprueba que salga entre las 5 primeras). Como mucho 12: se quita la última.
 const RECIENTES = [
+  { id:"collatinus", txt:"Analiza textos en latín palabra por palabra.", q:["analizar un texto en latín", "diccionario de latín", "declinar palabras latinas", "traducir latín"] },
   { id:"rubistar", txt:"Rúbricas con plantillas por áreas.", q:["rúbrica", "crear rúbricas", "plantillas de rúbricas"] },
   { id:"calibre", txt:"Convierte documentos a EPUB y organiza libros electrónicos.", q:["libros electrónicos", "convertir a epub", "epub"] },
   { id:"shotcut", txt:"Otro editor de vídeo libre, sin internet ni cuenta.", q:["editor de vídeo", "editar vídeo sin internet", "vídeo libre"] },
@@ -709,8 +714,7 @@ const RECIENTES = [
   { id:"kdenlive", txt:"Editor de vídeo libre, con títulos y subtítulos.", q:["editar vídeo", "editor de vídeo gratis", "montar vídeo", "subtítulos"] },
   { id:"gimp", txt:"Retoque de fotos con un programa libre.", q:["retocar fotos", "editar imágenes", "editar fotos"] },
   { id:"cerebriti", txt:"Juegos educativos de todas las materias, sin registro.", q:["juegos educativos", "mapa mudo", "jugar sin registrarse"] },
-  { id:"jeopardylabs", txt:"Un tablero de preguntas para jugar por equipos.", q:["jeopardy", "concurso por equipos", "tablero de preguntas"] },
-  { id:"quizlet", txt:"Tarjetas de repaso y juegos por equipos.", q:["tarjetas de estudio", "flashcards", "memorizar vocabulario"] }
+  { id:"jeopardylabs", txt:"Un tablero de preguntas para jugar por equipos.", q:["jeopardy", "concurso por equipos", "tablero de preguntas"] }
 ];
 
 const CHANGES = [
@@ -736,7 +740,7 @@ const AREAS = {
   ciencias: { n:"Ciencias y Matemáticas", ids:["geogebra","desmos","phet","gizmos","anatomy3d","vertebrados","stellarium","polypad","phyphox","falstad"] },
   tecno: { n:"Tecnología y Programación", ids:["tinkercad","wokwi","scratch","scratchjr","snap","blockly","codeorg","appinventor","thunkable","cospaces","coppelia","librecad","makecode","learningml","falstad"] },
   arte: { n:"Música y Arte", ids:["musescore","incredibox","musiclab","musictheory","suno","artsculture","visitas","europeana","sketchfab","academiaplay","learningmusic","krita","gimp","musopen"] },
-  idiomas: { n:"Idiomas", ids:["lekids","leteens","writeimprove","tv5monde","dwdeutsch","duolingo","forvo","deepl","dicta","gtranslate","apertium","languagetool","immersive"] },
+  idiomas: { n:"Idiomas", ids:["lekids","leteens","writeimprove","tv5monde","dwdeutsch","duolingo","forvo","collatinus","deepl","dicta","gtranslate","apertium","languagetool","immersive"] },
   ef: { n:"Educación Física", ids:["kinovea"] },
   econ: { n:"Economía", ids:["bolsa"] }
 };
