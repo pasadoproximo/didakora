@@ -258,6 +258,7 @@ Situaciones de aprendizaje, formación, imágenes y recursos abiertos.
 
 ## Actualidad
 
+- [Quizizz ahora es Wayground. Qué cambia en clase](https://didakora.es/actualidad/quizizz-ahora-es-wayground/): Quizizz ahora se llama Wayground y es la misma plataforma, con tu cuenta y tus clases. El plan inicial es gratis para cada docente y este curso trae novedades para corregir.
 - [Hora del Código 2026: actividades para clase](https://didakora.es/actualidad/hora-del-codigo-2026-actividades/): Este año la Hora del Código se celebra como Hora de la IA, del 7 al 11 de diciembre. Te contamos qué actividad elegir según tu clase y cómo montar la sesión.
 - [10 creadores de tecnología educativa para seguir](https://didakora.es/actualidad/creadores-tecnologia-educativa/): Docentes y proyectos que enseñan gratis, paso a paso, a usar herramientas digitales en el aula. Son de distintas etapas, materias y lenguas, elegidos con los mismos criterios que las fichas de Didákora.
 - [Kahoot! estrena modos sin dispositivos](https://didakora.es/actualidad/kahoot-modos-sin-dispositivos/): Con Kahoot! Unplugged basta la pantalla del aula para jugar. El alumnado habla, responde con tarjetas o gestos y el docente marca la respuesta.

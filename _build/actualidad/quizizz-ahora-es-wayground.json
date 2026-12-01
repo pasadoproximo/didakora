@@ -1,0 +1,126 @@
+{
+  "slug": "quizizz-ahora-es-wayground",
+  "titulo": "Quizizz ahora es Wayground. Qué cambia en clase.",
+  "fecha": "2026-12-01",
+  "numero": 13,
+  "etiqueta": "Herramientas",
+  "entradilla": "Quizizz ahora se llama Wayground y es la misma plataforma, con tu cuenta y tus clases. El plan inicial es gratis para cada docente y este curso trae novedades para corregir.",
+  "descripcion": "Quizizz ahora es Wayground. Qué cambia para el docente, qué incluye el plan gratis y qué novedades trae este curso para corregir.",
+  "miniatura": {
+    "src": "img/miniatura.jpg"
+  },
+  "portada": {
+    "src": "img/portada.jpg",
+    "alt": "Un móvil con la app de Quizizz en modo papel escanea las tarjetas con códigos que levanta el alumnado en clase",
+    "credito": "Foto: Fajarku19 · CC BY 4.0, modificada",
+    "url_credito": "https://commons.wikimedia.org/wiki/File:Quizizz_Paper_Mode.jpg"
+  },
+  "bloques": [
+    {
+      "tipo": "texto",
+      "etiqueta": "La novedad",
+      "titulo": "¿Quizizz y Wayground son lo mismo?",
+      "texto": "Sí. **Quizizz ahora se llama Wayground** y es la misma plataforma. Lo explica la propia empresa en su página de la vuelta al cole de este curso. El nombre nuevo quiere reflejar que ya hace mucho más que cuestionarios.\n\nSi ya tenías cuenta, no tienes que hacer nada. Tu cuenta, tu biblioteca y tus clases pasan tal cual. Entras como siempre, con tu cuenta de Google o de Microsoft.\n\nAsí que si buscas «Quizizz» y te sale Wayground, es lo mismo. En nuestra [ficha de Wayground](https://didakora.es/wayground/) tienes qué es, qué dispositivos pide y cómo trata los datos del alumnado.",
+      "fuente": {
+        "nombre": "Wayground · Back to School 2026",
+        "url": "https://wayground.com/home/back-to-school"
+      }
+    },
+    {
+      "tipo": "texto",
+      "tono": "hielo",
+      "etiqueta": "Los planes",
+      "titulo": "Qué es gratis en Wayground",
+      "texto": "El plan inicial, **Starter**, es gratis para cada docente. El de pago es para centros y distritos.\n\n**Starter (gratis).** Cuestionarios, presentaciones, lecturas, tarjetas de estudio, vídeos, IA generativa y más de 25 ayudas para el alumnado, como la lectura en voz alta.\n\n**School and District (de pago, para centros).** Añade todos los tipos de pregunta, la corrección completa con IA y rúbricas propias, paneles de administración y conexión con plataformas de aprendizaje.\n\nEs lo que indica su página a 1 de diciembre de 2026.",
+      "fuente": {
+        "nombre": "Wayground · Back to School 2026",
+        "url": "https://wayground.com/home/back-to-school"
+      }
+    },
+    {
+      "tipo": "lista",
+      "etiqueta": "Lo nuevo",
+      "titulo": "3 novedades de Wayground para corregir",
+      "items": [
+        {
+          "titulo": "La app Wayground Teacher",
+          "texto": "Escaneas con el móvil fichas u hojas de respuestas en papel. La app las corrige y te da un informe. Sirve para el examen de siempre, en papel, sin teclear resultados.",
+          "url": null,
+          "ficha": null
+        },
+        {
+          "titulo": "La extensión para Chrome",
+          "texto": "Corrige tareas con tus rúbricas y revisa si hay uso de IA o plagio sin salir de Google Docs o de Google Classroom. Sirve para los trabajos escritos que ya mandas por internet.",
+          "url": null,
+          "ficha": null
+        },
+        {
+          "titulo": "Un docente más en la clase, gratis",
+          "texto": "Añades a otro docente a una clase compartida y ve todas las notas y las ayudas, igual que tú. Sirve para la codocencia o para el profesorado de apoyo.",
+          "url": null,
+          "ficha": null
+        }
+      ],
+      "fuente": {
+        "nombre": "Wayground · Back to School 2026",
+        "url": "https://wayground.com/home/back-to-school"
+      }
+    },
+    {
+      "tipo": "texto",
+      "etiqueta": "En clase",
+      "titulo": "La IA corrige primero y tú decides",
+      "texto": "En las dos herramientas de corrección la IA hace la primera pasada. Las notas quedan como borrador y ninguna es definitiva hasta que la confirmas. Revísalas de verdad, sobre todo en las preguntas abiertas.\n\nAntes de escanear exámenes con nombres o de pasar trabajos por la extensión, consulta qué permite tu centro. Según su política de privacidad, el alumnado puede jugar sin crear cuenta. Además, sus proveedores de IA no entrenan sus modelos con esos datos y no hay publicidad de terceros.",
+      "fuente": {
+        "nombre": "Política de privacidad de Wayground",
+        "url": "https://wayground.com/privacy"
+      }
+    },
+    {
+      "tipo": "pasos",
+      "tono": "hielo",
+      "etiqueta": "Paso a paso",
+      "titulo": "Si venías de Quizizz, sigue en 3 pasos",
+      "intro": "Una propuesta nuestra para retomarlo donde lo dejaste, en cualquier materia.",
+      "pasos": [
+        {
+          "titulo": "Entra como siempre",
+          "texto": "Con tu cuenta de Google o de Microsoft. Tus cuestionarios y tus clases siguen ahí."
+        },
+        {
+          "titulo": "Configura las ayudas una vez",
+          "texto": "Elige a quién le activas la lectura en voz alta, la letra para dislexia, menos opciones de respuesta o más tiempo. Después se aplican solas en cada actividad."
+        },
+        {
+          "titulo": "Manda un repaso a su ritmo",
+          "texto": "Lánzalo en clase o como tarea. Cuando acaben, mira el informe por pregunta y vuelve a explicar la que más se ha fallado."
+        }
+      ],
+      "ejemplo": "En Geografía, un repaso antes del examen. Una alumna con dislexia lo hace con la letra adaptada y la lectura en voz alta sin que ese día tengas que tocar nada."
+    },
+    {
+      "tipo": "destacado",
+      "etiqueta": "Para seguir",
+      "titulo": "Si buscas otra forma de repasar",
+      "texto": "Wayground encaja cuando cada uno va a su ritmo, en clase o en casa. Si prefieres un concurso en directo con toda la clase, mira [Kahoot!](https://didakora.es/kahoot/). Si quieres las mismas preguntas con varios modos de juego, [Blooket](https://didakora.es/blooket/).\n\nPuedes ponerlas lado a lado en nuestro [comparador](https://didakora.es/comparar/?c=wayground,kahoot,blooket).",
+      "enlace": {
+        "url": "https://wayground.com/home/back-to-school",
+        "texto": "Ver las novedades de Wayground"
+      }
+    }
+  ],
+  "fuentes": [
+    {
+      "nombre": "Wayground · Back to School 2026 (consultada el 01-12-2026)",
+      "url": "https://wayground.com/home/back-to-school"
+    },
+    {
+      "nombre": "Wayground · Sobre nosotros (consultada el 01-12-2026)",
+      "url": "https://wayground.com/about"
+    },
+    {
+      "nombre": "Wayground · Política de privacidad, actualizada el 09-06-2026 (consultada el 01-12-2026)",
+      "url": "https://wayground.com/privacy"
+    }
+  ]
+}
