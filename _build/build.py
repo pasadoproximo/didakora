@@ -21,7 +21,7 @@ WEB = "https://didakora.es" if not B else SITE + B  # dirección pública de Did
 # Contador de visitas de Jorge (GoatCounter, sin cookies; el mismo que el portfolio). No cuenta en local.
 # Las visitas se apuntan como «didakora.es/ruta» para no mezclarse con las del portfolio, que tienen las mismas rutas («/»).
 GOATCOUNTER = '<script>window.goatcounter={path:function(p){return location.host+p}}</script><script data-goatcounter="https://pasadoproximo.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>'
-V = "131"  # versión de didakora.css / didakora.js
+V = "132"  # versión de didakora.css / didakora.js
 
 d = json.loads(subprocess.check_output(["node", "-e",
     "const s=require('fs').readFileSync(process.argv[1],'utf8');const d=new Function(s+';return {SECTIONS,TOOLS,CHANGES,RECIENTES:typeof RECIENTES==`undefined`?[]:RECIENTES}')();process.stdout.write(JSON.stringify(d))",
@@ -930,6 +930,15 @@ def desc_post(p):
     if len(d) <= 155: return d
     c = d[:155]; f = c.rfind(". ")
     return c[:f + 1] if f > 80 else c[:c.rfind(" ")].rstrip(",:") + "…"
+BOLETIN_URL = "https://didakora.beehiiv.com/subscribe"  # boletín semanal en beehiiv (1-12-2026): solo un enlace, la web no recoge datos
+def caja_boletin():
+    return f'''
+ <section class="bol" aria-labelledby="h-bol">
+  <div class="bol-tx"><span class="bol-et">Boletín</span><h2 id="h-bol">Lo nuevo de Didákora, cada semana en tu correo</h2>
+   <p>Los posts de la semana, las herramientas que entran en el catálogo y lo que cambia en las que ya usas. Un correo a la semana como mucho.</p></div>
+  <div class="bol-f"><a class="btn solid" href="{BOLETIN_URL}" target="_blank" rel="noopener">Suscribirme {ICO["arrow"]}</a>
+   <small>Te lleva a beehiiv, el servicio que envía el boletín. Te das de baja con un clic. <a href="{B}/privacidad/">Privacidad</a></small></div>
+ </section>'''
 def pagina_post(p, path):
     s = post_slug(p)
     fu = "".join(f'<li><a href="{esc(f["url"])}" rel="noopener" target="_blank">{esc(f["nombre"])}</a></li>' for f in p.get("fuentes", []))
@@ -945,6 +954,7 @@ def pagina_post(p, path):
  {compartir(bt_plano(p["titulo"]).rstrip("."), path)}
  <article class="pa">{"".join(seccion_post(x) for x in p["bloques"])}
   {f'<footer class="pa-fuentes"><h2>Fuentes</h2><ul>{fu}</ul></footer>' if fu else ""}</article>
+ {caja_boletin()}
  {f'<section class="sec" aria-labelledby="h-mas">{secth("", "Más actualidad", "", "h-mas")}<div class="pcg">{"".join(post_card(x) for x in otros)}</div></section>' if otros else ""}
  <p class="more"><a class="btn solid" href="{B}/actualidad/">Toda la actualidad {ICO["arrow"]}</a><a class="btn line" href="{B}/todas/">Ver las herramientas {ICO["arrow"]}</a></p>
 </main>'''
@@ -973,6 +983,7 @@ def actualidad():
  <div class="pg-h"><div class="pg-t">{crumbs([("Inicio", f"{B}/"), ("Actualidad", "")])}<h1>Actualidad</h1></div><p>Noticias de educación digital: herramientas, inteligencia artificial, lo que publican el Ministerio y la Junta de Andalucía e ideas para aprovecharlo en clase.</p></div>
  <h2 class="sr">Noticias</h2>
  <div class="pcg">{"".join(post_card(p) for p in reversed(POSTS))}</div>
+ {caja_boletin()}
 </main>'''
     write("actualidad/index.html", head("Actualidad · Didákora", ACT_DESC, "/actualidad/", "actualidad") + body + foot())
     rss()

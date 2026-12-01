@@ -93,6 +93,7 @@ La antigua dirección pasadoproximo.github.io/didakora/ redirige sola al dominio
   `/alternativas/` y `/alternativas/<id>/` (`ALTERNATIVAS`: «Mejor si…» de cada alternativa, que el comparador reutiliza en «Para decidir») y
   `/colecciones/` y `/colecciones/<slug>/` (`COLECCIONES`; «Aula sin dispositivos» recoge lo útil de Plan B, retirada el 24-11-2026). Entradas: tres tarjetas en la portada (`bloque_guias()`)
   y un botón junto a «Herramientas alternativas» de cada ficha. Cada «mejor si» sale de lo que ya dice la ficha: no añadir datos nuevos ahí.
+- **Boletín** (1-12-2026, decisión de Jorge): semanal en **beehiiv**, plan gratuito, `https://didakora.beehiiv.com` (remitente `didakora@mail.beehiiv.com`, doble confirmación, plantilla «Didákora semanal»). La web solo **enlaza** a `/subscribe` desde la caja `caja_boletin()` de `build.py` (al final de cada post y de `/actualidad/`): sin formularios ni código de terceros. Sin dirección postal de Jorge: beehiiv pone la suya en el pie. Tercera excepción a «sin servicios externos», recogida en la página de privacidad.
 - `/privacidad/` (texto en `_build/privacidad.html`): si cambian el contador, el alojamiento o lo que guarda «Mi caja», hay que cambiarla.
 - **Mi caja** (`/mi-caja/`, 24-11-2026): herramientas y sesiones guardadas en el navegador (`dk-caja`) y compartidas con `?h=…&s=…`; botón en fichas y sesiones (`boton_caja()`).
   Menú (Jorge, 24-11-2026): en ordenador, Herramientas · Elige tu sesión · Actualidad · Mi caja (con el número arriba a la derecha, sin icono) · Sobre mí.

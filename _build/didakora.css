@@ -635,3 +635,16 @@ a.tag:hover{background:var(--coral3)}
 @media (max-width:900px){.lg-t td{overflow-wrap:anywhere}}
 @media print{@page ficha{margin:11mm}body:not(:has(main.se)){page:ficha}body:not(:has(main.se)) .wrap{padding:0!important}.fa,.fu,.td,.faq details{break-inside:avoid}h2,h3{break-after:avoid}
  .se-a{grid-template-columns:auto minmax(0,1fr)!important}.se-a .se-h{margin:0!important}.se-a .se-h .sp-h{min-height:0!important}.se-b{display:none!important}}
+
+/* boletín (1-12-2026): caja navy con el círculo coral; el botón lleva a beehiiv */
+.bol{max-width:1120px;margin:34px auto 6px;padding:30px 34px;background:var(--navy);color:#fff;border-radius:28px;display:grid;grid-template-columns:1.15fr 1fr;gap:28px;align-items:center;position:relative;overflow:hidden}
+.bol:after{content:"";position:absolute;right:-46px;top:-46px;width:130px;height:130px;border-radius:50%;background:var(--coral)}
+.bol-et{display:inline-block;font:700 13px var(--f-body);letter-spacing:.06em;text-transform:uppercase;color:var(--navy);background:var(--sky);padding:4px 11px;border-radius:999px}
+.bol h2{font:800 clamp(24px,2.6vw,31px)/1.12 var(--f-disp);letter-spacing:-.02em;margin:12px 0 10px;color:#fff}
+.bol p{margin:0;color:var(--ice);font-size:17px;line-height:1.5}
+.bol-f{display:grid;gap:10px;justify-items:start;position:relative;z-index:1}
+.bol-f .btn.solid{background:var(--coral);color:var(--navy)}
+.bol-f .btn.solid:hover{background:var(--coral3)}
+.bol-f small{color:#B9C4E4;font-size:13.5px;line-height:1.45}.bol-f small a{color:#fff}
+.bol :focus-visible{outline-color:#fff}
+@media(max-width:760px){.bol{grid-template-columns:1fr;padding:26px 22px;margin:28px 16px 4px;border-radius:24px}.bol-f .btn{width:100%;justify-content:center}}
