@@ -924,6 +924,12 @@ def portada_post(p):
     mini = (p.get("miniatura") or {}).get("src")
     if h and mini: h = h.replace("<img ", f'<picture><source media="(max-width:640px)" srcset="{esc(mini)}"><img ', 1).replace('loading="lazy">', 'loading="lazy"></picture>', 1)
     return h
+def desc_post(p):
+    # la descripción para Google: la del Redactor si la hay; si no, la entradilla cortada en una frase o palabra entera
+    d = bt_plano(p.get("descripcion") or p["entradilla"]).strip()
+    if len(d) <= 155: return d
+    c = d[:155]; f = c.rfind(". ")
+    return c[:f + 1] if f > 80 else c[:c.rfind(" ")].rstrip(",:") + "…"
 def pagina_post(p, path):
     s = post_slug(p)
     fu = "".join(f'<li><a href="{esc(f["url"])}" rel="noopener" target="_blank">{esc(f["nombre"])}</a></li>' for f in p.get("fuentes", []))
@@ -944,11 +950,11 @@ def pagina_post(p, path):
 </main>'''
     # el texto de los posts va en Literata (letra de lectura en pantalla); los títulos, en la de la marca
     lectura = ''
-    art = {"@type": "BlogPosting", "headline": bt_plano(p["titulo"]).rstrip("."), "description": bt_plano(p["entradilla"])[:300], "url": f"{WEB}{path}",
+    art = {"@type": "BlogPosting", "headline": bt_plano(p["titulo"]).rstrip("."), "description": desc_post(p), "url": f"{WEB}{path}",
            "datePublished": p["fecha"][:10], "inLanguage": "es", "author": {"@id": PERSONA["@id"]}, "publisher": {"@id": PERSONA["@id"]}, "isPartOf": {"@id": SITIO["@id"]}}
     if (p.get("portada") or {}).get("src"): art["image"] = f'{WEB}{path}{p["portada"]["src"]}'
     mini_og = (p.get("miniatura") or {}).get("src")  # al compartir, la miniatura (16:9): la portada (21:9) se recorta en las redes
-    return head(f'{p["titulo"]} · Didákora', bt_plano(p["entradilla"])[:155], path, "actualidad", ld=[art, migas(("Inicio", "/"), ("Actualidad", "/actualidad/"), (bt_plano(p["titulo"]).rstrip("."), path))],
+    return head(f'{p["titulo"]} · Didákora', desc_post(p), path, "actualidad", ld=[art, migas(("Inicio", "/"), ("Actualidad", "/actualidad/"), (bt_plano(p["titulo"]).rstrip("."), path))],
                 img=f'{WEB}{path}{mini_og}' if mini_og else art.get("image"), img_alt=bt_plano(p["titulo"]).rstrip(".") if art.get("image") else "", tipo="article").replace("</head>", lectura + "</head>", 1) + body + foot()
 def seccion_actualidad():
     if not POSTS: return ""

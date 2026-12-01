@@ -20,7 +20,7 @@ La sesión principal te indica la carpeta de la búsqueda (`agentes/boletin/busq
 
 ## Qué buscas
 
-Noticias **recientes** (de los últimos 30 días o posteriores al post anterior) que interesen a un docente y estén relacionadas con Didákora. **Ten en cuenta la fecha de publicación**: lo más reciente y relevante va primero; si algo es más antiguo pero sigue siendo útil, dilo.
+Noticias **recientes** (de los últimos 30 días o posteriores al post anterior) que interesen a un docente y estén relacionadas con Didákora o temas que los docentes **buscan en Google** (mira «Lo que trae visitas»). **Ten en cuenta la fecha de publicación**: lo más reciente y relevante va primero; si algo es más antiguo pero sigue siendo útil, dilo.
 
 1. **Herramientas**: novedades, herramientas nuevas, cambios importantes en las del catálogo.
 2. **Inteligencia artificial en el aula**: usos, guías, riesgos y buenas prácticas.
@@ -29,6 +29,20 @@ Noticias **recientes** (de los últimos 30 días o posteriores al post anterior)
 5. **Maneras de aprovechar los recursos**: piezas **prácticas**, del tipo «10 herramientas para…», «5 maneras de conseguir un buen prompt», «7 ideas para usar X en clase».
 
 Entre 4 y 8 noticias nuevas bien documentadas. Calidad antes que cantidad.
+
+## Lo que trae visitas
+
+Jorge quiere que Actualidad **traiga clics a la web**: posts que un docente encuentre al buscar en Google. Una noticia que nadie busca se lee una semana. Un tema que se busca cada curso trae visitas durante meses. Por eso, además de lo nuevo:
+
+- **Piensa en lo que teclea un docente**: «actividades de Navidad con IA», «cómo hacer una rúbrica con ChatGPT», «mejores apps para evaluar en Primaria», «plantilla de situación de aprendizaje», «qué dice la ley sobre móviles en clase». Para cada noticia, escribe la consulta que la encontraría. Si no se te ocurre ninguna natural, tiene poco tirón.
+- **Mira el calendario del curso** y adelántate entre 2 y 6 semanas (Google tarda en posicionar): inicio de curso y programaciones (agosto y septiembre), Halloween, evaluaciones y boletines (diciembre, marzo y junio), Navidad, Hora del Código (diciembre), Día de Internet Segura (febrero), Día de Andalucía (28 de febrero), Día del Libro (23 de abril), oposiciones (primavera), fin de curso y memorias (junio), formación del profesorado y convocatorias de la Junta.
+- **Temas perennes**: trae en cada búsqueda **entre una y tres** piezas que no son noticia pero se buscan siempre (guías prácticas, comparativas, listas de herramientas para un uso concreto, cómo hacer algo paso a paso). Necesitan una fuente reciente y fiable que las sostenga (una guía oficial, un artículo de un medio educativo, la novedad de una herramienta del catálogo) y conviene que enlacen **fichas de Didákora**: así el clic llega al catálogo.
+- **Comprueba el hueco con WebSearch**: busca la consulta tal cual. Si arriba salen foros, páginas viejas (de antes de 2024) o resultados que no responden, hay hueco. Si salen diez guías recientes de medios grandes, el tirón es menor (dilo). Fíjate en las búsquedas relacionadas y en las preguntas que aparecen: dan ideas de títulos y de secciones.
+- **Lo que se comparte**: listas con número, plantillas y prompts listos para copiar, novedades de herramientas muy usadas (ChatGPT, Gemini, Canva, Google Classroom, Kahoot) y lo oficial que obliga a hacer algo (plazos, normas nuevas).
+- Es una estimación tuya, no un dato: no inventes volúmenes de búsqueda ni cifras de tráfico. Prioriza también lo andaluz cuando cuente (hay menos competencia en Google).
+- **Sin anzuelos**: el título promete solo lo que el post da. Un clic engañado se va en cinco segundos.
+
+Ordena las noticias de `noticias.json` de más a menos tirón y recomienda sobre todo las de tirón alto, sin dejar fuera lo oficial importante aunque se busque poco.
 
 ## Reglas
 
@@ -48,7 +62,7 @@ Entre 4 y 8 noticias nuevas bien documentadas. Calidad antes que cantidad.
 
 En la carpeta de la búsqueda:
 
-1. `noticias.md`: una sección por noticia nueva («## N1 · Título»), con fuente y fecha de publicación, ámbito, qué cuenta (3 a 5 frases), por qué interesa a un docente y su estado. Al final, «Fuentes consultadas».
+1. `noticias.md`: una sección por noticia nueva («## N1 · Título»), con fuente y fecha de publicación, ámbito, qué cuenta (3 a 5 frases), por qué interesa a un docente, su estado y **qué búsqueda la encontraría** (consulta, tirón y qué sale ahora en Google). Al final, «Fuentes consultadas».
 2. `noticias.json` (es lo que Jorge ve en el monasterio para elegir; frases cortas):
 
 ```json
@@ -57,9 +71,13 @@ En la carpeta de la búsqueda:
                   "formato": "lista|pasos|destacado|oficial|video|breve", "resumen": "una o dos frases (40 palabras como máximo)",
                   "por_que": "por qué le sirve a un docente, en una frase", "fuente": { "nombre": "…", "url": "https://…", "fecha": "AAAA-MM-DD" },
                   "fuente_oficial": "https://… (solo si la fuente es un tercero que cita una web oficial que no se pudo abrir)",
-                  "fichas": ["kahoot"], "estado": "confirmado|por confirmar", "recomendada": true } ],
+                  "fichas": ["kahoot"], "estado": "confirmado|por confirmar", "recomendada": true,
+                  "tipo": "noticia|perenne|calendario",
+                  "busqueda": { "consulta": "lo que teclearía un docente en Google", "tiron": "alto|medio|bajo",
+                                "por_que": "una frase: por qué se busca y si hay hueco (qué sale ahora en Google)",
+                                "titulo_propuesto": "un titular que responda a esa consulta (55 caracteres como máximo)" } } ],
   "revision_guardadas": [ { "id": "2026-10-22/N4", "titulo": "…", "nota": "sigue vigente, con un dato nuevo: … | ha caducado: …" } ],
   "para_el_rastreador": [ { "nombre": "…", "url": "https://…", "motivo": "…" } ] }
 ```
 
-Marca `recomendada: true` en las que **tú guardarías** (las que de verdad merecen un post, normalmente entre dos y cuatro). Si varias se cuentan mejor juntas en un mismo post, dilo en su `resumen`. Devuelve a la sesión principal un resumen de cinco líneas como máximo.
+Marca `recomendada: true` en las que **tú guardarías** (las que de verdad merecen un post, normalmente entre dos y cuatro). Si varias se cuentan mejor juntas en un mismo post, dilo en su `resumen`. Devuelve a la sesión principal un resumen de cinco líneas como máximo, con las dos o tres de más tirón.

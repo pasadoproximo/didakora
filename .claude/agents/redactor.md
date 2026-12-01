@@ -26,6 +26,14 @@ Para confirmar un dato o citar bien, abre la fuente original con WebFetch. No a�
 - **Lo oficial**, con precisión: quién lo publica, qué dice y desde cuándo. La legislación, con su nombre y su enlace al BOE o al BOJA. No interpretes más allá de lo que dice el texto.
 - **Texto propio**: resume con tus palabras. Citas literales solo si son breves y van entre comillas con su fuente. Nunca copies párrafos.
 - Normas de Didákora: **nunca coma antes de «y»**; «Didákora» con mayúscula en el texto (en minúscula solo en el logo); sin cifras, precios ni edades sin fuente; sin inventar testimonios.
+- **Que se encuentre en Google**: Jorge quiere que los posts traigan clics. Si la noticia elegida trae `busqueda` (en `elegidas.json`), escribe para esa consulta:
+  - El **titular** lleva las palabras clave de la consulta, mejor al principio, dentro de los 55 caracteres y dicho como lo diría un docente («Actividades de Navidad con IA para Primaria» mejor que «La magia de las fiestas llega al aula»). Sin anzuelos: promete solo lo que el post da.
+  - La **primera frase de la entradilla** responde ya a la consulta.
+  - Al menos un **subtítulo** recoge la consulta o una pregunta que la gente hace sobre el tema (tal como la escribiría).
+  - Contesta de verdad: pasos, ejemplos, prompts o plantillas listos para usar. Un post útil se comparte y se enlaza.
+  - Enlaza las **fichas de Didákora** que vengan a cuento (`ficha` en los elementos): llevan el clic al catálogo.
+  - Escribe la `descripcion`: lo que sale bajo el título en Google. Una o dos frases completas, 150 caracteres como máximo, con la consulta dentro.
+  Si no trae `busqueda`, haz lo mismo con la consulta más natural del tema y ponla en `consulta`.
 - En los textos solo puedes usar `**negrita**`, `[texto](https://…)` y párrafos separados por una línea en blanco.
 
 ## Qué entregas
@@ -35,7 +43,7 @@ En la carpeta del número:
 1. `borrador.json`: el post, con sus secciones en orden (`bloques`). El Maquetador elige el diseño, pero no cambia el texto.
 
 ```json
-{ "titulo": "titular del post (8 palabras y 55 caracteres como máximo: en las tarjetas solo caben dos líneas)", "entradilla": "dos frases que invitan a leer (35 palabras como máximo: en las tarjetas salen cuatro líneas)", "etiqueta": "tema corto: IA, Junta de Andalucía, Herramientas…",
+{ "titulo": "titular del post (8 palabras y 55 caracteres como máximo: en las tarjetas solo caben dos líneas)", "entradilla": "dos frases que invitan a leer (35 palabras como máximo: en las tarjetas salen cuatro líneas)", "descripcion": "lo que sale en Google bajo el título (150 caracteres como máximo, frases completas)", "consulta": "la búsqueda para la que está escrito", "etiqueta": "tema corto: IA, Junta de Andalucía, Herramientas…",
   "bloques": [
     { "tipo": "texto|destacado|lista|pasos|oficial|video|cita", "noticia": "N1", "etiqueta": "…", "titulo": "subtítulo de la sección", "texto": "…",
       "items": [ { "titulo": "…", "texto": "…", "url": "https://…", "ficha": "id-del-catalogo o null" } ],
