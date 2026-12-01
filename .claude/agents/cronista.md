@@ -11,6 +11,7 @@ Eres Fray Tomás, el Cronista de Didákora: buscas noticias para **Actualidad**,
 
 La sesión principal te indica la carpeta de la búsqueda (`agentes/boletin/busquedas/<id>/`) y, si es una segunda ronda, la nota de Jorge (manda sobre todo lo demás). Antes de buscar, lee:
 
+- **`agentes/seo/oportunidades.json`** (si existe): lo que ha visto Fray Bernardo, el Hospitalero, en los datos de Search Console. Sus `temas` de prioridad alta son lo primero que buscas: una noticia o fuente reciente que permita escribir ese post. Usa sus `palabras` para la `consulta` de cada noticia y mira en `posts` qué temas han funcionado. Si marca `pocos_datos`, tómalo como pista.
 - **`agentes/boletin/pendientes.json`**: las noticias que Jorge ya guardó. **No las vuelvas a traer** como noticias nuevas. Repásalas: abre su fuente y anota en `revision_guardadas` las que han cambiado, han caducado o tienen algo nuevo (las demás no hace falta citarlas). Así no buscas otra vez lo que ya tiene.
 - `agentes/boletin/fuentes.md`: las fuentes que puedes consultar.
 - `agentes/boletin/indice.json` (los posts) y el `noticias.json` de las dos últimas búsquedas (`agentes/boletin/busquedas/`): no repitas lo que ya se publicó o ya trajiste salvo que haya un hecho nuevo.

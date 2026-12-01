@@ -130,8 +130,8 @@ La antigua dirección pasadoproximo.github.io/didakora/ redirige sola al dominio
 
 ## Sistema de agentes
 
-Dos ciclos independientes, con ocho agentes (`.claude/agents/`). Catálogo: Rastreador, Coordinador editorial,
-Administrador web y Auditor. Actualidad (el blog): Cronista, Redactor y Maquetador. El Optimizador revisa a los ocho. Se lanzan solo a mano:
+Dos ciclos independientes, con nueve agentes (`.claude/agents/`). Catálogo: Rastreador, Coordinador editorial,
+Administrador web y Auditor. Actualidad (el blog): Hospitalero, Cronista, Redactor y Maquetador. El Optimizador revisa a los nueve. Se lanzan solo a mano:
 
 - `/ciclo` → Rastreador → Coordinador → **pausa para que Jorge apruebe** → Administrador (commit local por tarea) → Auditor.
   `/ciclo prueba` recorre el flujo con datos ficticios sin tocar el catálogo.
@@ -162,7 +162,12 @@ Registros privados en `agentes/` (en `.gitignore`: solo en este equipo): `fuente
 `aprendizajes.md`, `ciclos/<fecha>/` y `mejoras/`. `git push` está bloqueado para Claude en `.claude/settings.json`,
 con una sola excepción que autorizó Jorge el 22-10-2026: `git -C "C:/Users/USER/Desktop/El pasado próximo/didakora" push origin
 rediseno-2026-10:main` (GitHub Pages publica desde `main`), que Claude hace cuando Jorge se lo pide. Los agentes del
-monasterio siguen sin poder publicar. Sin tareas programadas, servicios externos ni dependencias nuevas.
+monasterio siguen sin poder publicar. Sin tareas programadas, servicios externos ni dependencias nuevas, con una excepción que pidió Jorge el 1-12-2026:
+el **Hospitalero** (Fray Bernardo) lee Search Console de didakora.es por la API (gratis, solo lectura) con `python _build/search_console.py`
+(necesita `google-auth` y `requests`). Cuenta de servicio `monje-seo` del proyecto de Google Cloud `didakora-monasterio`, permiso «Restringido»
+en la propiedad `sc-domain:didakora.es`. La clave está fuera del repo, en `C:\Users\USER\.didakora\searchconsole.json`: nunca copiarla ni mostrarla.
+Datos e informes en `agentes/seo/` (privado). En cada búsqueda de la Gaceta, si sus datos tienen más de 7 días, el Hospitalero va antes que el Cronista
+y deja `agentes/seo/oportunidades.json` (temas con tirón en Google y propuestas de GEO), que leen el Cronista y el Redactor.
 
 ## Identidad
 

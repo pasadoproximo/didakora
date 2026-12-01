@@ -25,7 +25,8 @@ Estados de agente: `en-espera`, `en-ejecucion`, `completado`, `error`, `pendient
 ## buscar
 
 1. Si `busqueda.json` está en `decidido-guardar`, es otra ronda de la misma búsqueda (sube `ronda` y pásale al Cronista la nota de la última decisión). Si no, crea `busquedas/<hoy>/` (si existe, añade `-2`) y pon `busqueda.json` con ese `id`, fase `investigacion` y el Cronista en `en-ejecucion`.
-2. Lanza al **Cronista** con la carpeta de la búsqueda. Comprueba `noticias.md` y `noticias.json`.
+2. **Hospitalero** (Fray Bernardo): si `agentes/seo/oportunidades.json` no existe o su `fecha` tiene más de 7 días, ponlo en `en-ejecucion` en los `agentes` de `busqueda.json` (`hospitalero`), lánzalo y, al terminar, `completado` con una nota corta (si falla, `error` con la nota y sigue: el Cronista puede trabajar sin él). Si está al día, `no-ejecutado` con la nota «datos del <fecha>».
+   Después lanza al **Cronista** con la carpeta de la búsqueda. Comprueba `noticias.md` y `noticias.json`.
 3. **Consulta · Guardar** (fase `esperando-guardar`, Cronista `pendiente-aprobacion`). En el chat: una sección numerada por noticia nueva (resumen, por qué interesa, fuente con fecha, ámbito, fichas y si la recomienda) y lo que el Cronista anotó de las guardadas (`revision_guardadas`). Jorge dice cuáles **guarda**; añádelas a `pendientes.json` (`id` global, `desde`, `guardada`) y cierra la búsqueda (`cerrada`, Cronista `completado`). Con `cambios`, otra ronda (paso 1). Con `descartar`, `descartada`. En el monasterio lo hace el servidor.
 
 ## encargar (chat)
