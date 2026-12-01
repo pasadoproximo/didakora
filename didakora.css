@@ -636,13 +636,14 @@ a.tag:hover{background:var(--coral3)}
 @media print{@page ficha{margin:11mm}body:not(:has(main.se)){page:ficha}body:not(:has(main.se)) .wrap{padding:0!important}.fa,.fu,.td,.faq details{break-inside:avoid}h2,h3{break-after:avoid}
  .se-a{grid-template-columns:auto minmax(0,1fr)!important}.se-a .se-h{margin:0!important}.se-a .se-h .sp-h{min-height:0!important}.se-b{display:none!important}}
 
-/* boletín (1-12-2026): caja navy a todo el ancho, como el hero: texto y botón a la izquierda, círculo coral y aro animados a la derecha */
-.bol{margin:56px 0 6px;padding:44px 48px;background:var(--navy);color:#fff;border-radius:28px;position:relative;isolation:isolate;overflow:hidden}
+/* boletín (1-12-2026): diseño F con los colores de A, elegido por Jorge. Caja navy, texto y botón a la izquierda,
+   muestra del boletín (los dos últimos posts) a la derecha, con el círculo coral y el aro animados detrás */
+.bol{margin:56px 0 6px;padding:44px 48px;background:var(--navy);color:#fff;border-radius:28px;position:relative;isolation:isolate;overflow:hidden;
+ display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:40px;align-items:center}
 .bol::before,.bol::after{content:"";position:absolute;z-index:-1;border-radius:50%;pointer-events:none}
 .bol::before{width:300px;height:300px;right:-70px;top:-110px;background:var(--coral)}
-.bol::after{width:170px;height:170px;right:210px;bottom:-90px;border:22px solid rgba(159,179,255,.35)}
+.bol::after{width:170px;height:170px;right:38%;bottom:-100px;border:22px solid rgba(159,179,255,.3)}
 @media (prefers-reduced-motion:no-preference){.bol::before{animation:dk-float 14s ease-in-out infinite}.bol::after{animation:dk-drift 18s ease-in-out infinite}}
-.bol-tx{max-width:640px}
 .bol-et{display:inline-block;font:700 13px var(--f-body);letter-spacing:.06em;text-transform:uppercase;color:var(--navy);background:var(--sky);padding:4px 11px;border-radius:999px}
 .bol h2{font:800 clamp(26px,2.8vw,36px)/1.08 var(--f-disp);letter-spacing:-.02em;margin:12px 0 12px;color:#fff;text-wrap:balance}
 .bol p{margin:0;color:var(--ice);font-size:17.5px;line-height:1.5}
@@ -651,4 +652,9 @@ a.tag:hover{background:var(--coral3)}
 .bol-f .btn.solid:hover{background:var(--coral3)}
 .bol-f small{color:#B9C4E4;font-size:14px}.bol-f small a{color:#fff}
 .bol :focus-visible{outline-color:#fff}
+.bol-mu{background:#fff;color:var(--navy);border-radius:18px;box-shadow:0 22px 48px rgba(0,0,0,.35);overflow:hidden;transform:rotate(2deg);width:100%;max-width:380px;justify-self:center}
+.bol-cab{background:var(--sky);padding:13px 18px;font:800 19px var(--f-disp);letter-spacing:-.02em}.bol-cab small{display:block;font:600 12.5px var(--f-body);letter-spacing:0}
+.bol-it{display:flex;align-items:center;gap:12px;padding:12px 18px;border-top:1px solid var(--line)}
+.bol-it img{flex:none;width:86px;height:56px;object-fit:cover;border-radius:8px}.bol-it b{font:800 14.5px/1.2 var(--f-disp);letter-spacing:-.01em}
+@media(max-width:860px){.bol{grid-template-columns:1fr;gap:30px}.bol-mu{transform:rotate(1deg)}}
 @media(max-width:760px){.bol{padding:28px 22px;margin:40px 0 4px;border-radius:24px}.bol::before{width:130px;height:130px;right:-66px;top:-66px}.bol::after{width:110px;height:110px;right:-40px;bottom:-70px;border-width:16px}.bol h2{padding-right:26px}.bol-f .btn{width:100%;justify-content:center}}
