@@ -344,6 +344,7 @@ def portada():
 
 {seccion_nuevas()}
 {seccion_actualidad()}
+{caja_boletin() if POSTS else ""}
 </main>'''
     write("index.html", head("Didákora · Herramientas digitales para docentes",
         f"{len(TOOLS)} herramientas digitales para docentes, revisadas en {mes_revision()}, con una ficha que explica qué es cada una, para qué sirve y qué necesita.", "/", ld=[{**SITIO, "@id": f"{WEB}/#portada", "@type": "WebPage", "isPartOf": {"@id": SITIO["@id"]}, "potentialAction": {"@type": "SearchAction", "target": f"{WEB}/todas/?q={{search_term_string}}", "query-input": "required name=search_term_string"}}]) + body + foot())
