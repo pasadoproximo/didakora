@@ -647,4 +647,4 @@ a.tag:hover{background:var(--coral3)}
 .bol-f .btn.solid:hover{background:var(--coral3)}
 .bol-f small{color:#B9C4E4;font-size:13.5px;line-height:1.45}.bol-f small a{color:#fff}
 .bol :focus-visible{outline-color:#fff}
-@media(max-width:760px){.bol{grid-template-columns:1fr;padding:26px 22px;margin:28px 16px 4px;border-radius:24px}.bol-f .btn{width:100%;justify-content:center}}
+@media(max-width:760px){.bol{grid-template-columns:1fr;padding:26px 22px;margin:28px 16px 4px;border-radius:24px}.bol:after{right:-58px;top:-58px;width:104px;height:104px}.bol h2{padding-right:24px}.bol-f .btn{width:100%;justify-content:center}}
