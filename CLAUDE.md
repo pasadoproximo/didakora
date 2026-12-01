@@ -152,7 +152,7 @@ Administrador web y Auditor. Actualidad (el blog): Hospitalero, Cronista, Redact
   decisiones en `agentes/tareas.json`; si `/ciclo` está esperando en Claude Code, sigue solo. La **campana** del claustro
   (y Fray Ambrosio) lanzan `claude -p "/ciclo monasterio"` u `"/optimizar monasterio"` sin interfaz, con permisos cerrados
   (`agentes/monasterio/permisos-campana.json`, sin push); el ciclo se para en la decisión y el servidor lo reanuda al sellar.
-  Al sur del claustro, el **Scriptorium de la Gaceta** (Fray Tomás, Fray Lucas y Fray Isidoro): su **campanilla** lanza la
+  Al sur del claustro, el **Scriptorium de la Gaceta** (Fray Tomás, Fray Lucas, Fray Isidoro y Fray Bernardo, el Hospitalero, en su mesa de abajo con el libro de registro): su **campanilla** lanza la
   búsqueda (`claude -p "/boletin monasterio buscar"`); los posts se encargan en la pestaña «Gaceta» del Libro y el servidor
   lanza `claude -p "/boletin monasterio post <id>"` para cada uno (hasta 2 a la vez; publicar, por turnos). Las consultas se
   deciden hablando con los monjes o en la Gaceta. El catálogo (campana y Fray Ambrosio) sigue con una sesión a la vez.
