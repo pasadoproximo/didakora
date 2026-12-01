@@ -21,7 +21,7 @@ WEB = "https://didakora.es" if not B else SITE + B  # dirección pública de Did
 # Contador de visitas de Jorge (GoatCounter, sin cookies; el mismo que el portfolio). No cuenta en local.
 # Las visitas se apuntan como «didakora.es/ruta» para no mezclarse con las del portfolio, que tienen las mismas rutas («/»).
 GOATCOUNTER = '<script>window.goatcounter={path:function(p){return location.host+p}}</script><script data-goatcounter="https://pasadoproximo.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>'
-V = "136"  # versión de didakora.css / didakora.js
+V = "137"  # versión de didakora.css / didakora.js
 
 d = json.loads(subprocess.check_output(["node", "-e",
     "const s=require('fs').readFileSync(process.argv[1],'utf8');const d=new Function(s+';return {SECTIONS,TOOLS,CHANGES,RECIENTES:typeof RECIENTES==`undefined`?[]:RECIENTES}')();process.stdout.write(JSON.stringify(d))",
@@ -933,7 +933,7 @@ def desc_post(p):
     return c[:f + 1] if f > 80 else c[:c.rfind(" ")].rstrip(",:") + "…"
 BOLETIN_URL = "https://didakora.beehiiv.com/subscribe"  # boletín semanal en beehiiv (1-12-2026): solo un enlace, la web no recoge datos
 def caja_boletin():
-    # diseño F con los colores de A (Jorge, 1-12-2026): texto y botón a la izquierda; a la derecha, una muestra del boletín
+    # diseño F en hielo (Jorge, 1-12-2026): texto y botón a la izquierda; a la derecha, una muestra del boletín
     # con los dos últimos posts (sale sola de POSTS)
     def it(p):
         mini = (p.get("miniatura") or {}).get("src")
