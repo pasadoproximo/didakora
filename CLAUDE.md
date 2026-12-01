@@ -133,7 +133,8 @@ La antigua dirección pasadoproximo.github.io/didakora/ redirige sola al dominio
 Dos ciclos independientes, con nueve agentes (`.claude/agents/`). Catálogo: Rastreador, Coordinador editorial,
 Administrador web y Auditor. Actualidad (el blog): Hospitalero, Cronista, Redactor y Maquetador. El Optimizador revisa a los nueve. Se lanzan solo a mano:
 
-- `/ciclo` → Rastreador → Coordinador → **pausa para que Jorge apruebe** → Administrador (commit local por tarea) → Auditor.
+- `/ciclo` → Hospitalero (modo ciclo: `seo.md` y `seo.json` con lo que dice Search Console de las fichas) → Rastreador → Coordinador → **pausa para que Jorge apruebe** → Administrador (commit local por tarea) → Auditor.
+  Las propuestas de SEO y GEO son tareas `tipo: "seo"` del Coordinador (desde el 1-12-2026): solo cambian cómo se dice algo, nunca un dato de la ficha.
   `/ciclo prueba` recorre el flujo con datos ficticios sin tocar el catálogo.
 - `/boletin` → Actualidad, aparte del catálogo, en tres trabajos que pueden ir a la vez. **Buscar** (la campanilla del
   monasterio): el Cronista trae noticias de educación digital (herramientas, IA, legislación, Ministerio, INTEF y Junta de
@@ -166,7 +167,7 @@ monasterio siguen sin poder publicar. Sin tareas programadas, servicios externos
 el **Hospitalero** (Fray Bernardo) lee Search Console de didakora.es por la API (gratis, solo lectura) con `python _build/search_console.py`
 (necesita `google-auth` y `requests`). Cuenta de servicio `monje-seo` del proyecto de Google Cloud `didakora-monasterio`, permiso «Restringido»
 en la propiedad `sc-domain:didakora.es`. La clave está fuera del repo, en `C:\Users\USER\.didakora\searchconsole.json`: nunca copiarla ni mostrarla.
-Datos e informes en `agentes/seo/` (privado). En cada búsqueda de la Gaceta, si sus datos tienen más de 7 días, el Hospitalero va antes que el Cronista
+Datos e informes en `agentes/seo/` (privado). En cada ciclo del catálogo va el primero. En cada búsqueda de la Gaceta, si sus datos tienen más de 7 días, el Hospitalero va antes que el Cronista
 y deja `agentes/seo/oportunidades.json` (temas con tirón en Google y propuestas de GEO), que leen el Cronista y el Redactor.
 
 ## Identidad

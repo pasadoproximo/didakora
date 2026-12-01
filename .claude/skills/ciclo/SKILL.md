@@ -17,7 +17,7 @@ Lleva `agentes/estado.json` al día **antes y después** de cada paso; es lo que
 { "actualizado": "AAAA-MM-DDTHH:MM", 
   "ciclo": { "id": "AAAA-MM-DD", "fase": "sin-ciclo|rastreo|propuestas|esperando-aprobacion|implementacion|auditoria|cerrado|interrumpido", "inicio": "…", "fin": null },
   "agentes": { "rastreador": { "estado": "en-espera|en-ejecucion|completado|error|pendiente-aprobacion|no-ejecutado", "desde": "…", "nota": "" },
-               "coordinador-editorial": {…}, "administrador-web": {…}, "auditor": {…}, "optimizador": {…} } }
+               "hospitalero": {…}, "coordinador-editorial": {…}, "administrador-web": {…}, "auditor": {…}, "optimizador": {…} } }
 ```
 
 Las horas van siempre en UTC con `Z` (`new Date().toISOString()`, p. ej. `2026-10-21T10:42:00Z`); el panel las pasa a hora local.
@@ -33,7 +33,8 @@ Estados válidos de una tarea: `propuesta`, `aprobada`, `rechazada`, `hecha`, `f
 1. **Arranque.** `git status -sb`. Si hay cambios sin commit, enséñaselos a Jorge y pregunta antes de seguir. Lee `agentes/estado.json`: si hay un ciclo sin cerrar, ofrece retomarlo desde su fase o darlo por interrumpido. Si está en `esperando-aprobacion` y ya no quedan tareas suyas en `propuesta` (Jorge decidió en el monasterio), retómalo directamente desde el paso 6. Crea `agentes/ciclos/AAAA-MM-DD/` (si ya existe, añade `-2`).
    **Seguimientos pendientes:** si hay tareas `aprobada` de ciclos anteriores sin hacer (sobre todo `tipo: "seguimiento"`), pásalas también al Administrador en este ciclo, con su `nota_jorge`. Las de seguimiento que solo pedían mirar algo y Jorge resolvió con «Ya lo he mirado» o «Dejarlo como está», márcalas `hecha` con su nota, sin tocar la web.
 2. **Enlaces.** `python _build/comprobar_enlaces.py --json agentes/ciclos/<ciclo>/enlaces.json` (`python` ya es Python 3.12 en este equipo; úsalo así, sin la ruta completa).
-3. **Rastreador.** Lánzalo con la ruta de la carpeta del ciclo. Al terminar, comprueba que existe `hallazgos.md`.
+3. **Hospitalero** (Fray Bernardo, SEO y GEO). Lánzalo con la carpeta del ciclo diciéndole que es el **modo ciclo**. Al terminar, comprueba que existen `seo.md` y `seo.json`. Si falla (por ejemplo, sin acceso a Search Console), márcalo `error` con la nota y sigue: el ciclo puede seguir sin él.
+   **Rastreador.** Lánzalo con la ruta de la carpeta del ciclo. Al terminar, comprueba que existe `hallazgos.md`.
 4. **Coordinador editorial.** Lánzalo con la carpeta del ciclo y, si hay tareas `tipo: "revision"` aprobadas sin hacer, pásaselas a él (no al Administrador): las convierte en propuestas para Jorge. Comprueba que existen `propuestas.md` y las tareas nuevas en `tareas.json`.
 5. **Pausa de aprobación.** Pon el ciclo en `esperando-aprobacion` y enseña a Jorge **una sección numerada por herramienta** («1. Nombre de la herramienta») con toda su información junta (qué se cambia, motivo, fuentes, dudas y opciones si las hay) y, **al final de cada sección, una línea** con tipo, prioridad, si es propuesta, a vigilar o descartado y qué se le pide. Nada de detalles sueltos en otro sitio: Jorge no quiere subir y bajar; responde por número («1 A, 2 rechazar»). Pídele que diga, para cada una: **aprobar**, **rechazar** o **editar** (con su cambio). Si no hay propuestas, salta al paso 8.
    Jorge puede decidir **aquí o en el monasterio** (`/monasterio`, tablón del claustro o Fray Anselmo): díselo. Antes de terminar el turno, deja una espera en segundo plano (Bash con `run_in_background`) que acabe cuando no quede ninguna tarea del ciclo en `propuesta`:

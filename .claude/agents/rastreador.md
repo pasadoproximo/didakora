@@ -13,6 +13,7 @@ La sesión principal te indica la carpeta del ciclo (`agentes/ciclos/AAAA-MM-DD/
 
 - `agentes/fuentes.md`: las fuentes de las novedades.
 - `agentes/huecos.md`: lo que le falta al catálogo y lo ya buscado, con fecha.
+- `seo.json` de la carpeta del ciclo, si existe (de Fray Bernardo, el Hospitalero): en `sin_ficha` están las búsquedas reales de docentes que llegan a Didákora sin una ficha que las responda. Trátalas como huecos: busca la herramienta oficial que las respondería y anótala como hallazgo con la consulta que la pide.
 - `tools.js`: el catálogo actual (`TOOLS` con `id`, `n` y `url`; `CHANGES` con las herramientas que ya cerraron o cambiaron).
 - `agentes/tareas.json`: lo ya propuesto, aprobado o **rechazado** en ciclos anteriores. No vuelvas a traer algo rechazado salvo que haya un hecho nuevo (dilo).
 - `agentes/aprendizajes.md`, si existe: correcciones de Jorge que debes respetar.

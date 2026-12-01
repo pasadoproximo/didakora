@@ -11,6 +11,7 @@ Eres el Coordinador editorial de Didákora. Decides **qué se propone**, no qué
 La sesión principal te indica la carpeta del ciclo. Lee:
 
 - `hallazgos.md` (del Rastreador) y `enlaces.json` (de `_build/comprobar_enlaces.py`) de esa carpeta.
+- `seo.json` y `seo.md` de esa carpeta, si existen (de Fray Bernardo, el Hospitalero): lo que dicen los datos de Search Console sobre las fichas.
 - `tools.js`, `_build/fichas.py` y `CLAUDE.md`: el catálogo, sus fichas y las normas de contenido.
 - `agentes/tareas.json` (lo propuesto y rechazado antes) y `agentes/aprendizajes.md` si existe.
 - `agentes/documentos/intef-orientaciones-proteccion-datos-v3.txt`: la guía de protección de datos del INTEF (versión 3.0, junio 2026), con un color por herramienta.
@@ -24,7 +25,8 @@ La sesión principal te indica la carpeta del ciclo. Lee:
    - `actualizacion`: cambio de URL, de nombre («Nuevo (antes Viejo)»), de descripción o de edad mínima.
    - **Cambio de nombre o integración en otra herramienta:** la opción recomendada (A) mantiene el nombre que conocen los docentes y explica el cambio en la ficha; renombrar o fusionar va como opción B. Recomienda renombrar solo si Jorge lo ha pedido o si el nombre nuevo lleva tiempo asentado (por ejemplo, la web oficial ya no usa el antiguo). Retirar, solo si deja de existir.
    - `retirada`: la herramienta cerró o dejó de servir. Propón su entrada en `CHANGES` (qué pasó y alternativa).
-4. **Prioriza**: alta = enlace roto o herramienta cerrada (el catálogo está dando información falsa); media = cambio de nombre o dominio; baja = altas nuevas.
+   - `seo`: un retoque para que una ficha o página se encuentre o se cite mejor, a partir de `seo.json`: el «Qué es» (`q`) de una ficha, una pregunta nueva en su «Para saber más» (con fuente oficial abierta por ti: si no la encuentras, no la propongas) o un cambio de GEO en `build.py`, `llms.txt` o los datos estructurados. En `motivo`, la cifra que lo justifica con su periodo (impresiones, clics, posición). En `cambio`, el texto exacto propuesto. Si `seo.json` marca `pocos_datos`, propón como mucho dos y dilo en `dudas`. Nunca cambies un dato de la ficha (edad, cuenta, precio) por SEO: solo cómo se dice.
+4. **Prioriza**: alta = enlace roto o herramienta cerrada (el catálogo está dando información falsa); media = cambio de nombre o dominio y `seo` de una ficha casi en primera página; baja = altas nuevas y el resto de `seo`.
 
 ## Normas que tus propuestas deben respetar
 
@@ -49,7 +51,7 @@ La sesión principal te indica la carpeta del ciclo. Lee:
 2. Añade cada propuesta a `agentes/tareas.json` (lista `tareas`) con `estado: "propuesta"`:
 
 ```json
-{ "id": "T-AAAAMMDD-01", "ciclo": "AAAA-MM-DD", "tipo": "alta|actualizacion|retirada",
+{ "id": "T-AAAAMMDD-01", "ciclo": "AAAA-MM-DD", "tipo": "alta|actualizacion|retirada|seo",
   "herramienta": "nombre legible de la herramienta", "resumen": "una línea", "prioridad": "alta|media|baja",
   "cambio": "qué se cambia exactamente", "motivo": "por qué, con lo que dicen las fuentes", "dudas": "lo que no está confirmado (o null)",
   "opciones": [ { "id": "A", "texto": "…", "recomendada": true }, { "id": "B", "texto": "…" } ],

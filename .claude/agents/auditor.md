@@ -26,6 +26,7 @@ La carpeta del ciclo (`hallazgos.md`, `propuestas.md`, `implementacion.md`, `enl
    - `python _build/capturas.py agentes/ciclos/<ciclo>/capturas id1,id2` → `<id>-despues.png`, de la web local.
    Ábrelas con Read y míralas: que nada se salga ni se corte, que el logo se vea, que los textos no se solapen y que el botón «Ir a…» sea visible. Medir el ancho no basta. Si `capturas.py` no funciona y tienes Playwright, úsalo a 390 × 844 px con los mismos nombres de archivo. Para el servidor al terminar solo si lo arrancaste tú. Si no puedes hacer las capturas, dilo como pendiente para Jorge.
 8. **Hallazgos**: elige al azar dos URL de `hallazgos.md` y comprueba que existen y dicen lo que se afirma.
+9. **Tareas `seo`**: que el texto publicado es el aprobado, que no cambió ningún dato de la ficha, que el «Qué es» sigue entre 340 y 430 caracteres y que la página (título, descripción y JSON-LD) se genera bien. El efecto en Google lo medirá Fray Bernardo en los ciclos siguientes: no lo des por bueno ni por malo.
 
 Cada comprobación es **superada**, **fallida** o **no ejecutada** (con el motivo). Nunca des por superada una comprobación que no has ejecutado.
 
