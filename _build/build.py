@@ -21,7 +21,7 @@ WEB = "https://didakora.es" if not B else SITE + B  # dirección pública de Did
 # Contador de visitas de Jorge (GoatCounter, sin cookies; el mismo que el portfolio). No cuenta en local.
 # Las visitas se apuntan como «didakora.es/ruta» para no mezclarse con las del portfolio, que tienen las mismas rutas («/»).
 GOATCOUNTER = '<script>window.goatcounter={path:function(p){return location.host+p}}</script><script data-goatcounter="https://pasadoproximo.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>'
-V = "137"  # versión de didakora.css / didakora.js
+V = "139"  # versión de didakora.css / didakora.js
 
 d = json.loads(subprocess.check_output(["node", "-e",
     "const s=require('fs').readFileSync(process.argv[1],'utf8');const d=new Function(s+';return {SECTIONS,TOOLS,CHANGES,RECIENTES:typeof RECIENTES==`undefined`?[]:RECIENTES}')();process.stdout.write(JSON.stringify(d))",
@@ -357,7 +357,7 @@ def todas():
  <div class="pg-h"><div class="pg-t">{crumbs([("Inicio", f"{B}/"), ("Todas las herramientas", "")])}<h1>Todas las herramientas</h1></div><p>Busca por nombre o por lo que necesitas hacer y filtra por categoría o por etapa.</p></div>
  <form class="ls" role="search" onsubmit="return false">
   <div class="hs-r"><div class="hs-q">{ICO["search"]}<label class="sr" for="lq">Busca una herramienta</label><input id="lq" type="text" placeholder="Busca por nombre o por lo que necesitas hacer…" autocomplete="off" enterkeyhint="search"></div>
-  {etapas_html("lnv", " l")}</div>
+  {etapas_html("lnv", " l")}<button type="button" class="ls-sl" id="lsl" aria-pressed="false">Software libre</button></div>
  </form>
  <div class="chips desl" id="lcats" role="group" aria-label="Categoría">{chips}</div>
  <p class="count" id="lcount" aria-live="polite"></p>
@@ -673,6 +673,8 @@ def ficha(t):
             ("Dispositivos", esc(disp)),
             ("Cuenta", esc(cta) + "".join(f"<small>{n}</small>" for n in notas)),
             ("Guía del INTEF", semaforo(t)),
+            # software libre o de código abierto: solo con el «SÍ» de la guía del INTEF (la «X» puede ser que no lo comprobó)
+            *([("Software libre", f'Sí, según la guía del INTEF<small><a href="{B}/colecciones/software-libre/">Todas las de software libre</a></small>')] if INTEF["t"][t["id"]].get("sl") else []),
             # última revisión de la ficha: `rev` («AAAA-MM-DD») en tools.js; sin él, la revisión general del catálogo
             ("Revisada", revisada(t.get("rev", REV)))]
     dl = "".join(f'<div><dt>{k}</dt><dd>{v}</dd></div>' for k, v in rows)
@@ -1093,7 +1095,7 @@ def llms():
 def datos():
     from fichas import F
     # también van los textos de la ficha («Qué es» y usos) para que el buscador los encuentre
-    m = {t["id"]: [t["cs"], t["et"], 1 if t["id"] in LOGOS else 0, t["sub"], " ".join(F[t["id"]]["usos"]) + " " + F[t["id"]]["q"] + " " + F[t["id"]].get("fu", {}).get("t", "")] for t in TOOLS}
+    m = {t["id"]: [t["cs"], t["et"], 1 if t["id"] in LOGOS else 0, t["sub"], " ".join(F[t["id"]]["usos"]) + " " + F[t["id"]]["q"] + " " + F[t["id"]].get("fu", {}).get("t", ""), 1 if INTEF["t"][t["id"]].get("sl") else 0] for t in TOOLS}
     cats = {c[0]: [c[1], IC[c[3]]] for c in CATS}
     write("didakora-datos.js", "// Generado por _build/build.py: categoría, etapas, logo, apartado y textos de la ficha de cada herramienta\nconst CAJA=" + json.dumps({"cats": cats, "t": m}, ensure_ascii=False) + ";\n")
 

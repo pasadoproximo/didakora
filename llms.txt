@@ -24,6 +24,7 @@ Herramientas: 166. Última revisión: diciembre de 2026.
 - [Si el alumnado no tiene correo](https://didakora.es/colecciones/sin-correo/): Ninguna pide al alumnado una cuenta con correo. Solo te registras tú, si hace falta.
 - [Tutoría y familias](https://didakora.es/colecciones/tutoria-y-familias/): Para organizar las tutorías y mantener informadas a las familias.
 - [Clase de idiomas](https://didakora.es/colecciones/clase-de-idiomas/): Para escuchar, leer, escribir y pronunciar, sin cuenta del alumnado.
+- [Software libre](https://didakora.es/colecciones/software-libre/): Las herramientas de Didákora que la guía del INTEF marca como software libre o de código abierto. Su código es público y se pueden usar, instalar y compartir sin pagar licencias.
 
 ## Alternativas
 

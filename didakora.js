@@ -167,26 +167,27 @@ function cajaListado(){
    `<article class="tc td">${head}<div class="tc-f"><a class="tag" href="${B}/categorias/${cs}/"><svg viewBox="0 0 24 24" aria-hidden="true">${ci}</svg>${esc(cn)}</a>${go}</div></article>`;};
 
  const P=new URLSearchParams(location.search);
- const st={q:P.get('q')||'',nivel:P.get('nivel')||'',cat:P.get('cat')||''};
+ const st={q:P.get('q')||'',nivel:P.get('nivel')||'',cat:P.get('cat')||'',libre:P.get('libre')==='1'};
  if(!['I','P','S'].includes(st.nivel))st.nivel='';if(!Object.prototype.hasOwnProperty.call(CAJA.cats,st.cat))st.cat='';st.q=st.q.slice(0,120);
  const qEl=$('lq'),nEl=$('lnv');qEl.maxLength=120;qEl.value=st.q;
  const setNv=v=>nEl.dkSet(v);setNv(st.nivel);
  const NV={I:'Infantil',P:'Primaria',S:'Secundaria y Bachillerato'};
  function render(){
-  const pool=TOOLS.filter(t=>(!st.nivel||CAJA.t[t.id][1].includes(st.nivel))&&(!st.cat||CAJA.t[t.id][0]===st.cat));
+  const pool=TOOLS.filter(t=>(!st.nivel||CAJA.t[t.id][1].includes(st.nivel))&&(!st.cat||CAJA.t[t.id][0]===st.cat)&&(!st.libre||CAJA.t[t.id][5]));
   const r=M.buscar(st.q,pool),list=r.exactas.length?r.exactas:r.parecidas,aprox=!r.exactas.length&&r.parecidas.length>0;
   const note=aprox?`<p class="aprox">Ninguna herramienta tiene todas las palabras de «${esc(st.q)}». Estas tienen alguna:</p>`:'';
-  $('lgrid').innerHTML=list.length?note+list.map(card).join(''):`<div class="empty"><p>No hay resultados${st.q?` para «${esc(st.q)}»`:''}.</p><p>Prueba con otra palabra o con lo que quieres hacer, por ejemplo «evaluar» o «vídeo»${st.nivel||st.cat?', o quita los filtros':''}.</p><button type="button" class="btn solid" data-reset>Ver todas</button></div>`;
+  $('lgrid').innerHTML=list.length?note+list.map(card).join(''):`<div class="empty"><p>No hay resultados${st.q?` para «${esc(st.q)}»`:''}.</p><p>Prueba con otra palabra o con lo que quieres hacer, por ejemplo «evaluar» o «vídeo»${st.nivel||st.cat||st.libre?', o quita los filtros':''}.</p><button type="button" class="btn solid" data-reset>Ver todas</button></div>`;
   document.querySelectorAll('#lcats button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.cat===st.cat));
-  const extra=st.nivel?NV[st.nivel]:'';
+  const extra=[st.nivel?NV[st.nivel]:'',st.libre?'Software libre':''].filter(Boolean).join(' · ');$('lsl').setAttribute('aria-pressed',st.libre);
   $('lcount').textContent=`${list.length} ${list.length===1?'herramienta':'herramientas'}${aprox?(list.length===1?' parecida':' parecidas'):''}${extra?' · '+extra:''}`;
-  const u=new URLSearchParams();if(st.q)u.set('q',st.q);if(st.nivel)u.set('nivel',st.nivel);if(st.cat)u.set('cat',st.cat);
+  const u=new URLSearchParams();if(st.q)u.set('q',st.q);if(st.nivel)u.set('nivel',st.nivel);if(st.cat)u.set('cat',st.cat);if(st.libre)u.set('libre','1');
   history.replaceState(null,'',location.pathname+(u.toString()?'?'+u:''));
  }
  qEl.addEventListener('input',()=>{st.q=qEl.value;render();});
  nEl.addEventListener('change',()=>{st.nivel=nEl.querySelector('input').value;render();});
  $('lcats').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;st.cat=b.dataset.cat;render();});
- document.addEventListener('click',e=>{if(e.target.closest('[data-reset]')){Object.assign(st,{q:'',nivel:'',cat:''});qEl.value='';setNv('');render();qEl.focus();}});
+ $('lsl').addEventListener('click',()=>{st.libre=!st.libre;render();});
+ document.addEventListener('click',e=>{if(e.target.closest('[data-reset]')){Object.assign(st,{q:'',nivel:'',cat:'',libre:false});qEl.value='';setNv('');render();qEl.focus();}});
  render();
  const ch=$('lcats').querySelector('[aria-pressed=true]');if(ch&&st.cat)$('lcats').scrollLeft+=ch.getBoundingClientRect().left-$('lcats').getBoundingClientRect().left-16;
 }
