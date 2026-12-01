@@ -1055,6 +1055,13 @@ def llms():
          f"- [Portfolio de Jorge Delgado Aguilera]({SITE}/)"]
     if SES_PUB: L.insert(len(L) - 2, f"- [Elige tu sesión]({WEB}/sesion/): sesiones completas por etapa, dispositivos y materia, con minutos, preparación y plan sin wifi")
     if POSTS: L.append(f"- [Actualidad]({WEB}/actualidad/): noticias de educación digital para docentes")
+    L += [f"- [Comparar herramientas]({WEB}/comparar/): dos o tres herramientas lado a lado, con lo que cambia entre ellas",
+          f"- [Alternativas]({WEB}/alternativas/): qué usar en lugar de una herramienta y cuándo conviene cada una",
+          f"- [Colecciones]({WEB}/colecciones/): herramientas agrupadas por situaciones de clase"]
+    nom = {t["id"]: split_name(t["n"])[0] for t in TOOLS}
+    L += ["", "## Colecciones", ""] + [f'- [{c["t"]}]({WEB}/colecciones/{c["slug"]}/): {c["d"]}' for c in COLECCIONES]
+    L += ["", "## Alternativas", ""] + [f'- [Alternativas a {nom[a]}]({WEB}/alternativas/{a}/): ' + " · ".join(f"{nom[b]} si {x}" for b, x in alts) + "."
+                                        for a, alts in ALTERNATIVAS.items()]
     for c in CATS:
         L += ["", f"## {c[1]}", "", c[2], ""]
         L += [f'- [{split_name(t["n"])[0]}]({WEB}/{t["id"]}/): {pri(F[t["id"]]["q"])}' for t in TOOLS if t["cs"] == c[0]]

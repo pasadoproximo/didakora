@@ -11,6 +11,34 @@ Herramientas: 165. Última revisión: noviembre de 2026.
 - [Sobre mí](https://didakora.es/sobre-mi/): quién hace Didákora y cómo se revisa
 - [Portfolio de Jorge Delgado Aguilera](https://pasadoproximo.github.io/)
 - [Actualidad](https://didakora.es/actualidad/): noticias de educación digital para docentes
+- [Comparar herramientas](https://didakora.es/comparar/): dos o tres herramientas lado a lado, con lo que cambia entre ellas
+- [Alternativas](https://didakora.es/alternativas/): qué usar en lugar de una herramienta y cuándo conviene cada una
+- [Colecciones](https://didakora.es/colecciones/): herramientas agrupadas por situaciones de clase
+
+## Colecciones
+
+- [Aula sin dispositivos](https://didakora.es/colecciones/aula-sin-dispositivos/): El alumnado no toca ninguna pantalla. Todo se hace desde tu ordenador, proyectado, o con tu móvil.
+- [Primer día de clase](https://didakora.es/colecciones/primer-dia-de-clase/): Para saber qué esperan del curso y que hablen todos, también quien no suele hacerlo.
+- [Evaluar sin examen](https://didakora.es/colecciones/evaluar-sin-examen/): Comprobaciones rápidas para decidir qué repasar antes de seguir.
+- [Jugar para repasar](https://didakora.es/colecciones/jugar-para-repasar/): Concursos, retos y puntos para repasar y motivar. Elige según haya o no dispositivos en clase.
+- [Si el alumnado no tiene correo](https://didakora.es/colecciones/sin-correo/): Ninguna pide al alumnado una cuenta con correo. Solo te registras tú, si hace falta.
+- [Tutoría y familias](https://didakora.es/colecciones/tutoria-y-familias/): Para organizar las tutorías y mantener informadas a las familias.
+- [Clase de idiomas](https://didakora.es/colecciones/clase-de-idiomas/): Para escuchar, leer, escribir y pronunciar, sin cuenta del alumnado.
+
+## Alternativas
+
+- [Alternativas a Kahoot!](https://didakora.es/alternativas/kahoot/): Plickers si quieres saber qué responde cada uno sin que usen dispositivos · Wayground si quieres que cada uno vaya a su ritmo, en clase o en casa · Blooket si buscas varios modos de juego con las mismas preguntas · Mentimeter si prefieres respuestas anónimas en vez de un concurso · Wooclap si quieres preguntar durante la explicación.
+- [Alternativas a Canva para Educación](https://didakora.es/alternativas/canva/): Genially si quieres que el resultado sea interactivo: juegos y escape rooms · Book Creator si el producto final es un libro con texto, audio y vídeo · Sway si tu centro trabaja con cuentas de Microsoft.
+- [Alternativas a Genially](https://didakora.es/alternativas/genially/): Canva para Educación si lo que necesitan es diseñar: pósteres, infografías y vídeos · Book Creator si van a escribir un libro digital · eXeLearning si eres tú quien prepara el recurso y lo quieres libre.
+- [Alternativas a Padlet](https://didakora.es/alternativas/padlet/): Mindomo si quieres que ordenen las ideas en un mapa mental y tienen la edad o la cuenta del centro · Stormboard si vais a votar las ideas después de reunirlas · Kialo Edu si lo que buscas es un debate con argumentos a favor y en contra · Wakelet si eres tú quien reúne enlaces y documentos para la clase.
+- [Alternativas a Google Forms](https://didakora.es/alternativas/gforms/): Microsoft Forms si tu centro trabaja con Microsoft y con Teams · Wayground si quieres el mismo cuestionario con formato de juego · Plickers si no hay dispositivos para el alumnado · Jotform si necesitas más tipos de campo y plantillas.
+- [Alternativas a Google Classroom](https://didakora.es/alternativas/classroom/): Microsoft Teams Educación si tu centro trabaja con cuentas de Microsoft · Moodle si tu administración ya ofrece una plataforma propia.
+- [Alternativas a ChatGPT](https://didakora.es/alternativas/chatgpt/): Gemini si tu centro tiene Google Workspace for Education · Microsoft Copilot Chat si tu centro tiene cuentas de Microsoft · NotebookLM si quieres que responda solo a partir de tus documentos · Claude si trabajas con textos largos.
+- [Alternativas a Scratch](https://didakora.es/alternativas/scratch/): ScratchJr si son pequeños y trabajan con tablet · Blockly Games si prefieres retos guiados que no piden cuenta · Code.org si quieres cursos completos con un código de clase · Snap! si ya dominan Scratch y necesitan conceptos más avanzados.
+- [Alternativas a Wordwall](https://didakora.es/alternativas/wordwall/): Educaplay si quieres mapas para localizar o sopas de letras · Kahoot! si buscas un concurso en directo con toda la clase · GCompris si son de Infantil o de los primeros cursos de Primaria.
+- [Alternativas a DeepL](https://didakora.es/alternativas/deepl/): Traductor de Google si hay que traducir una imagen, un documento o una web · Apertium si prefieres un traductor libre, con catalán y gallego.
+- [Alternativas a Unsplash](https://didakora.es/alternativas/unsplash/): Pexels si además de fotos necesitas vídeos · Pixabay si buscas ilustraciones o música · Wikimedia Commons si necesitas mapas o documentos históricos · Openverse si quieres buscar en varios bancos con licencias abiertas.
+- [Alternativas a CapCut](https://didakora.es/alternativas/capcut/): Clipchamp si tu centro trabaja con Microsoft y editáis en el navegador · Stop Motion Studio si quieres animación foto a foto y sin cuentas.
 
 ## Participar y repasar
 
