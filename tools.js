@@ -533,7 +533,7 @@ const TOOLS = [
     p:"Convierte un texto en una locución con voces de IA muy naturales en español y en muchos otros idiomas.",
     i:["Versión en audio de una lectura","Diálogo entre personajes históricos","Locución de un vídeo o una presentación"],
     coste:"Plan gratuito con límites (unos 10 minutos al mes)", datos:"No subas la voz de nadie sin su permiso" },
-  { id:"loom", rev:"2026-11-24", edad:"Desde 16 años", edadTxt:"16 años", edadUrl:"https://www.atlassian.com/legal/atlassian-customer-agreement", s:"docente", cat:"crear", st:"vigente", n:"Loom", url:"https://www.loom.com",
+  { id:"loom", rev:"2026-12-01", edad:"Desde 16 años", edadTxt:"16 años", edadUrl:"https://www.atlassian.com/legal/atlassian-customer-agreement", s:"docente", cat:"crear", st:"vigente", n:"Loom", url:"https://www.loom.com",
     p:"Graba la pantalla y tu cámara a la vez y lo comparte con un enlace.",
     i:["Explicaciones para el aula invertida","Tutorial de una herramienta","Comentarios en vídeo sobre un trabajo"],
     coste:"Plan gratuito con límites y 75 % de descuento en licencias de aula para docentes", datos:"Cuidado con mostrar datos en pantalla" },
