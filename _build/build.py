@@ -21,7 +21,7 @@ WEB = "https://didakora.es" if not B else SITE + B  # dirección pública de Did
 # Contador de visitas de Jorge (GoatCounter, sin cookies; el mismo que el portfolio). No cuenta en local.
 # Las visitas se apuntan como «didakora.es/ruta» para no mezclarse con las del portfolio, que tienen las mismas rutas («/»).
 GOATCOUNTER = '<script>window.goatcounter={path:function(p){return location.host+p}}</script><script data-goatcounter="https://pasadoproximo.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>'
-V = "134"  # versión de didakora.css / didakora.js
+V = "135"  # versión de didakora.css / didakora.js
 
 d = json.loads(subprocess.check_output(["node", "-e",
     "const s=require('fs').readFileSync(process.argv[1],'utf8');const d=new Function(s+';return {SECTIONS,TOOLS,CHANGES,RECIENTES:typeof RECIENTES==`undefined`?[]:RECIENTES}')();process.stdout.write(JSON.stringify(d))",
@@ -935,9 +935,9 @@ def caja_boletin():
     return f'''
  <section class="bol" aria-labelledby="h-bol">
   <div class="bol-tx"><span class="bol-et">Boletín</span><h2 id="h-bol">Lo nuevo de Didákora, cada semana en tu correo</h2>
-   <p>Los posts de la semana, las herramientas que entran en el catálogo y lo que cambia en las que ya usas. Un correo a la semana como mucho.</p></div>
-  <div class="bol-f"><a class="btn solid" href="{BOLETIN_URL}" target="_blank" rel="noopener">Suscribirme {ICO["arrow"]}</a>
-   <small>Te lleva a beehiiv, el servicio que envía el boletín. Te das de baja con un clic. <a href="{B}/privacidad/">Privacidad</a></small></div>
+   <p>Los posts de la semana, las herramientas que entran en el catálogo y lo que cambia en las que ya usas. Un correo a la semana como mucho.</p>
+   <div class="bol-f"><a class="btn solid" href="{BOLETIN_URL}" target="_blank" rel="noopener">Suscribirme {ICO["arrow"]}</a>
+    <small>Gratis. Te das de baja con un clic. <a href="{B}/privacidad/">Privacidad</a></small></div></div>
  </section>'''
 def pagina_post(p, path):
     s = post_slug(p)
