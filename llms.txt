@@ -2,7 +2,7 @@
 
 > Catálogo de herramientas digitales para docentes de Infantil, Primaria, Secundaria y Bachillerato en España. Cada ficha explica qué es la herramienta, para qué sirve en clase, en qué dispositivos funciona, si pide cuenta y la edad mínima cuando sus condiciones la indican. La hace Jorge Delgado Aguilera, profesor de Geografía e Historia y diseñador de materiales educativos digitales. Un equipo de agentes de IA le propone cambios y él los comprueba antes de publicarlos.
 
-Herramientas: 166. Última revisión: diciembre de 2026.
+Herramientas: 167. Última revisión: diciembre de 2026.
 
 ## Páginas principales
 
@@ -135,6 +135,7 @@ Herramientas propias de Geografía e Historia, Ciencias, Idiomas, Educación Fí
 - [Polypad](https://didakora.es/polypad/): Polypad es una colección de materiales manipulativos digitales de Amplify.
 - [phyphox](https://didakora.es/phyphox/): phyphox convierte el móvil en un laboratorio: usa sus sensores para medir en experimentos de física.
 - [Falstad](https://didakora.es/falstad/): Falstad es un simulador de circuitos eléctricos y electrónicos, libre y gratuito.
+- [Seeing Theory](https://didakora.es/seeingtheory/): Seeing Theory, que en español se llama Viendo la Teoría, es una introducción visual a la probabilidad y la estadística creada en la Universidad de Brown.
 - [MuseScore](https://didakora.es/musescore/): MuseScore es un programa libre y gratuito para escribir, editar y reproducir partituras.
 - [Incredibox](https://didakora.es/incredibox/): Incredibox es una aplicación para crear música arrastrando sonidos sobre unos personajes animados.
 - [Chrome Music Lab](https://didakora.es/musiclab/): Chrome Music Lab es una web de Google con experimentos para aprender música jugando.
