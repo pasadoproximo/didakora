@@ -21,7 +21,7 @@ WEB = "https://didakora.es" if not B else SITE + B  # dirección pública de Did
 # Contador de visitas de Jorge (GoatCounter, sin cookies; el mismo que el portfolio). No cuenta en local.
 # Las visitas se apuntan como «didakora.es/ruta» para no mezclarse con las del portfolio, que tienen las mismas rutas («/»).
 GOATCOUNTER = '<script>window.goatcounter={path:function(p){return location.host+p}}</script><script data-goatcounter="https://pasadoproximo.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>'
-V = "139"  # versión de didakora.css / didakora.js
+V = "140"  # versión de didakora.css / didakora.js
 
 d = json.loads(subprocess.check_output(["node", "-e",
     "const s=require('fs').readFileSync(process.argv[1],'utf8');const d=new Function(s+';return {SECTIONS,TOOLS,CHANGES,RECIENTES:typeof RECIENTES==`undefined`?[]:RECIENTES}')();process.stdout.write(JSON.stringify(d))",
@@ -583,6 +583,7 @@ def sesion():
     print("· pdf:", pdf.todos(SESIONES, APA, MAT, MET, ETN, corto), "sesiones nuevas o cambiadas")
 
 # ---------------------------------------------------------------- fichas
+from videos import VIDEOS   # tutoriales en vídeo (videos.py)
 from fichas import F   # «Qué es», usos y (para docente y recursos) dispositivos y cuenta
 faltan = [t["id"] for t in TOOLS if t["id"] not in F]
 assert not faltan, f"Faltan fichas en _build/fichas.py: {faltan}"
@@ -692,6 +693,20 @@ def comprobar_alternativas():
     salen = {o["id"] for t in TOOLS for o in alternativas_de(t)}
     faltan = [t["id"] for t in TOOLS if t["id"] not in salen]
     if faltan: sys.exit(f"Alternativas: {', '.join(faltan)} no sale como alternativa en ninguna ficha")
+def bloque_video(t):
+    """tarjeta del vídeo tutorial (diseño D): portada propia y el reproductor de YouTube sin cookies solo al pulsar (didakora.js)"""
+    v = VIDEOS.get(t["id"])
+    if not v: return ""
+    play = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>'
+    filas = [("Canal", v["canal"]), ("Publicado", v["fecha"] + ", en YouTube"), ("Qué enseña", v["ensena"])] + ([("Idioma", v["idioma"])] if v.get("idioma") else [])
+    dl = "".join(f'<div><dt>{k}</dt><dd>{esc(x)}</dd></div>' for k, x in filas)
+    ytx = f' data-ytx="{esc(v["ytx"])}"' if v.get("ytx") else ""
+    return (f'<section class="fb fv" aria-labelledby="h-vid"><div class="fv-t"><h2 id="h-vid">Cómo se usa, en pocos minutos</h2>'
+            f'<p class="sub">Un tutorial para empezar en clase sin perder tiempo.</p></div>'
+            f'<div class="fv-v"><button type="button" class="vd" data-yt="{esc(v["yt"])}"{ytx} aria-label="Ver el tutorial: {esc(v["titulo"])}">'
+            f'<img src="{B}/video/{t["id"]}.jpg" alt="" width="960" height="540" loading="lazy"><span class="vd-p">{play}</span>'
+            f'<span class="vd-t"><b>{esc(v["titulo"])}</b><span>{v["dur"]}</span></span></button></div>'
+            f'<div class="fv-c"><p class="lab2">Sobre el vídeo</p><dl>{dl}</dl></div></section>')
 def ficha(t):
     nm, alias = split_name(t["n"]); c = CAT[t["cs"]]; aula = t["s"] == "aula"; f = F[t["id"]]
     disp = t["disp"] if aula else f["disp"]; cta = t["cta"] if aula else f["cta"]
@@ -724,10 +739,10 @@ def ficha(t):
   <span class="lg xl">{logo(t, 44)}</span>
   <h1>{esc(nm)}{f" <small>{esc(alias)}</small>" if alias else ""}</h1>
  </section>
- <div class="fg">
+ <div class="fg{" conv" if t["id"] in VIDEOS else ""}">
   <section class="fb fq"><h2>Qué es {esc(nm)}</h2><p>{esc(f["q"])}</p>{fuente_q(f)}{compartir(f"{nm}: qué es y para qué sirve en clase", f'/{t["id"]}/', "c")}</section>
   <aside class="fb fa"><h2>Ficha rápida</h2><dl>{dl}</dl></aside>
-  <section class="fb fu" aria-label="Para qué lo puedes usar"><ul>{usos}</ul></section>
+  <section class="fb fu" aria-label="Para qué lo puedes usar"><ul>{usos}</ul></section>{bloque_video(t)}
  </div>
  <p class="go"><a class="btn solid" href="{esc(t["url"])}" rel="noopener" target="_blank">Ir a {esc(nm)} {ICO["ext"]}</a>{boton_caja("h", t["id"])}</p>{en_sesiones(t)}{saber_mas(f)}
  <section class="sec alt" aria-labelledby="h-alt"><h2 id="h-alt">Herramientas alternativas</h2><div class="tcg">{"".join(card(o) for o in alts)}</div>
