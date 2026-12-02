@@ -1,0 +1,127 @@
+{
+  "slug": "calendario-adviento-digital-clase",
+  "titulo": "Calendario de Adviento digital para clase. 6 opciones.",
+  "fecha": "2026-12-02",
+  "numero": 14,
+  "etiqueta": "Herramientas",
+  "entradilla": "Un calendario de Adviento digital para clase es una página con una casilla por día que esconde un reto, un vídeo o una pregunta. Te contamos seis formas de montarlo, con cuenta y sin ella.",
+  "descripcion": "Seis herramientas para un calendario de Adviento digital para clase. Cuáles piden cuenta, cuáles abren cada casilla en su día y cómo montarlo.",
+  "miniatura": {
+    "src": "img/miniatura.jpg"
+  },
+  "portada": {
+    "src": "img/portada.jpg",
+    "alt": "Calendario de Adviento de sobres de papel numerados colgados en la pared con ramitas de abeto",
+    "credito": "Foto: Nati · Licencia de Pexels, modificada",
+    "url_credito": "https://www.pexels.com/photo/paper-envelopes-with-christmas-decorations-19312033/"
+  },
+  "bloques": [
+    {
+      "tipo": "texto",
+      "etiqueta": "La idea",
+      "titulo": "¿Qué es un calendario de Adviento digital?",
+      "texto": "Es lo mismo que el de papel, pero en una pantalla. Tiene una casilla por día y detrás de cada una pones un reto, una pregunta o un vídeo. Lo abres al empezar la clase y se convierte en la rutina del último tramo del trimestre.\n\nOutilstice, una web francesa de herramientas digitales para docentes, actualizó el 27 de noviembre de 2026 su comparativa de herramientas para hacerlo. La hemos revisado con dos preguntas en la cabeza. ¿Hace falta cuenta? ¿Las casillas se abren solas en su día?\n\nDiciembre ya ha empezado, pero llegas a tiempo. El calendario puede arrancar el día que quieras.",
+      "fuente": {
+        "nombre": "Outilstice",
+        "url": "https://outilstice.com/es/outils-pour-creer-un-calendrier-de-lavent-en-ligne/"
+      }
+    },
+    {
+      "tipo": "lista",
+      "etiqueta": "Las herramientas",
+      "titulo": "6 opciones para tu calendario de Adviento digital",
+      "items": [
+        {
+          "titulo": "AdventMyFriend",
+          "texto": "Gratis, en español y sin cuenta. Solo pide tu correo para mandarte el enlace de edición. Cada casilla se abre en su fecha y admite texto, fotos, enlaces y vídeos de YouTube o Vimeo. Eliges cuántas casillas tiene, así que lo ajustas a los días de clase que quedan.",
+          "url": "https://adventmyfriend.com/es/",
+          "ficha": null
+        },
+        {
+          "titulo": "MyAdvent",
+          "texto": "Tampoco pide cuenta. El plan gratis admite texto, fotos, vídeos de YouTube y mensajes de voz cortos. Tú eliges la fecha de inicio y la de fin. Está en inglés y alemán.",
+          "url": "https://www.myadvent.net/en/",
+          "ficha": null
+        },
+        {
+          "titulo": "Genially",
+          "texto": "Para un calendario con más diseño. Lo creas con tu cuenta desde una plantilla de Navidad o de cero. El alumnado solo necesita el enlace. Las casillas no se bloquean por fecha. Si lo mandas a las familias, pueden ver las sorpresas antes de tiempo.",
+          "url": "https://genially.com",
+          "ficha": "genially"
+        },
+        {
+          "titulo": "Digipad o Padlet",
+          "texto": "Un muro al que sumas una casilla cada mañana, antes de que llegue la clase. Así nada se adelanta. Digipad es gratis, libre y se usa con o sin cuenta, aunque está en francés. Si lo prefieres en español, Padlet sirve igual.",
+          "url": "https://digipad.app/",
+          "ficha": "padlet"
+        },
+        {
+          "titulo": "Wordwall o LearningApps",
+          "texto": "No son calendarios, pero llenan las casillas. Creas una ruleta, un emparejamiento o un cuestionario corto para cada día y pegas su enlace en la casilla. La versión gratis de Wordwall limita el número de actividades. [LearningApps](https://learningapps.org/) es gratis y está en español.",
+          "url": "https://wordwall.net/es",
+          "ficha": "wordwall"
+        },
+        {
+          "titulo": "Canva con códigos QR",
+          "texto": "El calendario en la pared. Lo diseñas en Canva, lo imprimes y pegas en cada casilla un código QR que lleva al vídeo o a la actividad del día. Los códigos los sacas con cualquier generador gratuito.",
+          "url": "https://www.canva.com/education/",
+          "ficha": "canva"
+        }
+      ],
+      "fuente": {
+        "nombre": "Outilstice",
+        "url": "https://outilstice.com/es/outils-pour-creer-un-calendrier-de-lavent-en-ligne/"
+      }
+    },
+    {
+      "tipo": "texto",
+      "etiqueta": "Para elegir",
+      "titulo": "¿Con cuenta o sin cuenta?",
+      "texto": "Lo primero es si las casillas se abren solas. AdventMyFriend y MyAdvent lo controlan por ti. En Genially, Wordwall o Canva no hay bloqueo, así que alguien puede adelantarse. Con un muro como Digipad o Padlet, basta con no publicar la casilla hasta su día.\n\nLo segundo es quién necesita cuenta. En todas, como mucho la crea el docente. El alumnado solo abre un enlace o escanea un código. Genially, Padlet, Wordwall y Canva están en amarillo en la [guía de protección de datos del INTEF](https://didakora.es/semaforo/) porque piden registro. Antes de usarlas, consulta qué permite tu centro.\n\nY no subas fotos ni voces del alumnado. El calendario se comparte con un enlace y no sabes adónde llegará."
+    },
+    {
+      "tipo": "pasos",
+      "tono": "hielo",
+      "etiqueta": "Paso a paso",
+      "titulo": "Cómo hacer un calendario de Adviento digital en 4 pasos",
+      "intro": "Una propuesta nuestra, para cualquier materia y con la herramienta que elijas.",
+      "pasos": [
+        {
+          "titulo": "Cuenta los días",
+          "texto": "Mira cuántos días de clase quedan hasta las vacaciones. Ese es el número de casillas. No hace falta llegar al 24."
+        },
+        {
+          "titulo": "Prepara todo el contenido de una vez",
+          "texto": "Decide antes de empezar qué va detrás de cada casilla. Un reto de cálculo, una palabra en inglés, una pregunta de repaso del trimestre o un vídeo corto. Mejor cosas breves, para el principio de la clase."
+        },
+        {
+          "titulo": "Guarda lo gordo para el final",
+          "texto": "Si el calendario lleva un enigma, no pongas la solución hasta el último día. En las herramientas sin bloqueo cualquiera puede abrir todas las casillas."
+        },
+        {
+          "titulo": "Ábrelo cada día con la clase",
+          "texto": "Proyecta la casilla del día al empezar o compártela por enlace o QR. Al acabar, guarda una copia de lo que te sirva. AdventMyFriend borra los calendarios de la temporada el 1 de marzo."
+        }
+      ],
+      "ejemplo": "En Inglés, cada casilla esconde una palabra de Navidad con un minijuego de Wordwall para practicarla. El último día, una frase que solo se entiende con todas las palabras del calendario."
+    }
+  ],
+  "fuentes": [
+    {
+      "nombre": "Outilstice · Calendario de Adviento digital para el aula, actualizado el 27-11-2026 (consultada el 02-12-2026)",
+      "url": "https://outilstice.com/es/outils-pour-creer-un-calendrier-de-lavent-en-ligne/"
+    },
+    {
+      "nombre": "AdventMyFriend (consultada el 02-12-2026)",
+      "url": "https://adventmyfriend.com/es/"
+    },
+    {
+      "nombre": "MyAdvent · Planes (consultada el 02-12-2026)",
+      "url": "https://www.myadvent.net/en/"
+    },
+    {
+      "nombre": "La Digitale · Digipad (consultada el 02-12-2026)",
+      "url": "https://ladigitale.dev/"
+    }
+  ]
+}
