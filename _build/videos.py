@@ -271,4 +271,13 @@ VIDEOS = {
     "seeingtheory": dict(mp4=True, titulo="Seeing Theory, paso a paso", dur="1:09", canal="Didákora",
                          fecha="2 de diciembre de 2026",
                          ensena="Los seis capítulos y la simulación de la moneda: pocos lanzamientos engañan, cien se acercan a la probabilidad real"),
+    # IA: vídeos de docentes o para docentes (Jorge, 2-12-2026)
+    "claude": dict(yt="XrozKEOViYo", titulo="Un juego educativo de inglés con Claude", dur="11:43", canal="Instituto en Educación y Formación Profesional",
+        fecha="1 de abril de 2026", ensena="Cómo pedir a Claude un juego interactivo de vocabulario en inglés para niños de 7 u 8 años y publicarlo gratis en Google Sites"),
+    "gamma": dict(yt="bqO2BRIyb4Y", titulo="Gamma para preparar presentaciones de clase", dur="4:47", canal="Ángel | Gestión de Aula, docente",
+        fecha="30 de diciembre de 2025", ensena="Generar una presentación de clase desde una instrucción, revisar el esquema antes de crearla y editar las diapositivas resultantes"),
+    "notebooklm": dict(yt="BEiM_SllGMA", titulo="Gemini Notebook: tutorial para profes", dur="6:37", canal="Profe IA en el Aula, docente",
+        fecha="16 de octubre de 2026", ensena="Crear un cuaderno con tus fuentes, pedir una propuesta didáctica sin inventar datos y generar audios, vídeos, mapas mentales, cuestionarios e infografías"),
+    "suno": dict(yt="2eEzSZfLkuM", titulo="Canciones para Primaria con Suno", dur="10:16", canal="Colegio Británico de Aragón, docente",
+        fecha="23 de junio de 2026", ensena="Una tutora de 1.º de Primaria crea en Suno una canción para aprender las horas en punto y las medias adaptada a su unidad didáctica"),
 }
