@@ -673,6 +673,8 @@ const TOOLS = [
     d:"Situaciones de aprendizaje con plantillas, guías y rúbricas, desde Infantil hasta FP." },
   { id:"bnescolar", rev:"2026-11-24", s:"recursos", cat:"sa", st:"nueva", n:"BNEscolar", url:"https://bnescolar.bne.es/",
     d:"Reúne secuencias, talleres, desafíos y vídeos con fondos de la Biblioteca Nacional.", coste:"Gratuito", datos:"Carga Google Analytics antes de elegir en el aviso de cookies: no registres al alumnado en «Mi BNEscolar»" },
+  { id:"matesgg", rev:"2026-12-02", s:"recursos", cat:"sa", st:"nueva", n:"MatesGG (INTEF)", url:"https://intef.es/recursos-educativos/matesgg/",
+    d:"Materiales de GeoGebra con su guía didáctica, de Infantil a Bachillerato, de la FESPM y el INTEF." },
   { id:"pixabay", rev:"2026-11-24", edad:"Desde 13 años", edadTxt:"13 años o la edad mínima para consentir en cada país", edadUrl:"https://pixabay.com/service/terms/", s:"recursos", cat:"img", st:"vigente", n:"Pixabay", url:"https://pixabay.com/es/",
     d:"Imágenes, vídeos, ilustraciones y música libres de derechos." },
   { id:"musopen", rev:"2026-11-26", edad:"Desde 13 años", edadTxt:"13 años para registrarse. Para descargar partituras no hace falta cuenta", edadUrl:"https://musopen.org/privacy/", s:"recursos", cat:"img", st:"nueva", n:"Musopen", url:"https://musopen.org/es/",
@@ -719,6 +721,7 @@ const TOOLS = [
 // herramienta, se pone la primera con un texto corto, como el de las destacadas; en q van 2 a 4 búsquedas típicas de un docente
 // (probar_buscador.js comprueba que salga entre las 5 primeras). Como mucho 12: se quita la última.
 const RECIENTES = [
+  { id:"matesgg", txt:"Actividades de GeoGebra con guía, por curso.", q:["actividades de geogebra", "recursos de matemáticas", "materiales de matemáticas por curso"] },
   { id:"ptable", txt:"Tabla periódica interactiva en español.", q:["tabla periódica", "elementos químicos", "configuración electrónica", "isótopos"] },
   { id:"virtualmusical", txt:"Instrumentos que se tocan en el navegador.", q:["piano virtual", "instrumentos virtuales", "tocar el xilófono", "afinador de guitarra"] },
   { id:"biomodel", txt:"Modelos 3D de biomoléculas para Biología.", q:["moléculas en 3D", "estructura del ADN", "biomoléculas", "modelos moleculares"] },
@@ -729,8 +732,7 @@ const RECIENTES = [
   { id:"shotcut", txt:"Otro editor de vídeo libre, sin internet ni cuenta.", q:["editor de vídeo", "editar vídeo sin internet", "vídeo libre"] },
   { id:"typingclub", txt:"Mecanografía con un curso en español.", q:["mecanografía", "aprender a teclear", "teclado"] },
   { id:"vibecoding", txt:"Apps hechas con IA por docentes, con semáforo de privacidad.", q:["aplicaciones hechas con ia", "repositorio de aplicaciones", "vibe coding"] },
-  { id:"musopen", txt:"Partituras y música clásica libres de derechos.", q:["partituras gratis", "música clásica", "música libre de derechos"] },
-  { id:"mindmup", txt:"Mapas mentales sin crear cuenta.", q:["mapa mental", "mapa mental sin registro", "lluvia de ideas"] }
+  { id:"musopen", txt:"Partituras y música clásica libres de derechos.", q:["partituras gratis", "música clásica", "música libre de derechos"] }
 ];
 
 const CHANGES = [
@@ -753,7 +755,7 @@ const CHANGES = [
 // Revisado en octubre de 2026. Añadir aquí el id cuando una herramienta nueva sea específica de una materia.
 const AREAS = {
   geohis: { n:"Geografía e Historia", ids:["artsculture","visitas","earth","geacron","rah","delmundo","kgeography","ancientearth","europeana","sketchfab","academiaplay","atlasign","minecraftedu"] },
-  ciencias: { n:"Ciencias y Matemáticas", ids:["geogebra","desmos","phet","gizmos","anatomy3d","vertebrados","stellarium","polypad","phyphox","falstad","seeingtheory","biomodel","ptable"] },
+  ciencias: { n:"Ciencias y Matemáticas", ids:["geogebra","desmos","phet","gizmos","anatomy3d","vertebrados","stellarium","polypad","phyphox","falstad","seeingtheory","biomodel","ptable","matesgg"] },
   tecno: { n:"Tecnología y Programación", ids:["tinkercad","wokwi","scratch","scratchjr","snap","blockly","codeorg","appinventor","thunkable","cospaces","coppelia","librecad","makecode","learningml","falstad"] },
   arte: { n:"Música y Arte", ids:["musescore","incredibox","musiclab","musictheory","suno","artsculture","visitas","europeana","sketchfab","academiaplay","learningmusic","virtualmusical","krita","gimp","musopen"] },
   idiomas: { n:"Idiomas", ids:["lekids","leteens","writeimprove","tv5monde","dwdeutsch","duolingo","forvo","collatinus","deepl","dicta","gtranslate","apertium","languagetool","immersive"] },
