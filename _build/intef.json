@@ -1407,6 +1407,16 @@
     }
    ],
    "n": ""
+  },
+  "ptable": {
+   "u": [
+    {
+     "c": "verde",
+     "t": "Solo la opción sin registro y sin aportar datos personales",
+     "p": 36
+    }
+   ],
+   "n": ""
   }
  }
 }

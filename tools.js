@@ -363,6 +363,10 @@ const TOOLS = [
     a:"Gira y amplía modelos 3D de glúcidos, lípidos, proteínas y ácidos nucleicos.",
     i:["Girar la doble hélice del ADN y localizar sus bases","Comparar un monosacárido con un polisacárido","Ver cómo se pliega una proteína como la hemoglobina"],
     c:"4.º ESO y Bachillerato", disp:"Uno por alumno o pareja (ordenador), o proyectado", cta:"No necesita" },
+  { id:"ptable", rev:"2026-12-02", s:"aula", cat:"cienc", st:"nueva", n:"Ptable", url:"https://ptable.com/?lang=es",
+    a:"Consulta las propiedades, los electrones, los isótopos y los compuestos de cada elemento en una tabla periódica interactiva.",
+    i:["Buscar los datos de un elemento para una ficha","Ver la configuración electrónica al explicarla","Comparar los isótopos de un elemento"],
+    c:"ESO y Bachillerato", disp:"Uno por alumno o pareja, o proyectado", cta:"No necesita", coste:"Gratuito, con un anuncio que se puede cerrar", datos:"Muestra un anuncio de Google que se puede cerrar" },
   // --- Música y Arte
   { id:"musescore", rev:"2026-10-23", s:"aula", cat:"arte", st:"vigente", n:"MuseScore", url:"https://musescore.org/es",
     a:"Escribe, edita y escucha partituras.",
@@ -715,6 +719,7 @@ const TOOLS = [
 // herramienta, se pone la primera con un texto corto, como el de las destacadas; en q van 2 a 4 búsquedas típicas de un docente
 // (probar_buscador.js comprueba que salga entre las 5 primeras). Como mucho 12: se quita la última.
 const RECIENTES = [
+  { id:"ptable", txt:"Tabla periódica interactiva en español.", q:["tabla periódica", "elementos químicos", "configuración electrónica", "isótopos"] },
   { id:"virtualmusical", txt:"Instrumentos que se tocan en el navegador.", q:["piano virtual", "instrumentos virtuales", "tocar el xilófono", "afinador de guitarra"] },
   { id:"biomodel", txt:"Modelos 3D de biomoléculas para Biología.", q:["moléculas en 3D", "estructura del ADN", "biomoléculas", "modelos moleculares"] },
   { id:"seeingtheory", txt:"Probabilidad y estadística con simulaciones visuales.", q:["probabilidad", "simulador de estadística", "lanzar una moneda", "distribuciones de probabilidad"] },
@@ -725,8 +730,7 @@ const RECIENTES = [
   { id:"typingclub", txt:"Mecanografía con un curso en español.", q:["mecanografía", "aprender a teclear", "teclado"] },
   { id:"vibecoding", txt:"Apps hechas con IA por docentes, con semáforo de privacidad.", q:["aplicaciones hechas con ia", "repositorio de aplicaciones", "vibe coding"] },
   { id:"musopen", txt:"Partituras y música clásica libres de derechos.", q:["partituras gratis", "música clásica", "música libre de derechos"] },
-  { id:"mindmup", txt:"Mapas mentales sin crear cuenta.", q:["mapa mental", "mapa mental sin registro", "lluvia de ideas"] },
-  { id:"kdenlive", txt:"Editor de vídeo libre, con títulos y subtítulos.", q:["editar vídeo", "editor de vídeo gratis", "montar vídeo", "subtítulos"] }
+  { id:"mindmup", txt:"Mapas mentales sin crear cuenta.", q:["mapa mental", "mapa mental sin registro", "lluvia de ideas"] }
 ];
 
 const CHANGES = [
@@ -749,7 +753,7 @@ const CHANGES = [
 // Revisado en octubre de 2026. Añadir aquí el id cuando una herramienta nueva sea específica de una materia.
 const AREAS = {
   geohis: { n:"Geografía e Historia", ids:["artsculture","visitas","earth","geacron","rah","delmundo","kgeography","ancientearth","europeana","sketchfab","academiaplay","atlasign","minecraftedu"] },
-  ciencias: { n:"Ciencias y Matemáticas", ids:["geogebra","desmos","phet","gizmos","anatomy3d","vertebrados","stellarium","polypad","phyphox","falstad","seeingtheory","biomodel"] },
+  ciencias: { n:"Ciencias y Matemáticas", ids:["geogebra","desmos","phet","gizmos","anatomy3d","vertebrados","stellarium","polypad","phyphox","falstad","seeingtheory","biomodel","ptable"] },
   tecno: { n:"Tecnología y Programación", ids:["tinkercad","wokwi","scratch","scratchjr","snap","blockly","codeorg","appinventor","thunkable","cospaces","coppelia","librecad","makecode","learningml","falstad"] },
   arte: { n:"Música y Arte", ids:["musescore","incredibox","musiclab","musictheory","suno","artsculture","visitas","europeana","sketchfab","academiaplay","learningmusic","virtualmusical","krita","gimp","musopen"] },
   idiomas: { n:"Idiomas", ids:["lekids","leteens","writeimprove","tv5monde","dwdeutsch","duolingo","forvo","collatinus","deepl","dicta","gtranslate","apertium","languagetool","immersive"] },
