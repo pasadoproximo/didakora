@@ -66,7 +66,7 @@ const TOOLS = [
     a:"Responde levantando una tarjeta de papel y el profesor las escanea con el móvil.",
     i:["Evaluación rápida en aulas sin ordenadores","Comprobar ideas previas","Registro de respuestas por alumno"],
     c:"Toda la etapa", disp:"Ninguno: solo el móvil del profesor", cta:"No necesita" },
-  { id:"blooket", rev:"2026-10-23", s:"aula", cat:"part", st:"nueva", n:"Blooket", url:"https://www.blooket.com",
+  { id:"blooket", rev:"2026-12-02", s:"aula", cat:"part", st:"nueva", n:"Blooket", url:"https://www.blooket.com",
     a:"Repasa preguntas en distintos modos de juego, por equipos o individualmente.",
     i:["Repaso gamificado de vocabulario","Competición entre grupos","Tarea de repaso en casa"],
     c:"1.º y 2.º ESO", disp:"Uno por alumno", cta:"No necesita para jugar en directo" },

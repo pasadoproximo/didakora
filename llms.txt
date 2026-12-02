@@ -50,7 +50,7 @@ Cuestionarios, juegos y concursos para participar en clase y repasar.
 - [Wooclap](https://didakora.es/wooclap/): Wooclap convierte la explicación en una conversación.
 - [Mentimeter](https://didakora.es/mentimeter/): Mentimeter es una herramienta de presentaciones interactivas.
 - [Plickers](https://didakora.es/plickers/): Plickers permite hacer preguntas rápidas a toda la clase sin que el alumnado use dispositivos.
-- [Blooket](https://didakora.es/blooket/): Blooket propone cuestionarios con distintos modos de juego, como carreras, torres o tiendas.
+- [Blooket](https://didakora.es/blooket/): Blooket es una plataforma de cuestionarios en forma de juego: las mismas preguntas se juegan en distintos modos, como carreras, torres o tiendas.
 - [Wordwall](https://didakora.es/wordwall/): Wordwall sirve para crear actividades interactivas e imprimibles a partir de plantillas.
 - [Educaplay](https://didakora.es/educaplay/): Educaplay sirve para crear y compartir actividades interactivas: crucigramas, sopas de letras, mapas interactivos, relacionar o completar frases.
 - [Edpuzzle](https://didakora.es/edpuzzle/): Edpuzzle convierte cualquier vídeo en una lección interactiva.
