@@ -658,6 +658,40 @@ def pagina_semaforo():
  {sec}
 </main>"""
     write("semaforo/index.html", head("Semáforo de privacidad: guía del INTEF y herramientas · Didákora", "Qué color da la guía de protección de datos del INTEF a cada herramienta de Didákora y en qué condiciones se puede usar.", "/semaforo/") + body + foot())
+# alternativas fijadas a mano (id de la ficha → sus tres alternativas, en orden; la primera abre «Comparar»).
+# Las demás fichas siguen con la rueda. Música y Arte, desde el 2-12-2026 (T-20261202-08): música con música, dibujo con dibujo.
+# Kdenlive, desde el 2-12-2026 (T-20261202-14): para que Kinovea, la única de Educación Física, salga como alternativa en alguna ficha.
+ALT_FIJAS = {
+    "virtualmusical": ["musiclab", "incredibox", "learningmusic"],
+    "musescore": ["musiclab", "learningmusic", "musictheory"],
+    "incredibox": ["musiclab", "learningmusic", "virtualmusical"],
+    "musiclab": ["incredibox", "virtualmusical", "learningmusic"],
+    "musictheory": ["learningmusic", "musescore", "virtualmusical"],
+    "learningmusic": ["musiclab", "musictheory", "incredibox"],
+    "librecad": ["tinkercad", "krita", "gimp"],
+    "krita": ["gimp", "librecad", "canva"],
+    "gimp": ["krita", "canva", "librecad"],
+    "kdenlive": ["shotcut", "clipchamp", "kinovea"],
+}
+def alternativas_de(t):
+    if t["id"] in ALT_FIJAS: return [BYID[a] for a in ALT_FIJAS[t["id"]]]
+    # alternativas en rueda: las siguientes del mismo apartado (y luego de la categoría), así toda herramienta
+    # aparece como alternativa en alguna ficha y no salen siempre las mismas tres
+    def ring(group):
+        i = group.index(t); return [group[(i + k) % len(group)] for k in range(1, len(group))]
+    same = ring([o for o in TOOLS if o["sub"] == t["sub"] and o["cs"] == t["cs"]])
+    return (same + [o for o in ring([o for o in TOOLS if o["cs"] == t["cs"]]) if o not in same])[:3]
+def comprobar_alternativas():
+    # ALT_FIJAS bien escrito y toda herramienta como alternativa en alguna ficha
+    for i, l in ALT_FIJAS.items():
+        malos = [x for x in [i] + l if x not in BYID]
+        if malos: sys.exit(f"ALT_FIJAS: no existe {', '.join(malos)}")
+        if i in l: sys.exit(f"ALT_FIJAS: {i} se propone a sí misma")
+        if len(set(l)) != len(l): sys.exit(f"ALT_FIJAS: {i} repite alguna alternativa")
+        if len(l) != 3: sys.exit(f"ALT_FIJAS: {i} tiene {len(l)} alternativas en lugar de tres")
+    salen = {o["id"] for t in TOOLS for o in alternativas_de(t)}
+    faltan = [t["id"] for t in TOOLS if t["id"] not in salen]
+    if faltan: sys.exit(f"Alternativas: {', '.join(faltan)} no sale como alternativa en ninguna ficha")
 def ficha(t):
     nm, alias = split_name(t["n"]); c = CAT[t["cs"]]; aula = t["s"] == "aula"; f = F[t["id"]]
     disp = t["disp"] if aula else f["disp"]; cta = t["cta"] if aula else f["cta"]
@@ -679,12 +713,7 @@ def ficha(t):
             ("Revisada", revisada(t.get("rev", REV)))]
     dl = "".join(f'<div><dt>{k}</dt><dd>{v}</dd></div>' for k, v in rows)
     usos = "".join(f'<li>{ICO["check"]}<span>{esc(u)}</span></li>' for u in f["usos"])
-    # alternativas en rueda: las siguientes del mismo apartado (y luego de la categoría), así toda herramienta
-    # aparece como alternativa en alguna ficha y no salen siempre las mismas tres
-    def ring(group):
-        i = group.index(t); return [group[(i + k) % len(group)] for k in range(1, len(group))]
-    same = ring([o for o in TOOLS if o["sub"] == t["sub"] and o["cs"] == t["cs"]])
-    alts = (same + [o for o in ring([o for o in TOOLS if o["cs"] == t["cs"]]) if o not in same])[:3]
+    alts = alternativas_de(t)
     from guias import ALTERNATIVAS as _ALT   # con página propia de alternativas, se enlaza; si no, al comparador con la primera
     alt_mas = (f'<a class="btn line" href="{B}/alternativas/{t["id"]}/">Cuándo elegir cada una {ICO["arrow"]}</a>' if t["id"] in _ALT
                else f'<a class="btn line" href="{B}/comparar/?c={t["id"]},{alts[0]["id"]}">Comparar {ICO["arrow"]}</a>')
@@ -1102,6 +1131,7 @@ def datos():
 if __name__ == "__main__":
     if "--vista" in sys.argv:
         i = sys.argv.index("--vista"); vista(sys.argv[i + 1], sys.argv[i + 2]); sys.exit()
+    comprobar_alternativas()
     shutil.copyfile(os.path.join(ROOT, "_build", "didakora.css"), os.path.join(H, "didakora.css"))
     shutil.copyfile(os.path.join(ROOT, "_build", "didakora.js"), os.path.join(H, "didakora.js"))
     datos(); portada(); todas(); destacadas(); nuevas(); categorias(); PRIV_PUB and privacidad(); mi_caja(); pagina_semaforo(); sobremi(); extras(); actualidad(); sesion(); comparar(); alternativas(); colecciones()

@@ -56,7 +56,7 @@ La antigua dirección pasadoproximo.github.io/didakora/ redirige sola al dominio
 - Portada: bajo el párrafo del hero, la autoría (`autoria()` en `build.py`, brief del portfolio v3): foto, «Revisado a mano por
   Jorge Delgado Aguilera» (enlaza al portfolio), el número de herramientas y el mes de la última revisión, calculados solos.
   Solo es verdad si Jorge ve cada cambio: los agentes proponen y él aprueba y publica.
-- Alternativas de cada ficha «en rueda» dentro del apartado: todas las herramientas salen como alternativa en alguna ficha.
+- Alternativas de cada ficha «en rueda» dentro del apartado, salvo las fijadas a mano en ALT_FIJAS de build.py (Música y Arte y Kdenlive, desde el 2-12-2026). El build se para si alguna herramienta no sale como alternativa en ninguna ficha.
 - `_build/marca.py` → genera los logos de `marca/` con el nombre en trazos (necesita `fonttools` y `uharfbuzz`;
   fuente en `_build/fuentes/`, licencia OFL). Las PNG de `marca/` (og, icono, redes, avatar) se sacaron con el navegador.
 - **Actualidad** (`/actualidad/` y `/actualidad/<slug>/`): el blog de noticias de educación digital. Cada post es
