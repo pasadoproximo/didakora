@@ -38,4 +38,7 @@ VIDEOS = {
     "unsplash": dict(mp4=True, titulo="Unsplash, paso a paso", dur="1:32", canal="Didákora",
                      fecha="2 de diciembre de 2026",
                      ensena="Buscar, quedarte solo con las fotos gratuitas, descargarlas en el tamaño justo y qué permite su licencia"),
+    "snap": dict(mp4=True, titulo="Snap!, paso a paso", dur="1:32", canal="Didákora",
+                 fecha="2 de diciembre de 2026",
+                 ensena="Las partes del editor, un primer programa que dibuja polígonos, crear un bloque propio y guardar el proyecto sin cuenta"),
 }
