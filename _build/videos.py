@@ -268,4 +268,7 @@ VIDEOS = {
     "wikicommons": dict(mp4=True, titulo="Wikimedia Commons, paso a paso", dur="1:10", canal="Didákora",
                         fecha="2 de diciembre de 2026",
                         ensena="Buscar imágenes y esquemas, filtrar por licencia, leer la ficha del archivo y copiar la atribución para citarlo"),
+    "seeingtheory": dict(mp4=True, titulo="Seeing Theory, paso a paso", dur="1:09", canal="Didákora",
+                         fecha="2 de diciembre de 2026",
+                         ensena="Los seis capítulos y la simulación de la moneda: pocos lanzamientos engañan, cien se acercan a la probabilidad real"),
 }
