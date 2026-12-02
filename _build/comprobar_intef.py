@@ -2,7 +2,7 @@
 «Guía de privacidad de herramientas educativas» de Juan José de Haro (https://guia-privacidad-edu.github.io/, datos
 CC BY-SA 4.0 sacados de la guía oficial). Solo lee: no cambia nada.
 
-Uso: python _build/comprobar_intef.py [--json salida.json]
+Uso: python _build/comprobar_intef.py [--json salida.json] [--candidatas candidatas.json]
 
 Avisa de: una versión nueva de la guía, herramientas nuestras cuyo color o página ya no coinciden y herramientas
 nuestras que el INTEF ha empezado a analizar. Las diferencias son pistas: la fuente que vale es el PDF oficial.
@@ -58,6 +58,30 @@ def main():
     for d in res["nuevas_analizadas"]: print("  analizada:", d["id"], d["colores"])
     if salida:
         with open(salida, "w", encoding="utf-8") as f: json.dump(res, f, ensure_ascii=False, indent=1)
+    if "--candidatas" in sys.argv:
+        candidatas(g, nuestra, N, sys.argv[sys.argv.index("--candidatas") + 1])
+
+def candidatas(g, nuestra, N, ruta):
+    # Herramientas de la guía con algún uso en verde que no están en Didákora, por categoría, para buscar huecos.
+    # El Rastreador lee este archivo en local (el JSON entero no cabe en WebFetch).
+    mias = {norm(N.get(t, t).split("(")[0]) for t in nuestra["t"]} | {norm(t) for t in nuestra["t"]}
+    mias.discard("")
+    porcat = collections.defaultdict(list)
+    for h in g["herramientas"]:
+        hk = norm(h["nombre"].split("(")[0])
+        if not hk or any(hk == m or (len(m) > 5 and (hk.startswith(m) or m.startswith(hk))) for m in mias): continue
+        verdes = [e for e in h["escenarios"] if e["semaforo"].upper() == "VERDE"]
+        if not verdes: continue
+        e = verdes[0]
+        porcat[h["categoria"]].append({
+            "nombre": h["nombre"], "descripcion": h.get("descripcion"), "pagina": e["pagina"],
+            "solo_verde": all(x["semaforo"].upper() == "VERDE" for x in h["escenarios"]),
+            "registro": e.get("requiere_registro"), "software_libre": e.get("software_libre"),
+            "web": (e.get("enlaces_otros") or [None])[0], "comprobada": e.get("fecha_comprobacion")})
+    out = {"fuente": URL, "aviso": "Pista para buscar huecos. El color se confirma en el PDF oficial del INTEF y la herramienta, en su web oficial.",
+           "total": sum(map(len, porcat.values())), "categorias": dict(sorted(porcat.items()))}
+    with open(ruta, "w", encoding="utf-8") as f: json.dump(out, f, ensure_ascii=False, indent=1)
+    print(f'Candidatas en verde que no están en Didákora: {out["total"]} en {len(porcat)} categorías: {ruta}')
 
 if __name__ == "__main__":
     main()
