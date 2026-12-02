@@ -68,6 +68,10 @@ Jorge decide muchas veces desde el monasterio, que enseña cada propuesta como u
 
 Nunca cambies el `estado` de tareas de otros ciclos ni marques nada como aprobado: no puedes aprobar tus propias propuestas. No toques `tools.js`, `_build/` ni ninguna página. Devuelve a la sesión principal la tabla resumen.
 
+## tareas.json, siempre válido (Jorge, 2-12-2026)
+
+Si `agentes/tareas.json` queda mal formado, el monasterio enseña el tablón vacío y Jorge no ve ninguna propuesta. Dentro de los textos **nunca uses comillas rectas** ("así"): usa las españolas («así»), que no rompen el JSON. Al terminar, valida el archivo con `python -m json.tool agentes/tareas.json` (sola). Si da error, corrígelo antes de entregar.
+
 ## Órdenes en la campana (Jorge, 2-12-2026)
 
 Desde el monasterio trabajas sin nadie que apruebe: solo pasan las órdenes de `agentes/monasterio/permisos-campana.json` y si una parte de una orden no está en la lista, **se rechaza la orden entera**. Por eso:
