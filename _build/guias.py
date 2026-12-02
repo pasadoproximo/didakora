@@ -149,6 +149,7 @@ COLECCIONES = [
              ("vibecoding", "Aplicaciones, juegos y simuladores creados por docentes."),
              ("scratch", "Programación por bloques para crear juegos e historias."),
              ("scratchjr", "Programación por bloques para niños de 5 a 7 años."),
+             ("seeingtheory", "Simulaciones visuales de probabilidad y estadística."),
              ("shotcut", "Editor de vídeo para Windows, macOS y Linux."),
              ("snap", "Programación por bloques con conceptos más avanzados que Scratch."),
              ("stellarium", "Un planetario en el ordenador."),
