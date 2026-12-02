@@ -359,6 +359,10 @@ const TOOLS = [
     a:"Lanza monedas y dados, cambia parámetros y ve cómo responden las gráficas de probabilidad y estadística.",
     i:["Cargar una moneda y comparar la frecuencia con la probabilidad","Ver el valor esperado al tirar un dado cien veces","Proyectar una distribución al explicarla"],
     c:"ESO y Bachillerato", disp:"Uno por alumno o pareja, o proyectado", cta:"No necesita" },
+  { id:"biomodel", rev:"2026-12-02", s:"aula", cat:"cienc", st:"nueva", n:"Biomodel", url:"https://biomodel.uah.es/",
+    a:"Gira y amplía modelos 3D de glúcidos, lípidos, proteínas y ácidos nucleicos.",
+    i:["Girar la doble hélice del ADN y localizar sus bases","Comparar un monosacárido con un polisacárido","Ver cómo se pliega una proteína como la hemoglobina"],
+    c:"4.º ESO y Bachillerato", disp:"Uno por alumno o pareja (ordenador), o proyectado", cta:"No necesita" },
   // --- Música y Arte
   { id:"musescore", rev:"2026-10-23", s:"aula", cat:"arte", st:"vigente", n:"MuseScore", url:"https://musescore.org/es",
     a:"Escribe, edita y escucha partituras.",
@@ -707,6 +711,7 @@ const TOOLS = [
 // herramienta, se pone la primera con un texto corto, como el de las destacadas; en q van 2 a 4 búsquedas típicas de un docente
 // (probar_buscador.js comprueba que salga entre las 5 primeras). Como mucho 12: se quita la última.
 const RECIENTES = [
+  { id:"biomodel", txt:"Modelos 3D de biomoléculas para Biología.", q:["moléculas en 3D", "estructura del ADN", "biomoléculas", "modelos moleculares"] },
   { id:"seeingtheory", txt:"Probabilidad y estadística con simulaciones visuales.", q:["probabilidad", "simulador de estadística", "lanzar una moneda", "distribuciones de probabilidad"] },
   { id:"collatinus", txt:"Analiza textos en latín palabra por palabra.", q:["analizar un texto en latín", "diccionario de latín", "declinar palabras latinas", "traducir latín"] },
   { id:"rubistar", txt:"Rúbricas con plantillas por áreas.", q:["rúbrica", "crear rúbricas", "plantillas de rúbricas"] },
@@ -717,8 +722,7 @@ const RECIENTES = [
   { id:"musopen", txt:"Partituras y música clásica libres de derechos.", q:["partituras gratis", "música clásica", "música libre de derechos"] },
   { id:"mindmup", txt:"Mapas mentales sin crear cuenta.", q:["mapa mental", "mapa mental sin registro", "lluvia de ideas"] },
   { id:"kdenlive", txt:"Editor de vídeo libre, con títulos y subtítulos.", q:["editar vídeo", "editor de vídeo gratis", "montar vídeo", "subtítulos"] },
-  { id:"gimp", txt:"Retoque de fotos con un programa libre.", q:["retocar fotos", "editar imágenes", "editar fotos"] },
-  { id:"cerebriti", txt:"Juegos educativos de todas las materias, sin registro.", q:["juegos educativos", "mapa mudo", "jugar sin registrarse"] }
+  { id:"gimp", txt:"Retoque de fotos con un programa libre.", q:["retocar fotos", "editar imágenes", "editar fotos"] }
 ];
 
 const CHANGES = [
@@ -741,7 +745,7 @@ const CHANGES = [
 // Revisado en octubre de 2026. Añadir aquí el id cuando una herramienta nueva sea específica de una materia.
 const AREAS = {
   geohis: { n:"Geografía e Historia", ids:["artsculture","visitas","earth","geacron","rah","delmundo","kgeography","ancientearth","europeana","sketchfab","academiaplay","atlasign","minecraftedu"] },
-  ciencias: { n:"Ciencias y Matemáticas", ids:["geogebra","desmos","phet","gizmos","anatomy3d","vertebrados","stellarium","polypad","phyphox","falstad","seeingtheory"] },
+  ciencias: { n:"Ciencias y Matemáticas", ids:["geogebra","desmos","phet","gizmos","anatomy3d","vertebrados","stellarium","polypad","phyphox","falstad","seeingtheory","biomodel"] },
   tecno: { n:"Tecnología y Programación", ids:["tinkercad","wokwi","scratch","scratchjr","snap","blockly","codeorg","appinventor","thunkable","cospaces","coppelia","librecad","makecode","learningml","falstad"] },
   arte: { n:"Música y Arte", ids:["musescore","incredibox","musiclab","musictheory","suno","artsculture","visitas","europeana","sketchfab","academiaplay","learningmusic","krita","gimp","musopen"] },
   idiomas: { n:"Idiomas", ids:["lekids","leteens","writeimprove","tv5monde","dwdeutsch","duolingo","forvo","collatinus","deepl","dicta","gtranslate","apertium","languagetool","immersive"] },
