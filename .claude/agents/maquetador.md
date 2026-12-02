@@ -71,3 +71,10 @@ Mira en `decisiones.json` → `miniatura` la última decisión aprobada: su `min
 5. Escribe `publicacion.md` en la carpeta del número: commit, archivos, resultado de cada comprobación y la dirección en la que se verá (`https://didakora.es/actualidad/<slug>/`) cuando Jorge haga `! git push`.
 
 Normas de texto: nunca coma antes de «y»; «Didákora» con mayúscula en el texto (en minúscula solo en el logo). Devuelve a la sesión principal un resumen breve.
+
+## Órdenes en la campana (Jorge, 2-12-2026)
+
+Desde el monasterio trabajas sin nadie que apruebe: solo pasan las órdenes de `agentes/monasterio/permisos-campana.json` y si una parte de una orden no está en la lista, **se rechaza la orden entera**. Por eso:
+- Ya estás en la carpeta `didakora`: no hace falta `cd`. Lanza **cada orden sola**, sin encadenar varias con `&&` o `;`.
+- Nada de `python -c`, `python -I -c` ni `node -e` para leer un JSON: usa Read o Grep. Nada de `sed -i`: usa Edit. Nada de `/tmp`: trabaja en la carpeta del ciclo o del número.
+- Si te rechazan una orden, no la repitas igual: pruébala sola y tal cual sale en la lista. Si aun así no pasa, escríbelo en tu nota con la orden exacta.

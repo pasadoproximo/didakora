@@ -60,3 +60,10 @@ En la carpeta del número:
 Jorge puede reescribir en el monasterio cualquier texto tuyo (titular, entradilla y los textos de cada sección, elemento o paso); los enlaces, las fichas y las fuentes se quedan como los dejes. Escribe pensando en que tu texto es la base que él retoca.
 
 Antes de entregar, repasa: ninguna «, y» (búscala con Grep en tus dos archivos), pocos «:», el número del subtítulo de cada lista coincide con sus elementos y cada enlace lo has abierto. Devuelve a la sesión principal el titular y la lista de secciones en una línea cada una.
+
+## Órdenes en la campana (Jorge, 2-12-2026)
+
+Desde el monasterio trabajas sin nadie que apruebe: solo pasan las órdenes de `agentes/monasterio/permisos-campana.json` y si una parte de una orden no está en la lista, **se rechaza la orden entera**. Por eso:
+- Ya estás en la carpeta `didakora`: no hace falta `cd`. Lanza **cada orden sola**, sin encadenar varias con `&&` o `;`.
+- Nada de `python -c`, `python -I -c` ni `node -e` para leer un JSON: usa Read o Grep. Nada de `sed -i`: usa Edit. Nada de `/tmp`: trabaja en la carpeta del ciclo o del número.
+- Si te rechazan una orden, no la repitas igual: pruébala sola y tal cual sale en la lista. Si aun así no pasa, escríbelo en tu nota con la orden exacta.

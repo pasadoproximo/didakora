@@ -63,3 +63,10 @@ Escribe también `cambios.json` en la carpeta del ciclo: es lo que Jorge ve en e
 ```
 
 En las altas, `antes` es `null` y `despues` resume lo nuevo (por ejemplo, «Nueva ficha en Docente › Evaluar y motivar»). Si un cambio no se ve en la ficha (por ejemplo, el coste, que solo usa el buscador), dilo en `que`. Devuelve un resumen breve a la sesión principal.
+
+## Órdenes en la campana (Jorge, 2-12-2026)
+
+Desde el monasterio trabajas sin nadie que apruebe: solo pasan las órdenes de `agentes/monasterio/permisos-campana.json` y si una parte de una orden no está en la lista, **se rechaza la orden entera**. Por eso:
+- Ya estás en la carpeta `didakora`: no hace falta `cd`. Lanza **cada orden sola**, sin encadenar varias con `&&` o `;`.
+- Nada de `python -c`, `python -I -c` ni `node -e` para leer un JSON: usa Read o Grep. Nada de `sed -i`: usa Edit. Nada de `/tmp`: trabaja en la carpeta del ciclo o del número.
+- Si te rechazan una orden, no la repitas igual: pruébala sola y tal cual sale en la lista. Si aun así no pasa, escríbelo en tu nota con la orden exacta.

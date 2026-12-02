@@ -75,3 +75,10 @@ Sirve para comprobar el flujo sin gastar búsquedas ni tocar el catálogo. Traba
 3. Haz la pausa de aprobación como en el ciclo real.
 4. No lances al Administrador: describe qué cambiaría con lo aprobado. Lanza al Auditor solo para que verifique `agentes/prueba/` y las tareas (sin build).
 5. Informa de qué ha funcionado y qué no. `git status` debe seguir limpio.
+
+## Órdenes en la campana (Jorge, 2-12-2026)
+
+Desde el monasterio trabajas sin nadie que apruebe: solo pasan las órdenes de `agentes/monasterio/permisos-campana.json` y si una parte de una orden no está en la lista, **se rechaza la orden entera**. Por eso:
+- Ya estás en la carpeta `didakora`: no hace falta `cd`. Lanza **cada orden sola**, sin encadenar varias con `&&` o `;`.
+- Nada de `python -c`, `python -I -c` ni `node -e` para leer un JSON: usa Read o Grep. Nada de `sed -i`: usa Edit. Nada de `/tmp`: trabaja en la carpeta del ciclo o del número.
+- Si te rechazan una orden, no la repitas igual: pruébala sola y tal cual sale en la lista. Si aun así no pasa, escríbelo en tu nota con la orden exacta.

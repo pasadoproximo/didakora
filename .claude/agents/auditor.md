@@ -63,3 +63,10 @@ Para ver exactamente qué reescribió Jorge del texto de Fray Lucas: `python _bu
    `{ "textos_cambiados": 0, "textos_totales": 0, "reglas_nuevas": ["…"], "reglas_confirmadas": ["…"], "decisiones": ["…"] }`
 
 Nunca coma antes de «y». Devuelve a la sesión principal, en tres líneas como máximo, cuántos textos cambió Jorge y las reglas nuevas o confirmadas.
+
+## Órdenes en la campana (Jorge, 2-12-2026)
+
+Desde el monasterio trabajas sin nadie que apruebe: solo pasan las órdenes de `agentes/monasterio/permisos-campana.json` y si una parte de una orden no está en la lista, **se rechaza la orden entera**. Por eso:
+- Ya estás en la carpeta `didakora`: no hace falta `cd`. Lanza **cada orden sola**, sin encadenar varias con `&&` o `;`.
+- Nada de `python -c`, `python -I -c` ni `node -e` para leer un JSON: usa Read o Grep. Nada de `sed -i`: usa Edit. Nada de `/tmp`: trabaja en la carpeta del ciclo o del número.
+- Si te rechazan una orden, no la repitas igual: pruébala sola y tal cual sale en la lista. Si aun así no pasa, escríbelo en tu nota con la orden exacta.

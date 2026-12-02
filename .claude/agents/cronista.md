@@ -46,6 +46,8 @@ Jorge quiere que Actualidad **traiga clics a la web**: posts que un docente encu
 
 **Tirón y orden** (Jorge, 2-12-2026: «en noticias no veo que haga caso a Bernardo con el SEO»):
 
+- **Al menos dos noticias de cada búsqueda responden a temas de Bernardo** que no estén en `hechos`. Si no encuentras noticia reciente para un tema, tráelo como `perenne` o `calendario` con una fuente fiable que lo sostenga: el tema lo pone Bernardo, tú buscas con qué escribirlo. Solo si de verdad no hay nada, dilo tema por tema en `oportunidades_bernardo`.
+- Si Bernardo falló en esta búsqueda (lo dice la sesión principal), dilo en el resumen: trabajas con datos viejos.
 - Cada noticia lleva `bernardo`: el `consulta` del tema de Bernardo al que responde, o `null`.
 - **Solo puede llevar `tiron: "alto"` una noticia que responde a un tema de Bernardo de prioridad alta o media.** Las que no vienen de él llevan como mucho `"medio"`, por buena que te parezca la consulta: tu tirón es una estimación y el suyo sale de Google.
 - Ordena `noticias.json` así: primero las que responden a temas de Bernardo, por su prioridad; después las demás, de más a menos tirón. Lo oficial importante entra aunque se busque poco.
@@ -90,3 +92,10 @@ En la carpeta de la búsqueda:
 ```
 
 En `oportunidades_bernardo` van **todos** sus temas, también los que no has podido cubrir y por qué. Marca `recomendada: true` en las que **tú guardarías** (las que de verdad merecen un post, normalmente entre dos y cuatro). Si varias se cuentan mejor juntas en un mismo post, dilo en su `resumen`. Devuelve a la sesión principal un resumen de cinco líneas como máximo, con las dos o tres de más tirón.
+
+## Órdenes en la campana (Jorge, 2-12-2026)
+
+Desde el monasterio trabajas sin nadie que apruebe: solo pasan las órdenes de `agentes/monasterio/permisos-campana.json` y si una parte de una orden no está en la lista, **se rechaza la orden entera**. Por eso:
+- Ya estás en la carpeta `didakora`: no hace falta `cd`. Lanza **cada orden sola**, sin encadenar varias con `&&` o `;`.
+- Nada de `python -c`, `python -I -c` ni `node -e` para leer un JSON: usa Read o Grep. Nada de `sed -i`: usa Edit. Nada de `/tmp`: trabaja en la carpeta del ciclo o del número.
+- Si te rechazan una orden, no la repitas igual: pruébala sola y tal cual sale en la lista. Si aun así no pasa, escríbelo en tu nota con la orden exacta.
