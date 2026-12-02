@@ -2,7 +2,7 @@
 
 > Catálogo de herramientas digitales para docentes de Infantil, Primaria, Secundaria y Bachillerato en España. Cada ficha explica qué es la herramienta, para qué sirve en clase, en qué dispositivos funciona, si pide cuenta y la edad mínima cuando sus condiciones la indican. La hace Jorge Delgado Aguilera, profesor de Geografía e Historia y diseñador de materiales educativos digitales. Un equipo de agentes de IA le propone cambios y él los comprueba antes de publicarlos.
 
-Herramientas: 171. Última revisión: diciembre de 2026.
+Herramientas: 172. Última revisión: diciembre de 2026.
 
 ## Páginas principales
 
@@ -242,6 +242,7 @@ Situaciones de aprendizaje, formación, imágenes y recursos abiertos.
 - [Proyecto EDIA](https://didakora.es/edia/): El Proyecto EDIA, del CEDEC (INTEF), ofrece situaciones de aprendizaje abiertas con plantillas, guías y rúbricas, desde Infantil hasta Formación Profesional.
 - [BNEscolar](https://didakora.es/bnescolar/): BNEscolar es la propuesta de la Biblioteca Nacional de España para llevar su patrimonio al aula.
 - [MatesGG](https://didakora.es/matesgg/): MatesGG es el espacio de matemáticas con GeoGebra que la Federación Española de Sociedades de Profesores de Matemáticas (FESPM) desarrolla con el INTEF y el CIEM.
+- [CS Unplugged](https://didakora.es/csunplugged/): CS Unplugged es una colección de actividades para aprender informática sin ordenador, con juegos y puzles que se hacen en el aula sin pantallas.
 - [Pixabay](https://didakora.es/pixabay/): Pixabay es un banco de imágenes, ilustraciones, vídeos y música que se pueden usar gratis, también en materiales educativos, sin necesidad de citar al autor.
 - [Musopen](https://didakora.es/musopen/): Musopen es una organización sin ánimo de lucro que ofrece grabaciones, partituras y materiales de música clásica sin restricciones de derechos.
 - [Magnific](https://didakora.es/magnific/): Magnific es el nuevo nombre de Freepik desde 2026.

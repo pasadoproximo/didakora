@@ -1427,6 +1427,17 @@
     }
    ],
    "n": ""
+  },
+  "csunplugged": {
+   "u": [
+    {
+     "c": "verde",
+     "t": "Sin registro",
+     "p": 162
+    }
+   ],
+   "n": "",
+   "sl": true
   }
  }
 }
