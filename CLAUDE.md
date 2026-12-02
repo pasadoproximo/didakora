@@ -170,7 +170,7 @@ monasterio siguen sin poder publicar. Sin tareas programadas, servicios externos
 el **Hospitalero** (Fray Bernardo) lee Search Console de didakora.es por la API (gratis, solo lectura) con `python _build/search_console.py`
 (necesita `google-auth` y `requests`). Cuenta de servicio `monje-seo` del proyecto de Google Cloud `didakora-monasterio`, permiso «Restringido»
 en la propiedad `sc-domain:didakora.es`. La clave está fuera del repo, en `C:\Users\USER\.didakora\searchconsole.json`: nunca copiarla ni mostrarla.
-Datos e informes en `agentes/seo/` (privado). En cada ciclo del catálogo va el primero. En cada búsqueda de la Gaceta, si sus datos no son de hoy, el Hospitalero va antes que el Cronista (nunca a la vez, ni con el Rastreador en el ciclo: Jorge, 2-12-2026)
+Datos e informes en `agentes/seo/` (privado). En cada ciclo del catálogo va el primero. En cada búsqueda de la Gaceta, siempre, el Hospitalero va antes que el Cronista (nunca a la vez, ni con el Rastreador en el ciclo: Jorge, 2-12-2026)
 y deja `agentes/seo/oportunidades.json` (temas con tirón en Google y propuestas de GEO), que leen el Cronista y el Redactor.
 
 ## Identidad
