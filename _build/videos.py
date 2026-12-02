@@ -62,4 +62,7 @@ VIDEOS = {
     "trello": dict(yt="rmwiBL2pBrs", titulo="Trello para principiantes", dur="8:03", canal="The System Play",
                    fecha="10 de abril de 2025",
                    ensena="Crear un tablero con sus listas y tarjetas y añadirles etiquetas, fechas y listas de comprobación"),
+    "kialo": dict(mp4=True, titulo="Kialo Edu, paso a paso", dur="1:07", canal="Didákora",
+                  fecha="2 de diciembre de 2026",
+                  ensena="Cómo se organiza un debate, entrar en un argumento, añadir el tuyo y ver el mapa del debate entero. Con el debate de ejemplo, sin cuenta"),
 }
