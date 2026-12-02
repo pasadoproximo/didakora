@@ -21,7 +21,7 @@ WEB = "https://didakora.es" if not B else SITE + B  # dirección pública de Did
 # Contador de visitas de Jorge (GoatCounter, sin cookies; el mismo que el portfolio). No cuenta en local.
 # Las visitas se apuntan como «didakora.es/ruta» para no mezclarse con las del portfolio, que tienen las mismas rutas («/»).
 GOATCOUNTER = '<script>window.goatcounter={path:function(p){return location.host+p}}</script><script data-goatcounter="https://pasadoproximo.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>'
-V = "140"  # versión de didakora.css / didakora.js
+V = "141"  # versión de didakora.css / didakora.js
 
 d = json.loads(subprocess.check_output(["node", "-e",
     "const s=require('fs').readFileSync(process.argv[1],'utf8');const d=new Function(s+';return {SECTIONS,TOOLS,CHANGES,RECIENTES:typeof RECIENTES==`undefined`?[]:RECIENTES}')();process.stdout.write(JSON.stringify(d))",
@@ -698,14 +698,15 @@ def bloque_video(t):
     v = VIDEOS.get(t["id"])
     if not v: return ""
     play = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>'
-    filas = [("Canal", v["canal"]), ("Publicado", v["fecha"] + ", en YouTube"), ("Qué enseña", v["ensena"])] + ([("Idioma", v["idioma"])] if v.get("idioma") else [])
+    filas = [("Canal", v["canal"]), ("Publicado", v["fecha"] + (", en Didákora" if v.get("mp4") else ", en YouTube")), ("Qué enseña", v["ensena"])] + ([("Idioma", v["idioma"])] if v.get("idioma") else [])
     dl = "".join(f'<div><dt>{k}</dt><dd>{esc(x)}</dd></div>' for k, x in filas)
     ytx = f' data-ytx="{esc(v["ytx"])}"' if v.get("ytx") else ""
+    fuente = f'data-mp4="{B}/video/{t["id"]}.mp4"' if v.get("mp4") else f'data-yt="{esc(v["yt"])}"'
     return (f'<section class="fb fv" aria-labelledby="h-vid"><div class="fv-t"><h2 id="h-vid">Cómo se usa, en pocos minutos</h2>'
             f'<p class="sub">Un tutorial para empezar en clase sin perder tiempo.</p></div>'
-            f'<div class="fv-v"><button type="button" class="vd" data-yt="{esc(v["yt"])}"{ytx} aria-label="Ver el tutorial: {esc(v["titulo"])}">'
+            f'<div class="fv-v"><button type="button" class="vd" {fuente}{ytx} aria-label="Ver el tutorial: {esc(v["titulo"])}">'
             f'<img src="{B}/video/{t["id"]}.jpg" alt="" width="960" height="540" loading="lazy"><span class="vd-p">{play}</span>'
-            f'<span class="vd-t"><b>{esc(v["titulo"])}</b><span>{v["dur"]}</span></span></button></div>'
+            f'<span class="vd-t">{"" if v.get("mp4") else f'<b>{esc(v["titulo"])}</b>'}<span>{v["dur"]}</span></span></button></div>'
             f'<div class="fv-c"><p class="lab2">Sobre el vídeo</p><dl>{dl}</dl></div></section>')
 def ficha(t):
     nm, alias = split_name(t["n"]); c = CAT[t["cs"]]; aula = t["s"] == "aula"; f = F[t["id"]]

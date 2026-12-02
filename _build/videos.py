@@ -35,4 +35,7 @@ VIDEOS = {
     "additio": dict(yt="TGGBp3DAcnw", titulo="El cuaderno de notas de Additio", dur="3:10", canal="Additio App (oficial)",
                     fecha="27 de diciembre de 2023",
                     ensena="Un recorrido rápido por el cuaderno: grupos, tipos de evaluación, rúbricas y competencias"),
+    "unsplash": dict(mp4=True, titulo="Unsplash, paso a paso", dur="1:32", canal="Didákora",
+                     fecha="2 de diciembre de 2026",
+                     ensena="Buscar, quedarte solo con las fotos gratuitas, descargarlas en el tamaño justo y qué permite su licencia"),
 }

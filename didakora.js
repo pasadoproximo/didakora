@@ -237,9 +237,14 @@ addEventListener('beforeprint',()=>document.querySelectorAll('.faq details').for
 if(["127.0.0.1","localhost"].includes(location.hostname))import((window.DK_BASE||"")+"/agentation-local.js").catch(()=>{});
 
 // vídeo tutorial de la ficha: hasta que se pulsa, no hay ninguna conexión con YouTube
-document.querySelectorAll('.vd[data-yt]').forEach(b => b.addEventListener('click', () => {
+document.querySelectorAll('.vd[data-yt], .vd[data-mp4]').forEach(b => b.addEventListener('click', () => {
   if (b.classList.contains('on')) return;
   b.classList.add('on');
+  if (b.dataset.mp4) {   // vídeo propio, alojado en Didákora
+    const v = document.createElement('video');
+    v.src = b.dataset.mp4; v.controls = true; v.autoplay = true; v.playsInline = true;
+    b.replaceChildren(v); return;
+  }
   const f = document.createElement('iframe');
   f.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(b.dataset.yt) + '?autoplay=1&rel=0&hl=es' + (b.dataset.ytx || '');
   f.allow = 'autoplay; encrypted-media; fullscreen; picture-in-picture';
