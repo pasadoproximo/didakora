@@ -388,6 +388,10 @@ const TOOLS = [
     a:"Aprende a componer con lecciones interactivas de ritmo, melodía, bajo y acordes.",
     i:["Crear un ritmo y explicar su compás","Componer una melodía sobre unos acordes","Comparar el ritmo del rock y del house"],
     c:"ESO y Bachillerato", disp:"Uno por alumno o pareja (con auriculares)", cta:"No necesita", datos:"En el aviso de cookies, con menos de 16 años hay que pulsar «Cerrar» para no dar el consentimiento" },
+  { id:"virtualmusical", rev:"2026-12-02", s:"aula", cat:"arte", st:"nueva", n:"Virtual Musical Instruments", url:"https://www.virtualmusicalinstruments.com/",
+    a:"Toca en la pantalla piano, guitarra, batería, flauta, xilófono, ukelele y otros instrumentos.",
+    i:["Tocar en el xilófono o el piano la melodía de clase","Comparar el timbre de la flauta dulce y el clarinete","Afinar la guitarra con el afinador"],
+    c:"Toda la etapa", disp:"Uno por alumno o pareja (con auriculares), o proyectado", cta:"No necesita", coste:"Gratuito", datos:"Su política avisa de anuncios de Google con cookies basadas en visitas anteriores" },
   { id:"krita", rev:"2026-11-24", s:"aula", cat:"arte", st:"nueva", n:"Krita", url:"https://krita.org/es/",
     a:"Pinta, ilustra y anima en 2D con un programa libre de pintura digital.",
     i:["Reinterpretar un cuadro por capas","Viñeta de cómic con sus bocadillos","Animación corta fotograma a fotograma"],
@@ -711,6 +715,7 @@ const TOOLS = [
 // herramienta, se pone la primera con un texto corto, como el de las destacadas; en q van 2 a 4 búsquedas típicas de un docente
 // (probar_buscador.js comprueba que salga entre las 5 primeras). Como mucho 12: se quita la última.
 const RECIENTES = [
+  { id:"virtualmusical", txt:"Instrumentos que se tocan en el navegador.", q:["piano virtual", "instrumentos virtuales", "tocar el xilófono", "afinador de guitarra"] },
   { id:"biomodel", txt:"Modelos 3D de biomoléculas para Biología.", q:["moléculas en 3D", "estructura del ADN", "biomoléculas", "modelos moleculares"] },
   { id:"seeingtheory", txt:"Probabilidad y estadística con simulaciones visuales.", q:["probabilidad", "simulador de estadística", "lanzar una moneda", "distribuciones de probabilidad"] },
   { id:"collatinus", txt:"Analiza textos en latín palabra por palabra.", q:["analizar un texto en latín", "diccionario de latín", "declinar palabras latinas", "traducir latín"] },
@@ -721,8 +726,7 @@ const RECIENTES = [
   { id:"vibecoding", txt:"Apps hechas con IA por docentes, con semáforo de privacidad.", q:["aplicaciones hechas con ia", "repositorio de aplicaciones", "vibe coding"] },
   { id:"musopen", txt:"Partituras y música clásica libres de derechos.", q:["partituras gratis", "música clásica", "música libre de derechos"] },
   { id:"mindmup", txt:"Mapas mentales sin crear cuenta.", q:["mapa mental", "mapa mental sin registro", "lluvia de ideas"] },
-  { id:"kdenlive", txt:"Editor de vídeo libre, con títulos y subtítulos.", q:["editar vídeo", "editor de vídeo gratis", "montar vídeo", "subtítulos"] },
-  { id:"gimp", txt:"Retoque de fotos con un programa libre.", q:["retocar fotos", "editar imágenes", "editar fotos"] }
+  { id:"kdenlive", txt:"Editor de vídeo libre, con títulos y subtítulos.", q:["editar vídeo", "editor de vídeo gratis", "montar vídeo", "subtítulos"] }
 ];
 
 const CHANGES = [
@@ -747,7 +751,7 @@ const AREAS = {
   geohis: { n:"Geografía e Historia", ids:["artsculture","visitas","earth","geacron","rah","delmundo","kgeography","ancientearth","europeana","sketchfab","academiaplay","atlasign","minecraftedu"] },
   ciencias: { n:"Ciencias y Matemáticas", ids:["geogebra","desmos","phet","gizmos","anatomy3d","vertebrados","stellarium","polypad","phyphox","falstad","seeingtheory","biomodel"] },
   tecno: { n:"Tecnología y Programación", ids:["tinkercad","wokwi","scratch","scratchjr","snap","blockly","codeorg","appinventor","thunkable","cospaces","coppelia","librecad","makecode","learningml","falstad"] },
-  arte: { n:"Música y Arte", ids:["musescore","incredibox","musiclab","musictheory","suno","artsculture","visitas","europeana","sketchfab","academiaplay","learningmusic","krita","gimp","musopen"] },
+  arte: { n:"Música y Arte", ids:["musescore","incredibox","musiclab","musictheory","suno","artsculture","visitas","europeana","sketchfab","academiaplay","learningmusic","virtualmusical","krita","gimp","musopen"] },
   idiomas: { n:"Idiomas", ids:["lekids","leteens","writeimprove","tv5monde","dwdeutsch","duolingo","forvo","collatinus","deepl","dicta","gtranslate","apertium","languagetool","immersive"] },
   ef: { n:"Educación Física", ids:["kinovea"] },
   econ: { n:"Economía", ids:["bolsa"] }
