@@ -1,0 +1,147 @@
+{
+  "slug": "additio-idoceo-rubricas-digitales-gratis",
+  "titulo": "Additio o iDoceo y rúbricas digitales gratis.",
+  "fecha": "2026-12-02",
+  "numero": 15,
+  "etiqueta": "Herramientas",
+  "entradilla": "Additio se paga cada año y va en ordenador, tableta o móvil. iDoceo se compra una vez y solo funciona en iPad, iPhone y Mac. Para las rúbricas te bastan Classroom, CoRubrics o RubiStar.",
+  "descripcion": "¿Additio o iDoceo? Precio, dispositivos y datos de cada cuaderno del profesor. Y tres formas de crear rúbricas digitales gratis.",
+  "miniatura": {
+    "src": "img/miniatura.jpg"
+  },
+  "portada": {
+    "src": "img/portada.jpg",
+    "alt": "Unas manos corrigen con un rotulador una hoja de respuestas junto a un portátil y un lápiz",
+    "credito": "Foto: Andy Barbour · Licencia de Pexels, modificada",
+    "url_credito": "https://www.pexels.com/photo/person-checking-test-papers-6684372/"
+  },
+  "bloques": [
+    {
+      "tipo": "texto",
+      "etiqueta": "Fin de trimestre",
+      "titulo": "Dos herramientas para cerrar la evaluación",
+      "texto": "Diciembre es mes de notas. Cerrar la primera evaluación pide dos cosas. Un cuaderno donde apuntar lo que pasa en clase y unas rúbricas con las que medir los trabajos.\n\nPara las dos hay opciones digitales de sobra. Hemos mirado las más usadas con lo que suele preocupar a un docente. Qué cuestan, en qué dispositivo funcionan, si piden cuenta y dónde quedan los datos del alumnado.\n\nLos precios y las condiciones son los que publican sus webs, consultadas el 2 de diciembre de 2026."
+    },
+    {
+      "tipo": "lista",
+      "etiqueta": "El cuaderno",
+      "titulo": "¿Additio o iDoceo? 3 opciones para tu cuaderno del profesor",
+      "items": [
+        {
+          "titulo": "Additio",
+          "texto": "El plan Standard cuesta **13,99 € al año** e incluye evaluaciones y rúbricas sin límite. El Pro AI cuesta **29,99 € al año** y añade un asistente de IA, rúbricas generadas con IA y planificación de clases. Funciona en ordenador, tableta y móvil y sincroniza entre ellos. Guarda los datos en servidores de la Unión Europea.",
+          "url": "https://additioapp.com/en/plans-teachers/",
+          "ficha": "additio"
+        },
+        {
+          "titulo": "iDoceo",
+          "texto": "Cuesta **19,99 €** en la App Store, en un solo pago y sin suscripción. Solo funciona en iPad, iPhone y Mac. No pide cuenta y los datos se quedan en tu dispositivo, con la sincronización apagada de serie. La versión 9.6.3, del 19 de noviembre, envía varias columnas del cuaderno a Google Classroom como tareas. Para Windows y Android, su web anuncia iDoceo One para enero de 2027, con licencia aparte.",
+          "url": "https://apps.apple.com/es/app/idoceo-cuaderno-del-profesor/id477120941",
+          "ficha": "idoceo"
+        },
+        {
+          "titulo": "Classroom y una hoja de cálculo",
+          "texto": "La opción gratis si tu centro ya usa Google. La pestaña Calificaciones recoge las notas de cada tarea y las copia a una Hoja de cálculo de Google desde la versión de ordenador. Ahí añades una columna por criterio y tus observaciones. Todo con la cuenta del centro.",
+          "url": "https://support.google.com/edu/classroom/answer/6020294?hl=es",
+          "ficha": "classroom"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "etiqueta": "Para elegir",
+      "titulo": "¿Cuál es mejor cuaderno del profesor para ti?",
+      "texto": "Empieza por el dispositivo. Si trabajas con iPad, iDoceo se paga una vez y te olvidas. Si alternas el ordenador del centro y el móvil, Additio sincroniza entre los dos. Si no quieres pagar, Classroom y una hoja de cálculo cubren lo básico.\n\nDespués mira los datos. En cualquier cuaderno apuntas notas y observaciones del alumnado. Additio dice que el responsable de esos datos es el centro o el docente que contrata, así que pregunta antes si tu centro lo autoriza. iDoceo los guarda en tu iPad. Protégelo con un PIN o con Face ID.\n\nSi cambias de idea, Additio permite exportar todos tus datos cuando quieras. Cuando dejas de pagar, los guarda quince meses salvo que pidas borrarlos."
+    },
+    {
+      "tipo": "lista",
+      "etiqueta": "Las rúbricas",
+      "titulo": "Cómo crear una rúbrica online gratis. 3 herramientas",
+      "intro": "Con el cuaderno elegido, falta con qué medir. Estas tres son gratis y cada una pide algo distinto.",
+      "items": [
+        {
+          "titulo": "Las rúbricas de Google Classroom",
+          "texto": "Se crean dentro de una tarea, en «Rúbrica». Admiten hasta 50 criterios y 10 niveles por criterio, con puntos o sin ellos. Puedes reutilizarlas en otras clases o exportarlas a Hojas de cálculo para pasárselas a un compañero. Solo se editan hasta que empiezas a corregir con ellas.",
+          "url": "https://support.google.com/edu/classroom/answer/9335069?hl=es",
+          "ficha": "classroom"
+        },
+        {
+          "titulo": "CoRubrics",
+          "texto": "Complemento gratuito de Hojas de cálculo de Google, actualizado el 23 de julio de 2026. Su fuerte es la coevaluación. El alumnado evalúa a sus compañeros con la misma rúbrica y cada uno recibe solo su resultado por correo. Funciona si docentes y alumnado están en el mismo dominio del centro. Si no te deja instalarlo, pide a quien administra Google Workspace en tu centro que lo permita.",
+          "url": "https://workspace.google.com/marketplace/app/corubrics/969519855495?hl=es",
+          "ficha": "corubrics"
+        },
+        {
+          "titulo": "RubiStar",
+          "texto": "Gratis y con plantillas de diez temas, como proyectos orales, escritura, ciencias o música. Los criterios ya vienen redactados y tú los ajustas. Sin cuenta, la rúbrica se imprime o se descarga para Excel. Su español es algo anticuado. La [guía de protección de datos del INTEF](https://didakora.es/semaforo/) la admite solo sin registro y sin datos personales, así que no escribas nombres del alumnado.",
+          "url": "https://rubistar.4teachers.org/index.php?skin=es&lang=es",
+          "ficha": "rubistar"
+        }
+      ]
+    },
+    {
+      "tipo": "pasos",
+      "tono": "hielo",
+      "etiqueta": "Paso a paso",
+      "titulo": "De la rúbrica al cuaderno en 4 pasos",
+      "intro": "Una propuesta nuestra para juntar las dos piezas antes de la sesión de evaluación.",
+      "pasos": [
+        {
+          "titulo": "Parte de tus criterios",
+          "texto": "Escribe los criterios de la rúbrica a partir de los criterios de evaluación de tu programación. Pocos y claros funcionan mejor que muchos."
+        },
+        {
+          "titulo": "Elige dónde la creas",
+          "texto": "Si vas a corregir tú, hazla en Classroom dentro de la tarea. Si quieres que el alumnado se evalúe entre sí, usa CoRubrics. Si la quieres en papel, RubiStar."
+        },
+        {
+          "titulo": "Corrige con ella",
+          "texto": "Marca el nivel de cada criterio mientras corriges. Deja un comentario corto en el criterio que más falle."
+        },
+        {
+          "titulo": "Llévalo al cuaderno",
+          "texto": "Copia las calificaciones de Classroom a una hoja de cálculo o pásalas a tu cuaderno. Additio e iDoceo se conectan con Classroom. Así llegas a la sesión de evaluación con cada nota junto a su rúbrica."
+        }
+      ],
+      "ejemplo": "En Lengua, una rúbrica de exposición oral hecha con RubiStar. El alumnado la usa en papel para valorar a sus compañeros y tú la pasas a Classroom para tu nota."
+    }
+  ],
+  "fuentes": [
+    {
+      "nombre": "Additio · Planes para docentes (consultada el 02-12-2026)",
+      "url": "https://additioapp.com/en/plans-teachers/"
+    },
+    {
+      "nombre": "Additio · Seguridad y privacidad (consultada el 02-12-2026)",
+      "url": "https://additioapp.com/seguridad-y-privacidad/"
+    },
+    {
+      "nombre": "App Store · iDoceo, versión 9.6.3 (consultada el 02-12-2026)",
+      "url": "https://apps.apple.com/es/app/idoceo-cuaderno-del-profesor/id477120941"
+    },
+    {
+      "nombre": "iDoceo · Preguntas frecuentes (consultada el 02-12-2026)",
+      "url": "https://www.idoceo.es/index.php/es/foroprincipal/preguntas-frecuentes"
+    },
+    {
+      "nombre": "iDoceo One (consultada el 02-12-2026)",
+      "url": "https://idoceo.one"
+    },
+    {
+      "nombre": "Google Workspace Marketplace · CoRubrics, actualizada el 23-07-2026",
+      "url": "https://workspace.google.com/marketplace/app/corubrics/969519855495?hl=es"
+    },
+    {
+      "nombre": "Ayuda de Google Classroom · Crear rúbricas (consultada el 02-12-2026)",
+      "url": "https://support.google.com/edu/classroom/answer/9335069?hl=es"
+    },
+    {
+      "nombre": "Ayuda de Google Classroom · Calificaciones (consultada el 02-12-2026)",
+      "url": "https://support.google.com/edu/classroom/answer/6020294?hl=es"
+    },
+    {
+      "nombre": "RubiStar (consultada el 02-12-2026)",
+      "url": "https://rubistar.4teachers.org/index.php?skin=es&lang=es"
+    }
+  ]
+}
