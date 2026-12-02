@@ -78,6 +78,10 @@ const TOOLS = [
     a:"Resuelve juegos interactivos: crucigramas, mapas para localizar, relacionar, ordenar.",
     i:["Mapas interactivos para localizar","Crucigramas de vocabulario del tema","Actividades autocorregibles de repaso"],
     c:"ESO", disp:"Uno por alumno", cta:"No necesita para jugar con el enlace" },
+  { id:"jclic", rev:"2026-12-02", s:"aula", cat:"part", st:"nueva", n:"JClic", url:"https://clic.xtec.cat/legacy/es/index.html",
+    a:"Resuelve rompecabezas, asociaciones, crucigramas y ejercicios de texto que prepara el docente.",
+    i:["Rompecabezas de un mapa o una lámina","Asociar conceptos de un tema","Crucigrama de vocabulario"],
+    c:"Toda la etapa", disp:"Uno por alumno o pareja", cta:"No necesita", coste:"Gratuito y libre" },
   { id:"edpuzzle", rev:"2026-10-23", s:"aula", cat:"part", st:"vigente", n:"Edpuzzle", url:"https://edpuzzle.com",
     a:"Ve un vídeo que se detiene para hacerle preguntas y avanza a su ritmo.",
     i:["Aula invertida: el vídeo en casa, la práctica en clase","Documental con preguntas de comprensión","Repasar una explicación tantas veces como necesite"],
@@ -727,6 +731,7 @@ const TOOLS = [
 // herramienta, se pone la primera con un texto corto, como el de las destacadas; en q van 2 a 4 búsquedas típicas de un docente
 // (probar_buscador.js comprueba que salga entre las 5 primeras). Como mucho 12: se quita la última.
 const RECIENTES = [
+  { id:"jclic", txt:"Rompecabezas, asociaciones y crucigramas, sin cuenta.", q:["rompecabezas", "actividades de asociación", "crucigramas", "actividades autocorregibles sin cuenta"] },
   { id:"twine", txt:"Historias interactivas en las que el lector elige.", q:["historias interactivas", "elige tu propia aventura", "narrativa interactiva", "relato con decisiones"] },
   { id:"csunplugged", txt:"Informática sin ordenador, con juegos y puzles.", q:["informática sin ordenador", "actividades desenchufadas", "pensamiento computacional sin pantallas", "números binarios"] },
   { id:"matesgg", txt:"Actividades de GeoGebra con guía, por curso.", q:["actividades de geogebra", "recursos de matemáticas", "materiales de matemáticas por curso"] },
@@ -737,8 +742,7 @@ const RECIENTES = [
   { id:"collatinus", txt:"Analiza textos en latín palabra por palabra.", q:["analizar un texto en latín", "diccionario de latín", "declinar palabras latinas", "traducir latín"] },
   { id:"rubistar", txt:"Rúbricas con plantillas por áreas.", q:["rúbrica", "crear rúbricas", "plantillas de rúbricas"] },
   { id:"calibre", txt:"Convierte documentos a EPUB y organiza libros electrónicos.", q:["libros electrónicos", "convertir a epub", "epub"] },
-  { id:"shotcut", txt:"Otro editor de vídeo libre, sin internet ni cuenta.", q:["editor de vídeo", "editar vídeo sin internet", "vídeo libre"] },
-  { id:"typingclub", txt:"Mecanografía con un curso en español.", q:["mecanografía", "aprender a teclear", "teclado"] }
+  { id:"shotcut", txt:"Otro editor de vídeo libre, sin internet ni cuenta.", q:["editor de vídeo", "editar vídeo sin internet", "vídeo libre"] }
 ];
 
 const CHANGES = [

@@ -140,6 +140,7 @@ COLECCIONES = [
              ("gcompris", "Más de cien actividades para niños de 2 a 10 años."),
              ("gimp", "Retoca fotos y hace montajes por capas."),
              ("geogebra", "Geometría, álgebra, funciones y estadística dinámicas."),
+             ("jclic", "Rompecabezas, asociaciones y crucigramas autocorregibles."),
              ("kdenlive", "Editor de vídeo para el ordenador."),
              ("krita", "Pintura digital creada por artistas."),
              ("languagetool", "Corrige ortografía, gramática y estilo."),
