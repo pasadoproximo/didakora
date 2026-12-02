@@ -265,4 +265,7 @@ VIDEOS = {
         fecha="17 de enero de 2023", ensena="Qué es Wakelet: inicio, crear una colección, integraciones, diseño, compartir y buscar (con capítulos)", ytx="&cc_load_policy=1&cc_lang_pref=es", idioma="En inglés. Activa los subtítulos o el audio doblado al español en la rueda de ajustes del reproductor"),
     "csunplugged": dict(yt="M-z5pDjqtZk", titulo="Redes de ordenación en el patio", dur="4:40", canal="UC Computer Science Education (oficial)",
         fecha="4 de mayo de 2017", ensena="Una clase real hace la actividad de las redes de ordenación dibujadas en el suelo del patio", ytx="&cc_load_policy=1&cc_lang_pref=es", idioma="En inglés. Activa los subtítulos o el audio doblado al español en la rueda de ajustes del reproductor"),
+    "wikicommons": dict(mp4=True, titulo="Wikimedia Commons, paso a paso", dur="1:10", canal="Didákora",
+                        fecha="2 de diciembre de 2026",
+                        ensena="Buscar imágenes y esquemas, filtrar por licencia, leer la ficha del archivo y copiar la atribución para citarlo"),
 }
