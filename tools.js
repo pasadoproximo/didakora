@@ -188,6 +188,10 @@ const TOOLS = [
     a:"Cuenta una historia paso a paso sobre un mapa, con texto e imágenes en cada punto.",
     i:["Ruta de Magallanes","Recorrido por el patrimonio local","Mapa de las batallas de una guerra"],
     c:"3.º, 4.º ESO y Bachillerato", disp:"Uno por alumno o pareja", cta:"Cuenta de Google" },
+  { id:"twine", rev:"2026-12-02", s:"aula", cat:"crear", st:"nueva", n:"Twine", url:"https://twinery.org/",
+    a:"Escribe historias interactivas en las que el lector elige el camino y las publica como una página web.",
+    i:["Relato de elige tu propia aventura","Las decisiones de un personaje histórico","Historia ramificada en otro idioma"],
+    c:"ESO y Bachillerato", disp:"Uno por alumno o pareja", cta:"No necesita", coste:"Código abierto" },
   { id:"stopmotion", rev:"2026-10-23", s:"aula", cat:"crear", st:"vigente", n:"Stop Motion Studio", url:"https://www.stopmotionstudio.com",
     a:"Hace animaciones foto a foto con objetos, plastilina o dibujos.",
     i:["Recrear un proceso histórico","Animar un concepto de Geografía","Reproducir un estilo artístico"],
@@ -723,6 +727,7 @@ const TOOLS = [
 // herramienta, se pone la primera con un texto corto, como el de las destacadas; en q van 2 a 4 búsquedas típicas de un docente
 // (probar_buscador.js comprueba que salga entre las 5 primeras). Como mucho 12: se quita la última.
 const RECIENTES = [
+  { id:"twine", txt:"Historias interactivas en las que el lector elige.", q:["historias interactivas", "elige tu propia aventura", "narrativa interactiva", "relato con decisiones"] },
   { id:"csunplugged", txt:"Informática sin ordenador, con juegos y puzles.", q:["informática sin ordenador", "actividades desenchufadas", "pensamiento computacional sin pantallas", "números binarios"] },
   { id:"matesgg", txt:"Actividades de GeoGebra con guía, por curso.", q:["actividades de geogebra", "recursos de matemáticas", "materiales de matemáticas por curso"] },
   { id:"ptable", txt:"Tabla periódica interactiva en español.", q:["tabla periódica", "elementos químicos", "configuración electrónica", "isótopos"] },
@@ -733,8 +738,7 @@ const RECIENTES = [
   { id:"rubistar", txt:"Rúbricas con plantillas por áreas.", q:["rúbrica", "crear rúbricas", "plantillas de rúbricas"] },
   { id:"calibre", txt:"Convierte documentos a EPUB y organiza libros electrónicos.", q:["libros electrónicos", "convertir a epub", "epub"] },
   { id:"shotcut", txt:"Otro editor de vídeo libre, sin internet ni cuenta.", q:["editor de vídeo", "editar vídeo sin internet", "vídeo libre"] },
-  { id:"typingclub", txt:"Mecanografía con un curso en español.", q:["mecanografía", "aprender a teclear", "teclado"] },
-  { id:"vibecoding", txt:"Apps hechas con IA por docentes, con semáforo de privacidad.", q:["aplicaciones hechas con ia", "repositorio de aplicaciones", "vibe coding"] }
+  { id:"typingclub", txt:"Mecanografía con un curso en español.", q:["mecanografía", "aprender a teclear", "teclado"] }
 ];
 
 const CHANGES = [

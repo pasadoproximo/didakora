@@ -156,5 +156,6 @@ COLECCIONES = [
              ("snap", "Programación por bloques con conceptos más avanzados que Scratch."),
              ("stellarium", "Un planetario en el ordenador."),
              ("tuxpaint", "Dibujo para niños de 3 a 12 años."),
+             ("twine", "Historias interactivas en las que el lector elige el camino."),
              ("exelearning", "Unidades interactivas con actividades autocorregibles.")]),
 ]
