@@ -344,4 +344,6 @@ VIDEOS = {
         fecha="10 de diciembre de 2026", ensena="Elegir la forma, añadir un icono y un texto en círculo. Para descargarla pide un correo"),
     "intef": dict(mp4=True, titulo="La web del INTEF paso a paso", dur="0:54", canal="Didákora",
         fecha="10 de diciembre de 2026", ensena="Dónde están los recursos educativos, la formación para docentes y el marco de la competencia digital docente"),
+    "educagob": dict(mp4=True, titulo="El currículo en Educagob paso a paso", dur="0:52", canal="Didákora",
+        fecha="10 de diciembre de 2026", ensena="Cómo llegar desde la etapa a la página de cada área con sus competencias específicas, criterios de evaluación y saberes básicos"),
 }
