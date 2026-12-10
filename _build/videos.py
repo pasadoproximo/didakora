@@ -334,4 +334,6 @@ VIDEOS = {
         fecha="26 de agosto de 2021", ensena="Buscar iconos y stickers, distinguir los gratuitos de los de pago y llevarlos a una presentación de Google"),
     "lekids": dict(mp4=True, titulo="LearnEnglish Kids paso a paso", dur="0:56", canal="Didákora",
         fecha="10 de diciembre de 2026", ensena="Las canciones con su vídeo, el juego para comprobar lo que han entendido y las fichas para imprimir"),
+    "leteens": dict(mp4=True, titulo="LearnEnglish Teens paso a paso", dur="0:56", canal="Didákora",
+        fecha="10 de diciembre de 2026", ensena="Las destrezas por niveles, una lectura con su ejercicio de verdadero o falso y las fichas para imprimir"),
 }
