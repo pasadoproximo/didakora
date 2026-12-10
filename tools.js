@@ -629,6 +629,10 @@ const TOOLS = [
     p:"Pizarra en línea para dibujar a la vez con el alumnado, sin registrarse.",
     i:["Explicar sobre un mapa o un esquema","Pizarra compartida en clase","Dibujar a la vez en grupo"],
     coste:"Gratis", datos:"No necesita datos del alumnado" },
+  { id:"openboard", rev:"2026-12-10", s:"docente", cat:"gestion", st:"nueva", n:"OpenBoard", url:"https://openboard.ch/",
+    p:"Pizarra interactiva de software libre para dar clase con la pizarra digital, con una tableta y el proyector o solo con el ordenador.",
+    i:["Clase con la pizarra digital del aula","Explicar con una tableta gráfica y el proyector","Pizarra en el ordenador del aula"],
+    coste:"Gratuito y libre" },
   { id:"koalendar", rev:"2026-11-05", s:"docente", cat:"gestion", st:"nueva", n:"Koalendar", url:"https://koalendar.com/es/software-agendar-citas-para/educacion",
     p:"Agenda en línea para que las familias reserven cita de tutoría en los huecos que tú marcas.",
     i:["Tutorías con familias","Reservar el aula de informática o el material","Revisiones de examen por turnos"],
@@ -751,6 +755,7 @@ const TOOLS = [
 // herramienta, se pone la primera con un texto corto, como el de las destacadas; en q van 2 a 4 búsquedas típicas de un docente
 // (probar_buscador.js comprueba que salga entre las 5 primeras). Como mucho 12: se quita la última.
 const RECIENTES = [
+  { id:"openboard", txt:"Pizarra digital libre que se instala.", q:["pizarra digital", "pizarra interactiva", "software para la pizarra digital"] },
   { id:"obs", txt:"Graba la pantalla y la cámara, gratis.", q:["grabar la pantalla", "grabar un vídeo tutorial", "emitir en directo"] },
   { id:"excalidraw", txt:"Pizarra compartida para dibujar a mano alzada.", q:["pizarra colaborativa", "dibujar a mano alzada", "pizarra compartida sin registro"] },
   { id:"drawio", txt:"Diagramas de flujo y organigramas sin cuenta.", q:["diagrama de flujo", "hacer un organigrama", "esquemas y diagramas"] },
@@ -761,8 +766,7 @@ const RECIENTES = [
   { id:"csunplugged", txt:"Informática sin ordenador, con juegos y puzles.", q:["informática sin ordenador", "actividades desenchufadas", "pensamiento computacional sin pantallas", "números binarios"] },
   { id:"matesgg", txt:"Actividades de GeoGebra con guía, por curso.", q:["actividades de geogebra", "recursos de matemáticas", "materiales de matemáticas por curso"] },
   { id:"ptable", txt:"Tabla periódica interactiva en español.", q:["tabla periódica", "elementos químicos", "configuración electrónica", "isótopos"] },
-  { id:"virtualmusical", txt:"Instrumentos que se tocan en el navegador.", q:["piano virtual", "instrumentos virtuales", "tocar el xilófono", "afinador de guitarra"] },
-  { id:"biomodel", txt:"Modelos 3D de biomoléculas para Biología.", q:["moléculas en 3D", "estructura del ADN", "biomoléculas", "modelos moleculares"] }
+  { id:"virtualmusical", txt:"Instrumentos que se tocan en el navegador.", q:["piano virtual", "instrumentos virtuales", "tocar el xilófono", "afinador de guitarra"] }
 ];
 
 const CHANGES = [

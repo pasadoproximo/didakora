@@ -151,6 +151,7 @@ COLECCIONES = [
              ("makecode", "Programa la placa micro:bit."),
              ("mindmup", "Mapas mentales en el navegador."),
              ("obs", "Graba la pantalla y la cámara en vídeo."),
+             ("openboard", "Pizarra digital interactiva que se instala."),
              ("openverse", "Imágenes y sonidos con licencias abiertas."),
              ("phet", "Simulaciones de física, química, biología y matemáticas."),
              ("vibecoding", "Aplicaciones, juegos y simuladores creados por docentes."),
