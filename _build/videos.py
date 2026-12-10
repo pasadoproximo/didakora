@@ -342,4 +342,6 @@ VIDEOS = {
         fecha="10 de diciembre de 2026", ensena="Elegir una visita, mirar alrededor en 360° y saltar de sala con el Menú 360. Los rótulos de la visita están en francés"),
     "badge": dict(mp4=True, titulo="Diseñar una insignia con Open Badge Designer", dur="0:53", canal="Didákora",
         fecha="10 de diciembre de 2026", ensena="Elegir la forma, añadir un icono y un texto en círculo. Para descargarla pide un correo"),
+    "intef": dict(mp4=True, titulo="La web del INTEF paso a paso", dur="0:54", canal="Didákora",
+        fecha="10 de diciembre de 2026", ensena="Dónde están los recursos educativos, la formación para docentes y el marco de la competencia digital docente"),
 }
