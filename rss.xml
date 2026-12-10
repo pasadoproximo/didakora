@@ -6,7 +6,16 @@
   <atom:link href="https://didakora.es/rss.xml" rel="self" type="application/rss+xml"/>
   <description>Noticias de educación digital para docentes: herramientas, IA, recomendaciones oficiales e ideas para clase.</description>
   <language>es-ES</language>
-  <lastBuildDate>Wed, 02 Dec 2026 00:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 00:00:00 +0000</lastBuildDate>
+  <item>
+   <title>39 herramientas de software libre para clase.</title>
+   <link>https://didakora.es/actualidad/software-libre-para-clase/</link>
+   <guid isPermaLink="true">https://didakora.es/actualidad/software-libre-para-clase/</guid>
+   <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+   <description>Gratis de verdad, sin licencias y sin depender de una empresa. La guía de protección de datos del INTEF marca cuáles son software libre y en Didákora ya hay 39. Todas tienen al menos un uso en verde.</description>
+   <author>jorgedelagui@gmail.com (Jorge Delgado Aguilera)</author>
+   <category>Herramientas</category>
+  </item>
   <item>
    <title>Additio o iDoceo y rúbricas digitales gratis.</title>
    <link>https://didakora.es/actualidad/additio-idoceo-rubricas-digitales-gratis/</link>

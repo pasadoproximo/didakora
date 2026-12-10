@@ -277,6 +277,7 @@ Situaciones de aprendizaje, formación, imágenes y recursos abiertos.
 
 ## Actualidad
 
+- [39 herramientas de software libre para clase](https://didakora.es/actualidad/software-libre-para-clase/): Gratis de verdad, sin licencias y sin depender de una empresa. La guía de protección de datos del INTEF marca cuáles son software libre y en Didákora ya hay 39. Todas tienen al menos un uso en verde.
 - [Additio o iDoceo y rúbricas digitales gratis](https://didakora.es/actualidad/additio-idoceo-rubricas-digitales-gratis/): Additio se paga cada año y va en ordenador, tableta o móvil. iDoceo se compra una vez y solo funciona en iPad, iPhone y Mac. Para las rúbricas te bastan Classroom, CoRubrics o RubiStar.
 - [Calendario de Adviento digital para clase. 6 opciones](https://didakora.es/actualidad/calendario-adviento-digital-clase/): Un calendario de Adviento digital para clase es una página con una casilla por día que esconde un reto, un vídeo o una pregunta. Te contamos seis formas de montarlo, con cuenta y sin ella.
 - [Quizizz ahora es Wayground. Qué cambia en clase](https://didakora.es/actualidad/quizizz-ahora-es-wayground/): Quizizz ahora se llama Wayground y es la misma plataforma, con tu cuenta y tus clases. El plan inicial es gratis para cada docente y este curso trae novedades para corregir.

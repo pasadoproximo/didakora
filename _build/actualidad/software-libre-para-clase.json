@@ -1,0 +1,286 @@
+{
+ "slug": "software-libre-para-clase",
+ "titulo": "39 herramientas de software libre para clase.",
+ "fecha": "2026-12-10",
+ "numero": 17,
+ "etiqueta": "Herramientas",
+ "entradilla": "Gratis de verdad, sin licencias y sin depender de una empresa. La guía de protección de datos del INTEF marca cuáles son software libre y en Didákora ya hay 39. Todas tienen al menos un uso en verde.",
+ "descripcion": "39 herramientas de software libre para clase, ordenadas por lo que quieres hacer: vídeo, imagen, ciencias, programación y repaso. Todas en verde en la guía del INTEF.",
+ "miniatura": {
+  "src": "img/miniatura.jpg"
+ },
+ "portada": {
+  "src": "img/portada.jpg",
+  "alt": "Ilustración con el símbolo de código abierto sobre fondo cielo y coral"
+ },
+ "bloques": [
+  {
+   "tipo": "texto",
+   "etiqueta": "Qué es",
+   "titulo": "Qué tiene de especial el software libre",
+   "texto": "El software libre publica su código. Cualquiera puede usarlo, estudiar cómo funciona, cambiarlo y compartirlo.\n\nPara un centro eso se nota en tres cosas. No hay licencias que pagar. No caduca cuando acaba una prueba gratuita. Y muchas de estas herramientas se instalan en el ordenador y funcionan sin internet.\n\nLa guía del INTEF (versión 3.0, junio de 2026) tiene una columna que dice si cada herramienta es software libre. En Didákora hemos marcado las que llevan un «SÍ» en esa columna."
+  },
+  {
+   "tipo": "lista",
+   "etiqueta": "Crear",
+   "titulo": "Para crear vídeo, audio e imagen",
+   "items": [
+    {
+     "titulo": "Shotcut",
+     "texto": "Editor de vídeo para Windows, macOS y Linux.",
+     "ficha": "shotcut"
+    },
+    {
+     "titulo": "Kdenlive",
+     "texto": "Editor de vídeo para el ordenador.",
+     "ficha": "kdenlive"
+    },
+    {
+     "titulo": "OBS Studio",
+     "texto": "Graba la pantalla y la cámara en vídeo.",
+     "ficha": "obs"
+    },
+    {
+     "titulo": "Audacity",
+     "texto": "Graba y edita audio.",
+     "ficha": "audacity"
+    },
+    {
+     "titulo": "GIMP",
+     "texto": "Retoca fotos y hace montajes por capas.",
+     "ficha": "gimp"
+    },
+    {
+     "titulo": "Krita",
+     "texto": "Pintura digital creada por artistas.",
+     "ficha": "krita"
+    },
+    {
+     "titulo": "Inkscape",
+     "texto": "Logotipos, carteles e iconos en gráficos vectoriales.",
+     "ficha": "inkscape"
+    },
+    {
+     "titulo": "LMMS",
+     "texto": "Componer y producir música en el ordenador.",
+     "ficha": "lmms"
+    },
+    {
+     "titulo": "TuxGuitar",
+     "texto": "Tablaturas de guitarra y bajo.",
+     "ficha": "tuxguitar"
+    }
+   ]
+  },
+  {
+   "tipo": "lista",
+   "etiqueta": "Ciencias",
+   "titulo": "Para ciencias y matemáticas",
+   "items": [
+    {
+     "titulo": "GeoGebra",
+     "texto": "Geometría, álgebra, funciones y estadística dinámicas.",
+     "ficha": "geogebra"
+    },
+    {
+     "titulo": "PhET",
+     "texto": "Simulaciones de física, química, biología y matemáticas.",
+     "ficha": "phet"
+    },
+    {
+     "titulo": "Falstad",
+     "texto": "Simula circuitos eléctricos y electrónicos.",
+     "ficha": "falstad"
+    },
+    {
+     "titulo": "Stellarium",
+     "texto": "Un planetario en el ordenador.",
+     "ficha": "stellarium"
+    },
+    {
+     "titulo": "Seeing Theory",
+     "texto": "Simulaciones visuales de probabilidad y estadística.",
+     "ficha": "seeingtheory"
+    },
+    {
+     "titulo": "FreeCAD",
+     "texto": "Diseño 3D paramétrico para piezas y maquetas.",
+     "ficha": "freecad"
+    },
+    {
+     "titulo": "LibreCAD",
+     "texto": "Dibujo técnico en 2D.",
+     "ficha": "librecad"
+    }
+   ],
+   "intro": "GeoGebra está en verde sin registro. Con cuenta del alumnado, la guía la pone en amarillo."
+  },
+  {
+   "tipo": "lista",
+   "etiqueta": "Programar",
+   "titulo": "Para programar",
+   "items": [
+    {
+     "titulo": "ScratchJr",
+     "texto": "Programación por bloques para niños de 5 a 7 años.",
+     "ficha": "scratchjr"
+    },
+    {
+     "titulo": "Scratch",
+     "texto": "Programación por bloques para crear juegos e historias.",
+     "ficha": "scratch"
+    },
+    {
+     "titulo": "Snap!",
+     "texto": "Programación por bloques con conceptos más avanzados que Scratch.",
+     "ficha": "snap"
+    },
+    {
+     "titulo": "Blockly Games",
+     "texto": "Juegos para empezar a programar con bloques.",
+     "ficha": "blockly"
+    },
+    {
+     "titulo": "Code.org",
+     "texto": "Cursos de programación por niveles y actividades de una hora.",
+     "ficha": "codeorg"
+    },
+    {
+     "titulo": "MakeCode micro:bit",
+     "texto": "Programa la placa micro:bit.",
+     "ficha": "makecode"
+    },
+    {
+     "titulo": "CoppeliaSim",
+     "texto": "Simulador de robótica.",
+     "ficha": "coppelia"
+    },
+    {
+     "titulo": "CS Unplugged",
+     "texto": "Juegos y puzles para aprender informática sin ordenador.",
+     "ficha": "csunplugged"
+    }
+   ]
+  },
+  {
+   "tipo": "lista",
+   "etiqueta": "Repasar",
+   "titulo": "Para repasar, escribir y ordenar ideas",
+   "items": [
+    {
+     "titulo": "JClic",
+     "texto": "Rompecabezas, asociaciones y crucigramas autocorregibles.",
+     "ficha": "jclic"
+    },
+    {
+     "titulo": "Anki",
+     "texto": "Tarjetas de memoria con repetición espaciada.",
+     "ficha": "anki"
+    },
+    {
+     "titulo": "GCompris",
+     "texto": "Más de cien actividades para niños de 2 a 10 años.",
+     "ficha": "gcompris"
+    },
+    {
+     "titulo": "Tux Paint",
+     "texto": "Dibujo para niños de 3 a 12 años.",
+     "ficha": "tuxpaint"
+    },
+    {
+     "titulo": "Twine",
+     "texto": "Historias interactivas en las que el lector elige el camino.",
+     "ficha": "twine"
+    },
+    {
+     "titulo": "MindMup",
+     "texto": "Mapas mentales en el navegador.",
+     "ficha": "mindmup"
+    },
+    {
+     "titulo": "draw.io",
+     "texto": "Diagramas de flujo, esquemas y organigramas.",
+     "ficha": "drawio"
+    },
+    {
+     "titulo": "Excalidraw",
+     "texto": "Pizarra compartida para dibujar a mano alzada.",
+     "ficha": "excalidraw"
+    },
+    {
+     "titulo": "LanguageTool",
+     "texto": "Corrige ortografía, gramática y estilo.",
+     "ficha": "languagetool"
+    },
+    {
+     "titulo": "Apertium",
+     "texto": "Traduce entre lenguas, también al catalán y al gallego.",
+     "ficha": "apertium"
+    }
+   ]
+  },
+  {
+   "tipo": "lista",
+   "etiqueta": "Docente",
+   "titulo": "Para el docente",
+   "items": [
+    {
+     "titulo": "eXeLearning",
+     "texto": "Unidades interactivas con actividades autocorregibles.",
+     "ficha": "exelearning"
+    },
+    {
+     "titulo": "OpenBoard",
+     "texto": "Pizarra digital interactiva que se instala.",
+     "ficha": "openboard"
+    },
+    {
+     "titulo": "Calibre",
+     "texto": "Organiza y convierte libros electrónicos.",
+     "ficha": "calibre"
+    },
+    {
+     "titulo": "Openverse",
+     "texto": "Imágenes y sonidos con licencias abiertas.",
+     "ficha": "openverse"
+    },
+    {
+     "titulo": "Repositorio de recursos educativos digitales",
+     "texto": "Aplicaciones, juegos y simuladores creados por docentes.",
+     "ficha": "vibecoding"
+    }
+   ],
+   "intro": "Openverse, solo en su opción sin registro. Con cuenta de WordPress pasa a amarillo."
+  },
+  {
+   "tipo": "pasos",
+   "tono": "hielo",
+   "etiqueta": "En Didákora",
+   "titulo": "Encuéntralas en Didákora en 3 pasos",
+   "pasos": [
+    {
+     "titulo": "Filtra el listado",
+     "texto": "En Herramientas › Todas, pulsa «Software libre»."
+    },
+    {
+     "titulo": "Míralo en la ficha",
+     "texto": "La Ficha rápida tiene una fila «Software libre» con el enlace a todas."
+    },
+    {
+     "titulo": "Abre la colección",
+     "texto": "«Software libre» las reúne con una frase de para qué sirve cada una."
+    }
+   ]
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "INTEF · Orientaciones sobre el uso de herramientas digitales desde la perspectiva de la protección de datos, versión 3.0 (consultada el 10-12-2026)",
+   "url": "https://intef.es/wp-content/uploads/2026/07/Orientaciones_sobre_el_uso_de_herramientas_digital.pdf"
+  },
+  {
+   "nombre": "Proyecto GNU · ¿Qué es el software libre? (consultada el 10-12-2026)",
+   "url": "https://www.gnu.org/philosophy/free-sw.es.html"
+  }
+ ]
+}
