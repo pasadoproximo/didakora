@@ -336,4 +336,6 @@ VIDEOS = {
         fecha="10 de diciembre de 2026", ensena="Las canciones con su vídeo, el juego para comprobar lo que han entendido y las fichas para imprimir"),
     "leteens": dict(mp4=True, titulo="LearnEnglish Teens paso a paso", dur="0:56", canal="Didákora",
         fecha="10 de diciembre de 2026", ensena="Las destrezas por niveles, una lectura con su ejercicio de verdadero o falso y las fichas para imprimir"),
+    "vibecoding": dict(mp4=True, titulo="El repositorio de recursos educativos paso a paso", dur="0:56", canal="Didákora",
+        fecha="10 de diciembre de 2026", ensena="Buscar por tema, usar los filtros y leer en cada tarjeta el nivel, la licencia y el semáforo de privacidad"),
 }
