@@ -2,7 +2,7 @@
 
 > Catálogo de herramientas digitales para docentes de Infantil, Primaria, Secundaria y Bachillerato en España. Cada ficha explica qué es la herramienta, para qué sirve en clase, en qué dispositivos funciona, si pide cuenta y la edad mínima cuando sus condiciones la indican. La hace Jorge Delgado Aguilera, profesor de Geografía e Historia y diseñador de materiales educativos digitales. Un equipo de agentes de IA le propone cambios y él los comprueba antes de publicarlos.
 
-Herramientas: 178. Última revisión: diciembre de 2026.
+Herramientas: 179. Última revisión: diciembre de 2026.
 
 ## Páginas principales
 
@@ -94,6 +94,7 @@ Presentaciones, vídeo, audio, cómic y publicaciones del alumnado y del docente
 - [Fliki](https://didakora.es/fliki/): Fliki crea vídeos con voz a partir de un guion o una idea.
 - [ElevenLabs](https://didakora.es/elevenlabs/): ElevenLabs convierte un texto escrito en audio con voces de inteligencia artificial muy naturales, en español y en muchos otros idiomas.
 - [Loom](https://didakora.es/loom/): Loom graba a la vez la pantalla del ordenador y la cámara y comparte el vídeo con un enlace al instante.
+- [OBS Studio](https://didakora.es/obs/): OBS Studio es un programa libre y gratuito para grabar vídeo y emitir en directo desde el ordenador.
 - [PicsArt](https://didakora.es/picsart/): PicsArt es un editor de imágenes para móvil y web.
 - [ARASAAC](https://didakora.es/arasaac/): ARASAAC es el centro aragonés de comunicación aumentativa y alternativa, del Gobierno de Aragón.
 - [Calibre](https://didakora.es/calibre/): Calibre es un programa libre para gestionar libros electrónicos.

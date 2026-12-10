@@ -581,6 +581,10 @@ const TOOLS = [
     p:"Graba la pantalla y tu cámara a la vez y lo comparte con un enlace.",
     i:["Explicaciones para el aula invertida","Tutorial de una herramienta","Comentarios en vídeo sobre un trabajo"],
     coste:"Plan gratuito con límites y 75 % de descuento en licencias de aula para docentes", datos:"Cuidado con mostrar datos en pantalla" },
+  { id:"obs", rev:"2026-12-10", s:"docente", cat:"crear", st:"nueva", n:"OBS Studio", url:"https://obsproject.com/",
+    p:"Graba la pantalla y la cámara del ordenador en vídeo o lo emite en directo, con un programa libre.",
+    i:["Vídeo tutorial de una herramienta","Explicación para el aula invertida","Grabar una presentación con tu cámara"],
+    coste:"Gratuito y libre" },
   { id:"picsart", rev:"2026-11-24", edad:"Desde 13 años", edadTxt:"13 años", edadUrl:"https://picsart.com/terms-and-conditions/", s:"docente", cat:"crear", st:"vigente", n:"PicsArt", url:"https://picsart.com",
     p:"Edita imágenes: recortes, fondos, textos y efectos.",
     i:["Imágenes para tus materiales","Portadas de unidades","Contenido para la cuenta del aula"],
@@ -747,6 +751,7 @@ const TOOLS = [
 // herramienta, se pone la primera con un texto corto, como el de las destacadas; en q van 2 a 4 búsquedas típicas de un docente
 // (probar_buscador.js comprueba que salga entre las 5 primeras). Como mucho 12: se quita la última.
 const RECIENTES = [
+  { id:"obs", txt:"Graba la pantalla y la cámara, gratis.", q:["grabar la pantalla", "grabar un vídeo tutorial", "emitir en directo"] },
   { id:"excalidraw", txt:"Pizarra compartida para dibujar a mano alzada.", q:["pizarra colaborativa", "dibujar a mano alzada", "pizarra compartida sin registro"] },
   { id:"drawio", txt:"Diagramas de flujo y organigramas sin cuenta.", q:["diagrama de flujo", "hacer un organigrama", "esquemas y diagramas"] },
   { id:"freecad", txt:"Diseño 3D paramétrico libre, sin registro.", q:["diseño 3D", "modelado 3D", "diseñar piezas", "CAD 3D"] },
@@ -757,8 +762,7 @@ const RECIENTES = [
   { id:"matesgg", txt:"Actividades de GeoGebra con guía, por curso.", q:["actividades de geogebra", "recursos de matemáticas", "materiales de matemáticas por curso"] },
   { id:"ptable", txt:"Tabla periódica interactiva en español.", q:["tabla periódica", "elementos químicos", "configuración electrónica", "isótopos"] },
   { id:"virtualmusical", txt:"Instrumentos que se tocan en el navegador.", q:["piano virtual", "instrumentos virtuales", "tocar el xilófono", "afinador de guitarra"] },
-  { id:"biomodel", txt:"Modelos 3D de biomoléculas para Biología.", q:["moléculas en 3D", "estructura del ADN", "biomoléculas", "modelos moleculares"] },
-  { id:"seeingtheory", txt:"Probabilidad y estadística con simulaciones visuales.", q:["probabilidad", "simulador de estadística", "lanzar una moneda", "distribuciones de probabilidad"] }
+  { id:"biomodel", txt:"Modelos 3D de biomoléculas para Biología.", q:["moléculas en 3D", "estructura del ADN", "biomoléculas", "modelos moleculares"] }
 ];
 
 const CHANGES = [

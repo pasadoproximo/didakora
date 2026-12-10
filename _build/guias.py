@@ -150,6 +150,7 @@ COLECCIONES = [
              ("librecad", "Dibujo técnico en 2D."),
              ("makecode", "Programa la placa micro:bit."),
              ("mindmup", "Mapas mentales en el navegador."),
+             ("obs", "Graba la pantalla y la cámara en vídeo."),
              ("openverse", "Imágenes y sonidos con licencias abiertas."),
              ("phet", "Simulaciones de física, química, biología y matemáticas."),
              ("vibecoding", "Aplicaciones, juegos y simuladores creados por docentes."),
