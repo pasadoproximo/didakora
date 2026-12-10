@@ -316,4 +316,6 @@ VIDEOS = {
         fecha="10 de diciembre de 2026", ensena="Buscar una ciudad y sus fósiles cercanos, elegir una época para ver Pangea y mostrar el ecuador o las fronteras para orientarse"),
     "collatinus": dict(mp4=True, titulo="Collatinus, paso a paso", dur="0:50", canal="Didákora",
         fecha="10 de diciembre de 2026", ensena="Pegar un texto en latín y analizarlo en castellano, ver el enunciado y el significado de cada palabra y declinar o conjugar una palabra"),
+    "rah": dict(mp4=True, titulo="Historia Hispánica, paso a paso", dur="0:55", canal="Didákora",
+        fecha="10 de diciembre de 2026", ensena="Buscar un personaje, leer el resumen de su biografía, encontrar las obras, las fuentes y el autor para citar y buscar por época o por lugar"),
 }
