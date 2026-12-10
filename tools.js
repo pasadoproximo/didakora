@@ -371,6 +371,10 @@ const TOOLS = [
     a:"Suma fracciones y ve cada paso: el denominador común, las equivalentes y la simplificación.",
     i:["Explicar de dónde sale el denominador común","Comprobar una suma hecha en el cuaderno","Corregir en voz alta los ejercicios de clase"],
     c:"Desde 5.º de Primaria", disp:"Proyectado o uno por alumno o pareja", cta:"No necesita", coste:"Gratuito con anuncios", datos:"La web lleva anuncios de Google. Proyecta el Modo profe, que enseña solo la calculadora" },
+  { id:"ejemplodeconversion", rev:"2026-12-10", s:"aula", cat:"cienc", st:"nueva", n:"Conversión de fracciones de Ejemplode", url:"https://www.ejemplode.com/matematicas/conversion-de-fracciones/#modo-profe",
+    a:"Pasa una fracción a número mixto, decimal o porcentaje con cada paso explicado.",
+    i:["Explicar de dónde salen el entero y la fracción que queda","Relacionar fracción, decimal y porcentaje","Comprobar una conversión hecha en el cuaderno"],
+    c:"Desde 5.º de Primaria", disp:"Proyectado o uno por alumno o pareja", cta:"No necesita", coste:"Gratuito con anuncios", datos:"La web lleva anuncios de Google. Proyecta el Modo profe, que enseña solo la calculadora" },
   { id:"phyphox", rev:"2026-11-24", s:"aula", cat:"cienc", st:"nueva", n:"phyphox", url:"https://phyphox.org/",
     a:"Mide aceleración, sonido, luz o presión con los sensores del móvil o la tableta.",
     i:["Medir la oscilación de un péndulo","Estudiar el efecto Doppler con el sonido","Analizar los datos en una hoja de cálculo"],
@@ -773,6 +777,7 @@ const TOOLS = [
 // fija:true = la deja delante aunque entren otras (decisión de Jorge): la nueva va justo después de las fijas y una fija nunca se quita al pasar de 12.
 const RECIENTES = [
   { id:"ejemplode", fija:true, txt:"Suma de fracciones paso a paso, para proyectar.", q:["suma de fracciones", "calculadora de fracciones", "fracciones equivalentes", "mínimo común múltiplo"] },
+  { id:"ejemplodeconversion", txt:"Fracción a número mixto, decimal y porcentaje, paso a paso.", q:["convertir fracciones", "fracción a decimal", "número mixto", "fracción a porcentaje"] },
   { id:"inkscape", txt:"Gráficos vectoriales: logotipos y carteles.", q:["gráficos vectoriales", "diseñar un logotipo", "hacer un cartel", "dibujo vectorial"] },
   { id:"lmms", txt:"Componer y producir música en el ordenador.", q:["producción musical", "crear ritmos", "componer música en el ordenador", "mezclar sonidos"] },
   { id:"tuxguitar", txt:"Tablaturas de guitarra y bajo.", q:["tablaturas de guitarra", "editor de tablaturas", "partituras para guitarra"] },
@@ -782,8 +787,7 @@ const RECIENTES = [
   { id:"excalidraw", txt:"Pizarra compartida para dibujar a mano alzada.", q:["pizarra colaborativa", "dibujar a mano alzada", "pizarra compartida sin registro"] },
   { id:"drawio", txt:"Diagramas de flujo y organigramas sin cuenta.", q:["diagrama de flujo", "hacer un organigrama", "esquemas y diagramas"] },
   { id:"freecad", txt:"Diseño 3D paramétrico libre, sin registro.", q:["diseño 3D", "modelado 3D", "diseñar piezas", "CAD 3D"] },
-  { id:"jclic", txt:"Rompecabezas, asociaciones y crucigramas, sin cuenta.", q:["rompecabezas", "actividades de asociación", "crucigramas", "actividades autocorregibles sin cuenta"] },
-  { id:"twine", txt:"Historias interactivas en las que el lector elige.", q:["historias interactivas", "elige tu propia aventura", "narrativa interactiva", "relato con decisiones"] }
+  { id:"jclic", txt:"Rompecabezas, asociaciones y crucigramas, sin cuenta.", q:["rompecabezas", "actividades de asociación", "crucigramas", "actividades autocorregibles sin cuenta"] }
 ];
 
 const CHANGES = [
@@ -806,7 +810,7 @@ const CHANGES = [
 // Revisado en octubre de 2026. Añadir aquí el id cuando una herramienta nueva sea específica de una materia.
 const AREAS = {
   geohis: { n:"Geografía e Historia", ids:["artsculture","visitas","earth","geacron","rah","delmundo","kgeography","ancientearth","europeana","sketchfab","academiaplay","atlasign","minecraftedu"] },
-  ciencias: { n:"Ciencias y Matemáticas", ids:["geogebra","desmos","phet","gizmos","anatomy3d","vertebrados","stellarium","polypad","phyphox","falstad","seeingtheory","biomodel","ptable","matesgg","ejemplode"] },
+  ciencias: { n:"Ciencias y Matemáticas", ids:["geogebra","desmos","phet","gizmos","anatomy3d","vertebrados","stellarium","polypad","phyphox","falstad","seeingtheory","biomodel","ptable","matesgg","ejemplode","ejemplodeconversion"] },
   tecno: { n:"Tecnología y Programación", ids:["tinkercad","wokwi","scratch","scratchjr","snap","blockly","codeorg","appinventor","thunkable","cospaces","coppelia","librecad","makecode","learningml","falstad","csunplugged","freecad"] },
   arte: { n:"Música y Arte", ids:["musescore","incredibox","musiclab","musictheory","suno","artsculture","visitas","europeana","sketchfab","academiaplay","learningmusic","virtualmusical","krita","gimp","musopen","inkscape","lmms","tuxguitar"] },
   idiomas: { n:"Idiomas", ids:["lekids","leteens","writeimprove","tv5monde","dwdeutsch","duolingo","forvo","collatinus","deepl","dicta","gtranslate","apertium","languagetool","immersive"] },
