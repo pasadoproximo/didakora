@@ -137,6 +137,7 @@ COLECCIONES = [
              ("coppelia", "Simulador de robótica."),
              ("csunplugged", "Juegos y puzles para aprender informática sin ordenador."),
              ("falstad", "Simula circuitos eléctricos y electrónicos."),
+             ("freecad", "Diseño 3D paramétrico para piezas y maquetas."),
              ("gcompris", "Más de cien actividades para niños de 2 a 10 años."),
              ("gimp", "Retoca fotos y hace montajes por capas."),
              ("geogebra", "Geometría, álgebra, funciones y estadística dinámicas."),

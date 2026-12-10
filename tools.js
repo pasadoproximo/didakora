@@ -301,6 +301,10 @@ const TOOLS = [
     a:"Diseña en 3D, monta circuitos y programa con bloques en el navegador.",
     i:["Piezas para imprimir en 3D","Simular circuitos","Iniciarse en Arduino"],
     c:"Toda la etapa", disp:"Uno por alumno", cta:"Clase del docente (sin correo)" },
+  { id:"freecad", rev:"2026-12-10", s:"aula", cat:"cienc", st:"nueva", n:"FreeCAD", url:"https://www.freecad.org/es/",
+    a:"Diseño 3D de piezas a partir de bocetos en 2D con sus medidas, en un programa libre.",
+    i:["Pieza para imprimir en 3D","Mueble o maqueta a escala","Rediseñar una pieza cambiando sus medidas"],
+    c:"4.º ESO y Bachillerato", disp:"Ordenador (se instala)", cta:"No necesita", coste:"Gratuito y libre" },
   { id:"wokwi", rev:"2026-11-24", edad:"Desde 13 años", edadTxt:"13 años según sus condiciones. Puede haber más límites en cada país", edadUrl:"https://wokwi.com/legal/terms", s:"aula", cat:"cienc", st:"nueva", n:"Wokwi", url:"https://wokwi.com",
     a:"Monta circuitos con placas como Arduino, ESP32 o Raspberry Pi Pico, los programa y los simula en el navegador.",
     i:["Lámpara automática con un sensor de luz","Estación meteorológica con pantalla LCD","Probar el código antes de usar la placa real"],
@@ -735,6 +739,7 @@ const TOOLS = [
 // herramienta, se pone la primera con un texto corto, como el de las destacadas; en q van 2 a 4 búsquedas típicas de un docente
 // (probar_buscador.js comprueba que salga entre las 5 primeras). Como mucho 12: se quita la última.
 const RECIENTES = [
+  { id:"freecad", txt:"Diseño 3D paramétrico libre, sin registro.", q:["diseño 3D", "modelado 3D", "diseñar piezas", "CAD 3D"] },
   { id:"ejemplode", txt:"Suma de fracciones paso a paso, para proyectar.", q:["suma de fracciones", "calculadora de fracciones", "fracciones equivalentes", "mínimo común múltiplo"] },
   { id:"jclic", txt:"Rompecabezas, asociaciones y crucigramas, sin cuenta.", q:["rompecabezas", "actividades de asociación", "crucigramas", "actividades autocorregibles sin cuenta"] },
   { id:"twine", txt:"Historias interactivas en las que el lector elige.", q:["historias interactivas", "elige tu propia aventura", "narrativa interactiva", "relato con decisiones"] },
@@ -745,8 +750,7 @@ const RECIENTES = [
   { id:"biomodel", txt:"Modelos 3D de biomoléculas para Biología.", q:["moléculas en 3D", "estructura del ADN", "biomoléculas", "modelos moleculares"] },
   { id:"seeingtheory", txt:"Probabilidad y estadística con simulaciones visuales.", q:["probabilidad", "simulador de estadística", "lanzar una moneda", "distribuciones de probabilidad"] },
   { id:"collatinus", txt:"Analiza textos en latín palabra por palabra.", q:["analizar un texto en latín", "diccionario de latín", "declinar palabras latinas", "traducir latín"] },
-  { id:"rubistar", txt:"Rúbricas con plantillas por áreas.", q:["rúbrica", "crear rúbricas", "plantillas de rúbricas"] },
-  { id:"calibre", txt:"Convierte documentos a EPUB y organiza libros electrónicos.", q:["libros electrónicos", "convertir a epub", "epub"] }
+  { id:"rubistar", txt:"Rúbricas con plantillas por áreas.", q:["rúbrica", "crear rúbricas", "plantillas de rúbricas"] }
 ];
 
 const CHANGES = [
@@ -770,7 +774,7 @@ const CHANGES = [
 const AREAS = {
   geohis: { n:"Geografía e Historia", ids:["artsculture","visitas","earth","geacron","rah","delmundo","kgeography","ancientearth","europeana","sketchfab","academiaplay","atlasign","minecraftedu"] },
   ciencias: { n:"Ciencias y Matemáticas", ids:["geogebra","desmos","phet","gizmos","anatomy3d","vertebrados","stellarium","polypad","phyphox","falstad","seeingtheory","biomodel","ptable","matesgg","ejemplode"] },
-  tecno: { n:"Tecnología y Programación", ids:["tinkercad","wokwi","scratch","scratchjr","snap","blockly","codeorg","appinventor","thunkable","cospaces","coppelia","librecad","makecode","learningml","falstad","csunplugged"] },
+  tecno: { n:"Tecnología y Programación", ids:["tinkercad","wokwi","scratch","scratchjr","snap","blockly","codeorg","appinventor","thunkable","cospaces","coppelia","librecad","makecode","learningml","falstad","csunplugged","freecad"] },
   arte: { n:"Música y Arte", ids:["musescore","incredibox","musiclab","musictheory","suno","artsculture","visitas","europeana","sketchfab","academiaplay","learningmusic","virtualmusical","krita","gimp","musopen"] },
   idiomas: { n:"Idiomas", ids:["lekids","leteens","writeimprove","tv5monde","dwdeutsch","duolingo","forvo","collatinus","deepl","dicta","gtranslate","apertium","languagetool","immersive"] },
   ef: { n:"Educación Física", ids:["kinovea"] },
