@@ -306,4 +306,6 @@ VIDEOS = {
         fecha="31 de enero de 2023", ensena="El espacio de trabajo de Inkscape para empezar: menús, herramientas y lienzo"),
     "tuxguitar": dict(yt="1TyY08JXE7M", titulo="Tutorial básico de TuxGuitar", dur="9:46", canal="EducaARTE",
         fecha="9 de febrero de 2024", ensena="Lo básico para escribir una partitura y una tablatura y escucharla"),
+    "ejemplode": dict(mp4=True, titulo="Ejemplode, paso a paso", dur="0:58", canal="Didákora",
+        fecha="10 de diciembre de 2026", ensena="El Modo profe para proyectar, escribir las fracciones o usar un caso preparado, el resultado simplificado y cada paso explicado"),
 }
