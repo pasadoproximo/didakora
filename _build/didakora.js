@@ -251,3 +251,9 @@ document.querySelectorAll('.vd[data-yt], .vd[data-mp4]').forEach(b => b.addEvent
   f.allowFullscreen = true; f.title = b.getAttribute('aria-label') || 'Tutorial';
   b.replaceChildren(f);
 }));
+
+// franja de citas de la portada: botón de pausa de la cinta (solo existe con 5 citas o más)
+document.querySelectorAll('.ci-b').forEach(b => b.addEventListener('click', () => {
+  const p = b.closest('.ci').classList.toggle('parada');
+  b.setAttribute('aria-pressed', p); b.setAttribute('aria-label', p ? 'Reanudar las citas' : 'Pausar las citas');
+}));

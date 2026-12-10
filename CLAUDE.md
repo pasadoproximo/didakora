@@ -14,6 +14,10 @@ La antigua dirección pasadoproximo.github.io/didakora/ redirige sola al dominio
 - `tools.js` → los datos de las herramientas (`SECTIONS`, `TOOLS`, `RECIENTES`, `CHANGES`). `logos/` → logos de cada herramienta.
   `RECIENTES` = las últimas añadidas, de la más reciente a la más antigua (máximo 12, cada una con texto corto): salen en
   «Añadidas recientemente» de la portada (las 4 primeras, bajo las categorías) y en `/nuevas/` («Nuevas» en el menú).
+  `fija:true` en una entrada la deja siempre delante (`nuevas_lista()` en `build.py`) y no se quita al pasar de 12: Ejemplode, desde el 10-12-2026, hasta que Jorge diga.
+- **Citas** (10-12-2026, Jorge): franja en la portada, encima de «¿Echas en falta una herramienta?», sin título visible (`franja_citas()` en `build.py`, datos en `_build/citas.py`).
+  Solo citas reales con permiso por escrito, tal como las autorizó. Con menos de 5, píldoras quietas y centradas. Con 5 o más, cinta lenta con botón de pausa (sin moverse si el sistema pide menos animación).
+  Primera: Mauricio del Moral, de Ejemplode (permiso del 3-12-2026).
 - `_build/didakora.css` y `_build/didakora.js` → se copian a la raíz al generar. Si cambian, subir `V` en `build.py`.
 - `didakora-datos.js` → generado (categoría, etapas, logo y apartado de cada herramienta para el listado).
 - Buscador: `dkMotor` en `didakora.js` puntúa por nombre, descripción, categoría, apartado, materia, etapa e ideas;

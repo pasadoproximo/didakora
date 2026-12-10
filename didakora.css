@@ -687,3 +687,21 @@ a.tag:hover{background:var(--coral3)}
 .vd iframe,.vd video{position:absolute;inset:0;width:100%;height:100%;border:0;background:#000}
 .vd.on::after{display:none}
 @media (max-width:900px){.fg.conv{grid-template-areas:"q" "u" "a" "v"}.fv{grid-template-columns:minmax(0,1fr);grid-template-areas:"tit" "vid" "cap";gap:0}.fv-c{margin-top:18px}.vd-t b{font-size:16px}.vd-p{width:60px;height:60px}.vd-p svg{width:28px;height:28px}}
+
+/* franja de citas de la portada (franja_citas() en build.py, 10-12-2026) */
+.ci{position:relative;margin:72px 0 0;text-align:center}
+.ci-v{overflow:hidden}
+.ci-p{display:flex;gap:14px;margin:0;padding:4px 0;list-style:none}
+.quieta .ci-p{justify-content:center;flex-wrap:wrap}
+.mueve .ci-v{mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.mueve .ci-p{width:max-content;animation:dk-ci 60s linear infinite}
+.mueve:hover .ci-p,.mueve:focus-within .ci-p,.ci.parada .ci-p{animation-play-state:paused}
+@keyframes dk-ci{to{transform:translateX(calc(-50% - 7px))}}
+.ci-i{display:flex;align-items:center;gap:12px;background:#fff;border-radius:999px;padding:8px 22px 8px 8px;white-space:nowrap;font-size:17px;color:var(--navy);box-shadow:0 4px 14px rgba(6,16,51,.05)}
+.ci-i img{width:34px;height:34px;border-radius:50%;flex:none}
+.ci-i q{font-family:'Literata',Georgia,serif;font-style:italic;quotes:'«' '»'}
+.ci-a{font-size:14px;color:var(--navy3)}.ci-a a{color:var(--navy);font-weight:700}
+.ci-b{position:absolute;right:0;top:50%;transform:translateY(-50%);width:30px;height:30px;border-radius:50%;border:1.5px solid var(--navy);background:var(--bg,#F2F4F9);color:var(--navy);display:grid;place-items:center;cursor:pointer;padding:0}
+.ci-b svg{width:12px;height:12px}.ci-b .pl,.ci.parada .ci-b .pa{display:none}.ci.parada .ci-b .pl{display:block}
+@media (prefers-reduced-motion:reduce){.mueve .ci-p{animation:none;width:auto;flex-wrap:wrap;justify-content:center}.mueve .ci-p [aria-hidden]{display:none}.ci-b{display:none}}
+@media(max-width:840px){.quieta .ci-i{white-space:normal;text-align:left;border-radius:22px;padding:12px 16px 12px 10px;flex-wrap:wrap}.ci-i{font-size:16px}.quieta .ci-pt{display:none}.quieta .ci-a{flex-basis:100%;margin-top:-4px}}

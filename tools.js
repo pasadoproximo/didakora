@@ -758,14 +758,15 @@ const TOOLS = [
 // RECIENTES: las últimas herramientas añadidas, de la más reciente a la más antigua (portada y /nuevas/). Al dar de alta una
 // herramienta, se pone la primera con un texto corto, como el de las destacadas; en q van 2 a 4 búsquedas típicas de un docente
 // (probar_buscador.js comprueba que salga entre las 5 primeras). Como mucho 12: se quita la última.
+// fija:true = la deja delante aunque entren otras (decisión de Jorge): la nueva va justo después de las fijas y una fija nunca se quita al pasar de 12.
 const RECIENTES = [
+  { id:"ejemplode", fija:true, txt:"Suma de fracciones paso a paso, para proyectar.", q:["suma de fracciones", "calculadora de fracciones", "fracciones equivalentes", "mínimo común múltiplo"] },
   { id:"anki", txt:"Tarjetas de memoria con repetición espaciada.", q:["tarjetas de memoria", "flashcards", "repetición espaciada", "memorizar vocabulario"] },
   { id:"openboard", txt:"Pizarra digital libre que se instala.", q:["pizarra digital", "pizarra interactiva", "software para la pizarra digital"] },
   { id:"obs", txt:"Graba la pantalla y la cámara, gratis.", q:["grabar la pantalla", "grabar un vídeo tutorial", "emitir en directo"] },
   { id:"excalidraw", txt:"Pizarra compartida para dibujar a mano alzada.", q:["pizarra colaborativa", "dibujar a mano alzada", "pizarra compartida sin registro"] },
   { id:"drawio", txt:"Diagramas de flujo y organigramas sin cuenta.", q:["diagrama de flujo", "hacer un organigrama", "esquemas y diagramas"] },
   { id:"freecad", txt:"Diseño 3D paramétrico libre, sin registro.", q:["diseño 3D", "modelado 3D", "diseñar piezas", "CAD 3D"] },
-  { id:"ejemplode", txt:"Suma de fracciones paso a paso, para proyectar.", q:["suma de fracciones", "calculadora de fracciones", "fracciones equivalentes", "mínimo común múltiplo"] },
   { id:"jclic", txt:"Rompecabezas, asociaciones y crucigramas, sin cuenta.", q:["rompecabezas", "actividades de asociación", "crucigramas", "actividades autocorregibles sin cuenta"] },
   { id:"twine", txt:"Historias interactivas en las que el lector elige.", q:["historias interactivas", "elige tu propia aventura", "narrativa interactiva", "relato con decisiones"] },
   { id:"csunplugged", txt:"Informática sin ordenador, con juegos y puzles.", q:["informática sin ordenador", "actividades desenchufadas", "pensamiento computacional sin pantallas", "números binarios"] },

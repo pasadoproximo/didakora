@@ -21,7 +21,7 @@ WEB = "https://didakora.es" if not B else SITE + B  # dirección pública de Did
 # Contador de visitas de Jorge (GoatCounter, sin cookies; el mismo que el portfolio). No cuenta en local.
 # Las visitas se apuntan como «didakora.es/ruta» para no mezclarse con las del portfolio, que tienen las mismas rutas («/»).
 GOATCOUNTER = '<script>window.goatcounter={path:function(p){return location.host+p}}</script><script data-goatcounter="https://pasadoproximo.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>'
-V = "141"  # versión de didakora.css / didakora.js
+V = "142"  # versión de didakora.css / didakora.js
 
 d = json.loads(subprocess.check_output(["node", "-e",
     "const s=require('fs').readFileSync(process.argv[1],'utf8');const d=new Function(s+';return {SECTIONS,TOOLS,CHANGES,RECIENTES:typeof RECIENTES==`undefined`?[]:RECIENTES}')();process.stdout.write(JSON.stringify(d))",
@@ -347,6 +347,7 @@ def portada():
 {seccion_nuevas()}
 {seccion_actualidad()}
 {caja_boletin() if POSTS else ""}
+{franja_citas()}
 </main>'''
     write("index.html", head("Didákora · Herramientas digitales para docentes",
         f"{len(TOOLS)} herramientas digitales para docentes, revisadas en {mes_revision()}, con una ficha que explica qué es cada una, para qué sirve y qué necesita.", "/", ld=[{**SITIO, "@id": f"{WEB}/#portada", "@type": "WebPage", "isPartOf": {"@id": SITIO["@id"]}, "potentialAction": {"@type": "SearchAction", "target": f"{WEB}/todas/?q={{search_term_string}}", "query-input": "required name=search_term_string"}}]) + body + foot())
@@ -424,7 +425,10 @@ def destacadas():
     write("destacadas/index.html", head("Herramientas destacadas · Didákora", f"Las {len(DESTACADAS)} herramientas más versátiles de Didákora para empezar a usar en clase.", "/destacadas/", "destacadas") + body + foot())
 
 # ---------------------------------------------------------------- nuevas (las últimas añadidas)
-def nuevas_lista(): return [(BYID[x["id"]], x["txt"]) for x in RECIENTES if x["id"] in BYID]
+def nuevas_lista():
+    # las de fija:true van siempre delante (Ejemplode, 10-12-2026, decisión de Jorge); el resto, en el orden de RECIENTES
+    rs = sorted(RECIENTES, key=lambda x: not x.get("fija"))
+    return [(BYID[x["id"]], x["txt"]) for x in rs if x["id"] in BYID]
 def seccion_nuevas():
     ns = nuevas_lista()
     if not ns: return ""
@@ -603,6 +607,23 @@ def revisada(rev):
 def mes_revision():
     # mes de la última revisión del catálogo, «noviembre de 2026» (autoría y meta descripciones de portada y categorías)
     return revisada(max([REV] + [t.get("rev", REV) for t in TOOLS])[:7]).lower()
+def franja_citas():
+    """portada, encima de «¿Echas en falta una herramienta?»: lo que dicen quienes proponen herramientas (CITAS en _build/citas.py).
+    Sin título visible (Jorge, 10-12-2026). Con menos de 5 citas, píldoras quietas y centradas; con 5 o más, cinta que pasa
+    despacio, se para al pasar el ratón o con el botón de pausa y no se mueve si el sistema pide menos animación."""
+    from citas import CITAS
+    if not CITAS: return ""
+    def una(c, oculta=False):
+        quien = f'<a href="{B}/{c["ficha"]}/">{esc(c["nombre"])}</a>' if c.get("ficha") in BYID else esc(c["nombre"])
+        return (f'<li class="ci-i"{" aria-hidden=\"true\"" if oculta else ""}><img src="{B}/logos/{c["logo"]}.png" alt="" width="34" height="34" loading="lazy">'
+                f'<q>{esc(c["texto"])}</q><span class="ci-a"><span class="ci-pt">· </span>{quien}, de {esc(c["de"])}</span></li>')
+    mueve = len(CITAS) >= 5
+    items = "".join(una(c) for c in CITAS) + ("".join(una(c, True) for c in CITAS) if mueve else "")
+    boton = ('<button type="button" class="ci-b" aria-pressed="false" aria-label="Pausar las citas">'
+             '<svg class="pa" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>'
+             '<svg class="pl" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 5l12 7-12 7z"/></svg></button>') if mueve else ""
+    return (f'<section class="ci {"mueve" if mueve else "quieta"}" aria-label="Lo que dicen quienes proponen herramientas">'
+            f'<div class="ci-v"><ul class="ci-p">{items}</ul></div>{boton}</section>')
 def autoria():
     # bajo el hero de la portada: quién revisa, cuántas herramientas hay y el mes de la última revisión (se calculan solos)
     return (f'<p class="hero-a"><img src="{B}/img/jorge.jpg" alt="" width="32" height="32">'
