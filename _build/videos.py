@@ -318,4 +318,6 @@ VIDEOS = {
         fecha="10 de diciembre de 2026", ensena="Pegar un texto en latín y analizarlo en castellano, ver el enunciado y el significado de cada palabra y declinar o conjugar una palabra"),
     "rah": dict(mp4=True, titulo="Historia Hispánica, paso a paso", dur="0:55", canal="Didákora",
         fecha="10 de diciembre de 2026", ensena="Buscar un personaje, leer el resumen de su biografía, encontrar las obras, las fuentes y el autor para citar y buscar por época o por lugar"),
+    "edia": dict(mp4=True, titulo="EDIA, paso a paso", dur="0:51", canal="Didákora",
+        fecha="10 de diciembre de 2026", ensena="Filtrar por materia y etapa, ver la referencia curricular y las sesiones de cada situación de aprendizaje y abrirla por tareas o descargarla"),
 }
