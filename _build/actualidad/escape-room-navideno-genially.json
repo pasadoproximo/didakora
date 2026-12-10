@@ -1,0 +1,98 @@
+{
+  "slug": "escape-room-navideno-genially",
+  "titulo": "Escape room navideño en clase con Genially.",
+  "fecha": "2026-12-10",
+  "numero": 16,
+  "etiqueta": "Herramientas",
+  "entradilla": "Con una plantilla de Genially puedes montar un escape room navideño para clase. Tú lo creas con tu cuenta y el alumnado juega con el enlace.",
+  "descripcion": "Cómo crear un escape room navideño digital en clase con Genially. Plantilla de Navidad, pruebas con código y juego sin cuenta del alumnado.",
+  "miniatura": {
+    "src": "img/miniatura.jpg"
+  },
+  "portada": {
+    "src": "img/portada.jpg",
+    "alt": "Una adolescente con moño y una niña con diadema cuelgan adornos en un árbol de Navidad con luces al fondo",
+    "credito": "Foto: Nicole Michalou · Licencia de Pexels, modificada",
+    "url_credito": "https://www.pexels.com/photo/two-girls-decorating-a-christmas-tree-5765877/"
+  },
+  "bloques": [
+    {
+      "tipo": "texto",
+      "etiqueta": "Navidad",
+      "titulo": "Un escape room para la última semana de clase",
+      "texto": "La última semana antes de las vacaciones pide algo distinto. Un escape room encaja bien. La clase se divide en equipos, sigue una historia y resuelve pruebas para abrir la siguiente puerta. Por el camino repasa lo que habéis trabajado en el trimestre.\n\n[Genially](https://didakora.es/genially/) tiene una categoría de plantillas de Navidad con escape rooms ya montados. En **Escape Room: El Misterio del Taller de Santa**, el alumnado ayuda a los elfos a descubrir qué ha pasado en el taller recogiendo pistas. Otra se llama sin más **Escape room navideño**. Las dos se pueden cambiar por completo. La ambientación ya está hecha y las pruebas las pones tú.\n\nLos datos de este post salen de las páginas de Genially, consultadas el 10 de diciembre de 2026."
+    },
+    {
+      "tipo": "pasos",
+      "tono": "hielo",
+      "etiqueta": "Paso a paso",
+      "titulo": "Cómo hacer un escape room navideño en Genially en 5 pasos",
+      "intro": "Son los pasos que propone Genially, con lo que conviene pensar en cada uno.",
+      "pasos": [
+        {
+          "titulo": "Entra tú",
+          "texto": "Usa tu cuenta de docente. El escape room lo montas tú. Para jugar, a la clase le basta el enlace."
+        },
+        {
+          "titulo": "Elige la plantilla",
+          "texto": "Entra en las plantillas de Navidad y abre uno de los escape rooms. Antes de cambiar nada, juégalo entero para ver cuántas pruebas trae y cómo se pasa de una a otra."
+        },
+        {
+          "titulo": "Escribe tus pruebas",
+          "texto": "Cambia los acertijos de la plantilla por preguntas de tu materia. Genially tiene preguntas de verdadero o falso, de respuesta abierta y de completar huecos. Cada prueba da una pista o un número para la siguiente."
+        },
+        {
+          "titulo": "Cierra cada puerta",
+          "texto": "Usa los códigos secretos para que una pantalla solo se abra con la contraseña correcta. Si quieres más emoción, añade una cuenta atrás con el temporizador."
+        },
+        {
+          "titulo": "Pruébalo y publícalo",
+          "texto": "Juégalo tú desde el enlace antes de llevarlo a clase. Si una contraseña falla, el equipo se queda atascado. Después compártelo con el enlace o proyéctalo en la pizarra digital. Si el enlace es público, no pongas en él nombres ni fotos del alumnado."
+        }
+      ],
+      "ejemplo": "En Matemáticas, los elfos han perdido la combinación del almacén de regalos. Cada equipo resuelve tres problemas y cada resultado es una cifra del código final. Gana el primer equipo que abre la puerta."
+    },
+    {
+      "tipo": "texto",
+      "etiqueta": "Datos del alumnado",
+      "titulo": "¿Puede el alumnado crear su propio escape room?",
+      "texto": "Solo con condiciones. Las condiciones de uso de Genially piden **16 años** para tener cuenta propia. Por debajo, el alumnado entra solo con un código de acceso del centro. Antes, el centro tiene que haber pedido el consentimiento de las familias.\n\nCon esas cuentas, la IA viene apagada y solo la activa quien gestiona el espacio del centro. El alumnado menor publica sus creaciones solo en privado.\n\nLa [guía de protección de datos del INTEF](https://didakora.es/semaforo/) pone Genially en amarillo porque requiere registro. Si tu centro no lo tiene autorizado, lo más sencillo es que crees tú el escape room y la clase juegue con el enlace. Tampoco metas datos personales en su IA. Sus condiciones lo prohíben."
+    },
+    {
+      "tipo": "texto",
+      "etiqueta": "Plan B",
+      "titulo": "Si no te da tiempo a montarlo",
+      "texto": "Hay escape rooms listos para jugar. [Misión Terra Viva](https://raultorres-ia.github.io/apps/escape_room_abj/index.html) va del cambio climático, no de la Navidad. La clase entra en el sistema de una IA del futuro y resuelve cuatro enigmas en 15 minutos. No pide registro. Está en castellano, catalán e inglés y tiene licencia **CC BY-SA**, así que puedes adaptarlo.\n\nSi prefieres una prueba suelta, [Educaplay](https://didakora.es/educaplay/) hace crucigramas y sopas de letras que se corrigen solos. El alumnado juega como invitado con un apodo. Con el plan gratuito lleva anuncios. Puedes enlazar uno desde una pantalla de tu escape room como una prueba más."
+    }
+  ],
+  "fuentes": [
+    {
+      "nombre": "Genially · Plantillas de Navidad (consultada el 10-12-2026)",
+      "url": "https://genially.com/es/plantillas/navidad/"
+    },
+    {
+      "nombre": "Genially · Escape Room: El Misterio del Taller de Santa (consultada el 10-12-2026)",
+      "url": "https://genially.com/es/plantilla/escape-room-el-misterio-del-taller-de-santa"
+    },
+    {
+      "nombre": "Genially · Crear un escape room (consultada el 10-12-2026)",
+      "url": "https://genially.com/es/crear/escape-room/"
+    },
+    {
+      "nombre": "Genially · Gamificación (consultada el 10-12-2026)",
+      "url": "https://genially.com/es/funciones/gamificacion/"
+    },
+    {
+      "nombre": "Genially · Condiciones de uso (consultadas el 10-12-2026)",
+      "url": "https://genially.com/terms/"
+    },
+    {
+      "nombre": "Misión Terra Viva, de Raül Torres y Raquel Otal (consultada el 10-12-2026)",
+      "url": "https://raultorres-ia.github.io/apps/escape_room_abj/index.html"
+    },
+    {
+      "nombre": "Educaplay · Plan Básico (consultada el 10-12-2026)",
+      "url": "https://es.educaplay.com/centro-de-ayuda/plan-basico-crea-y-juega-gratis/"
+    }
+  ]
+}
