@@ -340,4 +340,6 @@ VIDEOS = {
         fecha="10 de diciembre de 2026", ensena="Buscar por tema, usar los filtros y leer en cada tarjeta el nivel, la licencia y el semáforo de privacidad"),
     "visitas": dict(mp4=True, titulo="Una visita virtual al Louvre paso a paso", dur="0:50", canal="Didákora",
         fecha="10 de diciembre de 2026", ensena="Elegir una visita, mirar alrededor en 360° y saltar de sala con el Menú 360. Los rótulos de la visita están en francés"),
+    "badge": dict(mp4=True, titulo="Diseñar una insignia con Open Badge Designer", dur="0:53", canal="Didákora",
+        fecha="10 de diciembre de 2026", ensena="Elegir la forma, añadir un icono y un texto en círculo. Para descargarla pide un correo"),
 }
