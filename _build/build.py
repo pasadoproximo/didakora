@@ -699,6 +699,7 @@ ALT_FIJAS = {
     "gimp": ["krita", "inkscape", "canva"],
     "inkscape": ["gimp", "krita", "librecad"],
     "kdenlive": ["shotcut", "clipchamp", "kinovea"],
+    "ejemplodeconversion": ["ejemplode", "phyphox", "falstad"],   # 10-12-2026, Jorge: la suma de Ejemplode, la primera
 }
 def alternativas_de(t):
     if t["id"] in ALT_FIJAS: return [BYID[a] for a in ALT_FIJAS[t["id"]]]

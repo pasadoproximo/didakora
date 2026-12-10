@@ -320,4 +320,6 @@ VIDEOS = {
         fecha="10 de diciembre de 2026", ensena="Buscar un personaje, leer el resumen de su biografía, encontrar las obras, las fuentes y el autor para citar y buscar por época o por lugar"),
     "edia": dict(mp4=True, titulo="EDIA, paso a paso", dur="0:51", canal="Didákora",
         fecha="10 de diciembre de 2026", ensena="Filtrar por materia y etapa, ver la referencia curricular y las sesiones de cada situación de aprendizaje y abrirla por tareas o descargarla"),
+    "ejemplodeconversion": dict(mp4=True, titulo="Conversión de fracciones de Ejemplode, paso a paso", dur="0:53", canal="Didákora",
+        fecha="10 de diciembre de 2026", ensena="El Modo profe para proyectar, escribir la fracción o probar un ejemplo como 7/4, el resultado como número mixto, decimal y porcentaje y cada paso explicado"),
 }
