@@ -338,4 +338,6 @@ VIDEOS = {
         fecha="10 de diciembre de 2026", ensena="Las destrezas por niveles, una lectura con su ejercicio de verdadero o falso y las fichas para imprimir"),
     "vibecoding": dict(mp4=True, titulo="El repositorio de recursos educativos paso a paso", dur="0:56", canal="Didákora",
         fecha="10 de diciembre de 2026", ensena="Buscar por tema, usar los filtros y leer en cada tarjeta el nivel, la licencia y el semáforo de privacidad"),
+    "visitas": dict(mp4=True, titulo="Una visita virtual al Louvre paso a paso", dur="0:50", canal="Didákora",
+        fecha="10 de diciembre de 2026", ensena="Elegir una visita, mirar alrededor en 360° y saltar de sala con el Menú 360. Los rótulos de la visita están en francés"),
 }
