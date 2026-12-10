@@ -21,7 +21,7 @@ La antigua dirección pasadoproximo.github.io/didakora/ redirige sola al dominio
 - `_build/didakora.css` y `_build/didakora.js` → se copian a la raíz al generar. Si cambian, subir `V` en `build.py`.
 - `didakora-datos.js` → generado (categoría, etapas, logo y apartado de cada herramienta para el listado).
 - Buscador: `dkMotor` en `didakora.js` puntúa por nombre, descripción, categoría, apartado, materia, etapa e ideas;
-  entiende plurales, sinónimos (`SYN`), frases (`PHRASES`), principio de palabra y una errata; ordena por relevancia y, si
+  entiende plurales, verbos en infinitivo frente a «crea», «compone» o «escribe» (`verbo()`, con `NOVERB` para «solar», «familiar»…), sinónimos (`SYN`), frases (`PHRASES`), principio de palabra y una errata; ordena por relevancia y, si
   nada tiene todas las palabras, enseña las parecidas. **Tras tocar datos o buscador: `node _build/probar_buscador.js`**
   (busca cada herramienta por nombre, palabras, principio, nombre anterior y con errata, más búsquedas habituales de clase;
   las de `RECIENTES` también por sus búsquedas típicas `q`, que deben sacarlas entre las 5 primeras).

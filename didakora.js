@@ -111,6 +111,10 @@ function dkMotor(TOOLS,SECTIONS,CAJA){
   const ideas=joinPh(norm((t.i||[]).join(' ')+' '+(c[4]||''))),coreJ=joinPh(core),name=joinPh(norm(t.n));
   IDX[t.id]={nc:norm(t.n.replace(/\s*\(.*\)/,'')).replace(/[^a-z0-9ñ]/g,''),nt:flat(name),ct:flat(coreJ),it:flat(ideas),nw:words(name),cwl:words(coreJ),sw:new Set(words(joinPh(norm(SUBJ[t.id]||''))).map(stem)),cw:new Set(words(coreJ).map(stem)),iw:new Set(words(ideas).map(stem))};});
  const forms=w=>[w,...(SYNS[stem(w)]||[])];
+ // infinitivo → la forma en que suelen estar escritas las fichas («crear» → «crea», «componer» → «compone», «escribir» → «escribe»).
+ // Fuera los nombres y adjetivos en -ar, -er o -ir («solar» no es «sola» ni «familiar», «familia»): lista NOVERB y los acabados en -ular, -ilar, -olar.
+ const NOVERB=new Set('solar lunar polar nuclear familiar escolar popular lugar militar hogar collar mujer taller primer ayer placer alfiler cancer caracter lider super similar particular regular titular auxiliar peculiar singular vulgar dolar azucar'.split(' '));
+ const verbo=w=>w.length<5||NOVERB.has(w)||/(ular|ilar|olar)$/.test(w)?null:/[ae]r$/.test(w)?w.slice(0,-1):/ir$/.test(w)?w.slice(0,-2)+'e':null;
  // ¿se parecen con una sola letra de diferencia (sobra, falta o cambia)?
  const near=(a,b)=>{if(a.length===b.length&&a!==b){const d=[];for(let k=0;k<a.length&&d.length<3;k++)if(a[k]!==b[k])d.push(k);if(d.length===2&&d[1]===d[0]+1&&a[d[0]]===b[d[1]]&&a[d[1]]===b[d[0]])return true;}
   if(Math.abs(a.length-b.length)>1||a===b)return a===b;let i=0,j=0,e=0;
@@ -123,9 +127,11 @@ function dkMotor(TOOLS,SECTIONS,CAJA){
   if(best<10&&w.length>=4&&w===X.nc)best=10;
   if(best<5){const fs=forms(w);for(let k=0;k<fs.length;k++){const f=fs[k],ok=f.includes(' ')?(X.nt.includes(' '+f+' ')||X.ct.includes(' '+f+' ')):X.cw.has(stem(f));
    if(ok){best=Math.max(best,k===0?5:Math.max(3,4-k*.15));break;}}}
+  const vb=verbo(w);if(best<4&&vb&&X.cw.has(vb))best=4;  // el verbo conjugado en la ficha cuenta casi como la palabra exacta
   if(best<4.5&&w.length>=4&&(X.nw.some(x=>x.length>=4&&near(x,w))||near(X.nc,w)))best=4.5;
   if(best<3&&w.length>=4&&X.cwl.some(x=>x.startsWith(w)))best=3;
   if(best<2&&forms(w).some(f=>f.includes(' ')?X.it.includes(' '+f+' '):(stem(f).length>3&&X.iw.has(stem(f)))))best=2;
+  if(best<2&&vb&&X.iw.has(vb))best=2;
   if(best<1&&w.length>=5&&X.cwl.some(x=>x.length>=5&&near(x,w)))best=1;
   // desempate: si además aparecen términos relacionados («voz» → locución, narrar…), la herramienta va más centrada en el tema
   if(best>0){const extra=forms(w).slice(1).filter(f=>f.includes(' ')?(X.ct.includes(' '+f+' ')||X.it.includes(' '+f+' ')):(X.cw.has(stem(f))||X.iw.has(stem(f)))).length;best+=Math.min(.9,extra*.3);}

@@ -774,7 +774,7 @@ const TOOLS = [
 const RECIENTES = [
   { id:"ejemplode", fija:true, txt:"Suma de fracciones paso a paso, para proyectar.", q:["suma de fracciones", "calculadora de fracciones", "fracciones equivalentes", "mínimo común múltiplo"] },
   { id:"inkscape", txt:"Gráficos vectoriales: logotipos y carteles.", q:["gráficos vectoriales", "diseñar un logotipo", "hacer un cartel", "dibujo vectorial"] },
-  { id:"lmms", txt:"Componer y producir música en el ordenador.", q:["producción musical", "componer música en el ordenador", "mezclar sonidos"] },
+  { id:"lmms", txt:"Componer y producir música en el ordenador.", q:["producción musical", "crear ritmos", "componer música en el ordenador", "mezclar sonidos"] },
   { id:"tuxguitar", txt:"Tablaturas de guitarra y bajo.", q:["tablaturas de guitarra", "editor de tablaturas", "partituras para guitarra"] },
   { id:"anki", txt:"Tarjetas de memoria con repetición espaciada.", q:["tarjetas de memoria", "flashcards", "repetición espaciada", "memorizar vocabulario"] },
   { id:"openboard", txt:"Pizarra digital libre que se instala.", q:["pizarra digital", "pizarra interactiva", "software para la pizarra digital"] },
