@@ -94,6 +94,7 @@ REPO_I |= {"wordwall","visitas","artsculture","earth","incredibox","stopmotion",
 REPO_P |= {"wordwall","visitas","artsculture","earth","incredibox","wayground","ancientearth","vertebrados","kgeography","tinkercad","cospaces","immersive"}
 REPO_P |= {"stellarium","polypad","makecode","learningml"}   # altas del 24-11-2026: sin cuenta, con curso recomendado en la ficha
 REPO_I |= {"jclic"}; REPO_P |= {"jclic"}   # alta del 2-12-2026: sin cuenta, dirigida por el docente, sin edad mínima y en verde
+REPO_P |= {"ejemplode"}   # alta del 10-12-2026: sin cuenta, fracciones de 5.º de Primaria en adelante
 SOLO_IP = {"gcompris","tuxpaint","scratchjr","lekids"}
 def etapas(t):
     if t["s"] != "aula": return ["I", "P", "S"]  # herramientas del docente y recursos: para el profesorado de cualquier etapa

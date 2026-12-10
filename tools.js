@@ -351,6 +351,10 @@ const TOOLS = [
     a:"Manipula fracciones, polígonos, fichas algebraicas y dados en un lienzo de matemáticas.",
     i:["Comparar fracciones con barras y círculos","Construir mosaicos con polígonos","Lanzar dados y estudiar la probabilidad"],
     c:"Primaria y ESO", disp:"Uno por alumno o pareja, o proyectado", cta:"No necesita: solo para guardar o compartir", datos:"Úsalo sin cuenta: crearla fuera del centro exige 13 años o la edad de consentimiento de cada país" },
+  { id:"ejemplode", rev:"2026-12-10", s:"aula", cat:"cienc", st:"nueva", n:"Calculadora de fracciones de Ejemplode", url:"https://www.ejemplode.com/matematicas/suma-de-fracciones/#modo-profe",
+    a:"Suma fracciones y ve cada paso: el denominador común, las equivalentes y la simplificación.",
+    i:["Explicar de dónde sale el denominador común","Comprobar una suma hecha en el cuaderno","Corregir en voz alta los ejercicios de clase"],
+    c:"Desde 5.º de Primaria", disp:"Proyectado o uno por alumno o pareja", cta:"No necesita", coste:"Gratuito con anuncios", datos:"La web lleva anuncios de Google. Proyecta el Modo profe, que enseña solo la calculadora" },
   { id:"phyphox", rev:"2026-11-24", s:"aula", cat:"cienc", st:"nueva", n:"phyphox", url:"https://phyphox.org/",
     a:"Mide aceleración, sonido, luz o presión con los sensores del móvil o la tableta.",
     i:["Medir la oscilación de un péndulo","Estudiar el efecto Doppler con el sonido","Analizar los datos en una hoja de cálculo"],
@@ -731,6 +735,7 @@ const TOOLS = [
 // herramienta, se pone la primera con un texto corto, como el de las destacadas; en q van 2 a 4 búsquedas típicas de un docente
 // (probar_buscador.js comprueba que salga entre las 5 primeras). Como mucho 12: se quita la última.
 const RECIENTES = [
+  { id:"ejemplode", txt:"Suma de fracciones paso a paso, para proyectar.", q:["suma de fracciones", "calculadora de fracciones", "fracciones equivalentes", "mínimo común múltiplo"] },
   { id:"jclic", txt:"Rompecabezas, asociaciones y crucigramas, sin cuenta.", q:["rompecabezas", "actividades de asociación", "crucigramas", "actividades autocorregibles sin cuenta"] },
   { id:"twine", txt:"Historias interactivas en las que el lector elige.", q:["historias interactivas", "elige tu propia aventura", "narrativa interactiva", "relato con decisiones"] },
   { id:"csunplugged", txt:"Informática sin ordenador, con juegos y puzles.", q:["informática sin ordenador", "actividades desenchufadas", "pensamiento computacional sin pantallas", "números binarios"] },
@@ -741,8 +746,7 @@ const RECIENTES = [
   { id:"seeingtheory", txt:"Probabilidad y estadística con simulaciones visuales.", q:["probabilidad", "simulador de estadística", "lanzar una moneda", "distribuciones de probabilidad"] },
   { id:"collatinus", txt:"Analiza textos en latín palabra por palabra.", q:["analizar un texto en latín", "diccionario de latín", "declinar palabras latinas", "traducir latín"] },
   { id:"rubistar", txt:"Rúbricas con plantillas por áreas.", q:["rúbrica", "crear rúbricas", "plantillas de rúbricas"] },
-  { id:"calibre", txt:"Convierte documentos a EPUB y organiza libros electrónicos.", q:["libros electrónicos", "convertir a epub", "epub"] },
-  { id:"shotcut", txt:"Otro editor de vídeo libre, sin internet ni cuenta.", q:["editor de vídeo", "editar vídeo sin internet", "vídeo libre"] }
+  { id:"calibre", txt:"Convierte documentos a EPUB y organiza libros electrónicos.", q:["libros electrónicos", "convertir a epub", "epub"] }
 ];
 
 const CHANGES = [
@@ -765,7 +769,7 @@ const CHANGES = [
 // Revisado en octubre de 2026. Añadir aquí el id cuando una herramienta nueva sea específica de una materia.
 const AREAS = {
   geohis: { n:"Geografía e Historia", ids:["artsculture","visitas","earth","geacron","rah","delmundo","kgeography","ancientearth","europeana","sketchfab","academiaplay","atlasign","minecraftedu"] },
-  ciencias: { n:"Ciencias y Matemáticas", ids:["geogebra","desmos","phet","gizmos","anatomy3d","vertebrados","stellarium","polypad","phyphox","falstad","seeingtheory","biomodel","ptable","matesgg"] },
+  ciencias: { n:"Ciencias y Matemáticas", ids:["geogebra","desmos","phet","gizmos","anatomy3d","vertebrados","stellarium","polypad","phyphox","falstad","seeingtheory","biomodel","ptable","matesgg","ejemplode"] },
   tecno: { n:"Tecnología y Programación", ids:["tinkercad","wokwi","scratch","scratchjr","snap","blockly","codeorg","appinventor","thunkable","cospaces","coppelia","librecad","makecode","learningml","falstad","csunplugged"] },
   arte: { n:"Música y Arte", ids:["musescore","incredibox","musiclab","musictheory","suno","artsculture","visitas","europeana","sketchfab","academiaplay","learningmusic","virtualmusical","krita","gimp","musopen"] },
   idiomas: { n:"Idiomas", ids:["lekids","leteens","writeimprove","tv5monde","dwdeutsch","duolingo","forvo","collatinus","deepl","dicta","gtranslate","apertium","languagetool","immersive"] },
