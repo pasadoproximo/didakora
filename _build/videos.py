@@ -314,4 +314,6 @@ VIDEOS = {
         fecha="10 de diciembre de 2026", ensena="Las formas, unir con flechas un diagrama de flujo con una pregunta y guardar o exportar el diagrama"),
     "ancientearth": dict(mp4=True, titulo="Ancient Earth, paso a paso", dur="0:52", canal="Didákora",
         fecha="10 de diciembre de 2026", ensena="Buscar una ciudad y sus fósiles cercanos, elegir una época para ver Pangea y mostrar el ecuador o las fronteras para orientarse"),
+    "collatinus": dict(mp4=True, titulo="Collatinus, paso a paso", dur="0:50", canal="Didákora",
+        fecha="10 de diciembre de 2026", ensena="Pegar un texto en latín y analizarlo en castellano, ver el enunciado y el significado de cada palabra y declinar o conjugar una palabra"),
 }
