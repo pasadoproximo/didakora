@@ -332,4 +332,6 @@ VIDEOS = {
         fecha="4 de octubre de 2021", ensena="Organizar en un tablero los enlaces y herramientas que usas en clase. Es la primera parte de un tutorial de un canal de cooperación educativa"),
     "flaticon": dict(yt="_cQlyI2iPYQ", titulo="Flaticon: iconos para tus presentaciones", dur="6:03", canal="Profe Marce (docente)",
         fecha="26 de agosto de 2021", ensena="Buscar iconos y stickers, distinguir los gratuitos de los de pago y llevarlos a una presentación de Google"),
+    "lekids": dict(mp4=True, titulo="LearnEnglish Kids paso a paso", dur="0:56", canal="Didákora",
+        fecha="10 de diciembre de 2026", ensena="Las canciones con su vídeo, el juego para comprobar lo que han entendido y las fichas para imprimir"),
 }
