@@ -687,14 +687,17 @@ def pagina_semaforo():
 # Kdenlive, desde el 2-12-2026 (T-20261202-14): para que Kinovea, la única de Educación Física, salga como alternativa en alguna ficha.
 ALT_FIJAS = {
     "virtualmusical": ["musiclab", "incredibox", "learningmusic"],
-    "musescore": ["musiclab", "learningmusic", "musictheory"],
+    "musescore": ["musiclab", "tuxguitar", "musictheory"],
+    "tuxguitar": ["musescore", "virtualmusical", "learningmusic"],
     "incredibox": ["musiclab", "learningmusic", "virtualmusical"],
     "musiclab": ["incredibox", "virtualmusical", "learningmusic"],
     "musictheory": ["learningmusic", "musescore", "virtualmusical"],
-    "learningmusic": ["musiclab", "musictheory", "incredibox"],
+    "learningmusic": ["musiclab", "lmms", "incredibox"],
+    "lmms": ["learningmusic", "musiclab", "musescore"],
     "librecad": ["tinkercad", "krita", "gimp"],
     "krita": ["gimp", "librecad", "canva"],
-    "gimp": ["krita", "canva", "librecad"],
+    "gimp": ["krita", "inkscape", "canva"],
+    "inkscape": ["gimp", "krita", "librecad"],
     "kdenlive": ["shotcut", "clipchamp", "kinovea"],
 }
 def alternativas_de(t):

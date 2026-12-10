@@ -2,7 +2,7 @@
 
 > Catálogo de herramientas digitales para docentes de Infantil, Primaria, Secundaria y Bachillerato en España. Cada ficha explica qué es la herramienta, para qué sirve en clase, en qué dispositivos funciona, si pide cuenta y la edad mínima cuando sus condiciones la indican. La hace Jorge Delgado Aguilera, profesor de Geografía e Historia y diseñador de materiales educativos digitales. Un equipo de agentes de IA le propone cambios y él los comprueba antes de publicarlos.
 
-Herramientas: 181. Última revisión: diciembre de 2026.
+Herramientas: 184. Última revisión: diciembre de 2026.
 
 ## Páginas principales
 
@@ -147,14 +147,17 @@ Herramientas propias de Geografía e Historia, Ciencias, Idiomas, Educación Fí
 - [Biomodel](https://didakora.es/biomodel/): Biomodel es una web de la Universidad de Alcalá con modelos moleculares en 3D para estudiar la estructura de las biomoléculas: glúcidos, lípidos, vitaminas, proteínas y ácidos nucleicos.
 - [Ptable](https://didakora.es/ptable/): Ptable es una tabla periódica interactiva, en español, que diseña y mantiene Michael Dayah.
 - [MuseScore](https://didakora.es/musescore/): MuseScore es un programa libre y gratuito para escribir, editar y reproducir partituras.
+- [TuxGuitar](https://didakora.es/tuxguitar/): TuxGuitar es un editor y reproductor libre de tablaturas de varias pistas, pensado para guitarra y bajo aunque admite otros instrumentos.
 - [Incredibox](https://didakora.es/incredibox/): Incredibox es una aplicación para crear música arrastrando sonidos sobre unos personajes animados.
 - [Chrome Music Lab](https://didakora.es/musiclab/): Chrome Music Lab es una web de Google con experimentos para aprender música jugando.
 - [musictheory.net](https://didakora.es/musictheory/): musictheory.net ofrece lecciones y ejercicios gratuitos de lenguaje musical: lectura de notas, intervalos, escalas, acordes y entrenamiento auditivo.
 - [LibreCAD](https://didakora.es/librecad/): LibreCAD es un programa libre y gratuito de dibujo técnico en 2D.
 - [Learning Music](https://didakora.es/learningmusic/): Learning Music es una web de Ableton con lecciones interactivas para empezar a componer.
+- [LMMS](https://didakora.es/lmms/): LMMS es una estación de producción musical libre, gratuita y hecha por una comunidad, para componer en el ordenador.
 - [Virtual Musical Instruments](https://didakora.es/virtualmusical/): Virtual Musical Instruments es una web con instrumentos que se tocan en el navegador, sin instalar nada: piano, guitarra, batería, flauta de pan, flauta travesera, flauta dulce, clarinete, xilófono, glockenspiel, bongós y ukelele.
 - [Krita](https://didakora.es/krita/): Krita es un programa profesional de pintura digital, libre y de código abierto, creado por artistas.
 - [GIMP](https://didakora.es/gimp/): GIMP es un editor de imágenes libre para retocar fotos, recortar, ajustar el color y hacer montajes por capas.
+- [Inkscape](https://didakora.es/inkscape/): Inkscape es un programa libre de diseño con gráficos vectoriales: las figuras se guardan como formas y no como píxeles, así que se pueden ampliar sin perder calidad.
 - [LearnEnglish Kids](https://didakora.es/lekids/): LearnEnglish Kids es la web gratuita del British Council para niños de 5 a 12 años que aprenden inglés.
 - [LearnEnglish Teens](https://didakora.es/leteens/): LearnEnglish Teens es la web gratuita del British Council para estudiantes de 13 a 17 años que aprenden inglés.
 - [Write & Improve](https://didakora.es/writeimprove/): Write & Improve es una herramienta gratuita de la Universidad de Cambridge para practicar la escritura en inglés.

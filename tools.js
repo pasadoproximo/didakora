@@ -400,6 +400,10 @@ const TOOLS = [
     a:"Escribe, edita y escucha partituras.",
     i:["Componer una melodía","Arreglos para la flauta de clase","Leer y analizar una partitura"],
     c:"Toda la etapa", disp:"Ordenador (se instala)", cta:"No necesita" },
+  { id:"tuxguitar", rev:"2026-12-10", s:"aula", cat:"arte", st:"nueva", n:"TuxGuitar", url:"https://www.tuxguitar.app/",
+    a:"Escribe, edita y escucha tablaturas de guitarra y bajo, también de varias pistas.",
+    i:["Tablatura de la canción de clase","Arreglo para guitarra y bajo","Abrir y tocar una tablatura de Guitar Pro"],
+    c:"ESO y Bachillerato", disp:"Ordenador o tableta Android (se instala)", cta:"No necesita", coste:"Gratuito y libre" },
   { id:"incredibox", rev:"2026-10-23", s:"aula", cat:"arte", st:"vigente", n:"Incredibox", url:"https://www.incredibox.com",
     a:"Crea música combinando voces y sonidos de personajes animados.",
     i:["Trabajar textura y capas musicales","Crear un ritmo en grupo","Introducción a la composición"],
@@ -420,6 +424,10 @@ const TOOLS = [
     a:"Aprende a componer con lecciones interactivas de ritmo, melodía, bajo y acordes.",
     i:["Crear un ritmo y explicar su compás","Componer una melodía sobre unos acordes","Comparar el ritmo del rock y del house"],
     c:"ESO y Bachillerato", disp:"Uno por alumno o pareja (con auriculares)", cta:"No necesita", datos:"En el aviso de cookies, con menos de 16 años hay que pulsar «Cerrar» para no dar el consentimiento" },
+  { id:"lmms", rev:"2026-12-10", s:"aula", cat:"arte", st:"nueva", n:"LMMS", url:"https://lmms.io/",
+    a:"Compone y produce música en el ordenador: crea ritmos y melodías, sintetiza sonidos y los mezcla.",
+    i:["Base rítmica para una canción de clase","Producir una pieza por capas","Mezclar muestras de sonido"],
+    c:"3.º, 4.º ESO y Bachillerato", disp:"Ordenador (se instala)", cta:"No necesita", coste:"Gratuito y libre" },
   { id:"virtualmusical", rev:"2026-12-02", s:"aula", cat:"arte", st:"nueva", n:"Virtual Musical Instruments", url:"https://www.virtualmusicalinstruments.com/",
     a:"Toca en la pantalla piano, guitarra, batería, flauta, xilófono, ukelele y otros instrumentos.",
     i:["Tocar en el xilófono o el piano la melodía de clase","Comparar el timbre de la flauta dulce y el clarinete","Afinar la guitarra con el afinador"],
@@ -431,6 +439,10 @@ const TOOLS = [
   { id:"gimp", rev:"2026-11-26", s:"aula", cat:"arte", st:"nueva", n:"GIMP", url:"https://www.gimp.org",
     a:"Edita y retoca fotos e imágenes y crea montajes por capas con un programa libre.",
     i:["Restaurar una fotografía antigua","Montaje para un cartel","Recortar y ajustar imágenes para un trabajo"],
+    c:"3.º, 4.º ESO y Bachillerato", disp:"Ordenador (se instala)", cta:"No necesita", coste:"Gratuito y libre" },
+  { id:"inkscape", rev:"2026-12-10", s:"aula", cat:"arte", st:"nueva", n:"Inkscape", url:"https://inkscape.org/es/",
+    a:"Dibuja logotipos, carteles e iconos con gráficos vectoriales en un programa libre.",
+    i:["Logotipo para un proyecto del centro","Cartel o infografía para imprimir en grande","Iconos y señales para el aula"],
     c:"3.º, 4.º ESO y Bachillerato", disp:"Ordenador (se instala)", cta:"No necesita", coste:"Gratuito y libre" },
 
   // --- IA y apoyo al aprendizaje
@@ -761,6 +773,9 @@ const TOOLS = [
 // fija:true = la deja delante aunque entren otras (decisión de Jorge): la nueva va justo después de las fijas y una fija nunca se quita al pasar de 12.
 const RECIENTES = [
   { id:"ejemplode", fija:true, txt:"Suma de fracciones paso a paso, para proyectar.", q:["suma de fracciones", "calculadora de fracciones", "fracciones equivalentes", "mínimo común múltiplo"] },
+  { id:"inkscape", txt:"Gráficos vectoriales: logotipos y carteles.", q:["gráficos vectoriales", "diseñar un logotipo", "hacer un cartel", "dibujo vectorial"] },
+  { id:"lmms", txt:"Componer y producir música en el ordenador.", q:["producción musical", "componer música en el ordenador", "mezclar sonidos"] },
+  { id:"tuxguitar", txt:"Tablaturas de guitarra y bajo.", q:["tablaturas de guitarra", "editor de tablaturas", "partituras para guitarra"] },
   { id:"anki", txt:"Tarjetas de memoria con repetición espaciada.", q:["tarjetas de memoria", "flashcards", "repetición espaciada", "memorizar vocabulario"] },
   { id:"openboard", txt:"Pizarra digital libre que se instala.", q:["pizarra digital", "pizarra interactiva", "software para la pizarra digital"] },
   { id:"obs", txt:"Graba la pantalla y la cámara, gratis.", q:["grabar la pantalla", "grabar un vídeo tutorial", "emitir en directo"] },
@@ -768,10 +783,7 @@ const RECIENTES = [
   { id:"drawio", txt:"Diagramas de flujo y organigramas sin cuenta.", q:["diagrama de flujo", "hacer un organigrama", "esquemas y diagramas"] },
   { id:"freecad", txt:"Diseño 3D paramétrico libre, sin registro.", q:["diseño 3D", "modelado 3D", "diseñar piezas", "CAD 3D"] },
   { id:"jclic", txt:"Rompecabezas, asociaciones y crucigramas, sin cuenta.", q:["rompecabezas", "actividades de asociación", "crucigramas", "actividades autocorregibles sin cuenta"] },
-  { id:"twine", txt:"Historias interactivas en las que el lector elige.", q:["historias interactivas", "elige tu propia aventura", "narrativa interactiva", "relato con decisiones"] },
-  { id:"csunplugged", txt:"Informática sin ordenador, con juegos y puzles.", q:["informática sin ordenador", "actividades desenchufadas", "pensamiento computacional sin pantallas", "números binarios"] },
-  { id:"matesgg", txt:"Actividades de GeoGebra con guía, por curso.", q:["actividades de geogebra", "recursos de matemáticas", "materiales de matemáticas por curso"] },
-  { id:"ptable", txt:"Tabla periódica interactiva en español.", q:["tabla periódica", "elementos químicos", "configuración electrónica", "isótopos"] }
+  { id:"twine", txt:"Historias interactivas en las que el lector elige.", q:["historias interactivas", "elige tu propia aventura", "narrativa interactiva", "relato con decisiones"] }
 ];
 
 const CHANGES = [
@@ -796,7 +808,7 @@ const AREAS = {
   geohis: { n:"Geografía e Historia", ids:["artsculture","visitas","earth","geacron","rah","delmundo","kgeography","ancientearth","europeana","sketchfab","academiaplay","atlasign","minecraftedu"] },
   ciencias: { n:"Ciencias y Matemáticas", ids:["geogebra","desmos","phet","gizmos","anatomy3d","vertebrados","stellarium","polypad","phyphox","falstad","seeingtheory","biomodel","ptable","matesgg","ejemplode"] },
   tecno: { n:"Tecnología y Programación", ids:["tinkercad","wokwi","scratch","scratchjr","snap","blockly","codeorg","appinventor","thunkable","cospaces","coppelia","librecad","makecode","learningml","falstad","csunplugged","freecad"] },
-  arte: { n:"Música y Arte", ids:["musescore","incredibox","musiclab","musictheory","suno","artsculture","visitas","europeana","sketchfab","academiaplay","learningmusic","virtualmusical","krita","gimp","musopen"] },
+  arte: { n:"Música y Arte", ids:["musescore","incredibox","musiclab","musictheory","suno","artsculture","visitas","europeana","sketchfab","academiaplay","learningmusic","virtualmusical","krita","gimp","musopen","inkscape","lmms","tuxguitar"] },
   idiomas: { n:"Idiomas", ids:["lekids","leteens","writeimprove","tv5monde","dwdeutsch","duolingo","forvo","collatinus","deepl","dicta","gtranslate","apertium","languagetool","immersive"] },
   ef: { n:"Educación Física", ids:["kinovea"] },
   econ: { n:"Economía", ids:["bolsa"] }
