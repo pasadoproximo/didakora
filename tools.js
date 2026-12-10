@@ -102,6 +102,10 @@ const TOOLS = [
     a:"Estudia con tarjetas, preguntas de práctica y juegos, o compite por equipos en Quizlet Live.",
     i:["Repasar vocabulario con tarjetas","Concurso por equipos con Quizlet Live","Practicar antes de un examen"],
     c:"Toda la etapa", disp:"Uno por alumno", cta:"No necesita para Quizlet Live: entra con un código", coste:"Plan gratuito con límites", datos:"Lleva anuncios y usa datos para publicidad: mejor jugar a Quizlet Live sin crear cuentas del alumnado" },
+  { id:"anki", rev:"2026-12-10", s:"aula", cat:"part", st:"nueva", n:"Anki", url:"https://apps.ankiweb.net/",
+    a:"Estudia con tarjetas de memoria y repetición espaciada: repasa más lo que cuesta y menos lo que ya se sabe.",
+    i:["Vocabulario de un idioma","Fechas y conceptos de Historia","Repaso de fórmulas antes de un examen"],
+    c:"4.º ESO y Bachillerato", disp:"Uno por alumno (ordenador o Android)", cta:"No necesita (solo para sincronizar)", coste:"Gratuito en ordenador y Android. En iPhone y iPad, AnkiMobile es de pago" },
   { id:"jeopardylabs", rev:"2026-11-26", s:"aula", cat:"part", st:"nueva", n:"JeopardyLabs", url:"https://jeopardylabs.com",
     a:"Juega por equipos a un tablero de preguntas por categorías que el docente proyecta.",
     i:["Repaso por equipos antes del examen","Concurso de fin de trimestre","Preguntas por categorías de una unidad"],
@@ -755,6 +759,7 @@ const TOOLS = [
 // herramienta, se pone la primera con un texto corto, como el de las destacadas; en q van 2 a 4 búsquedas típicas de un docente
 // (probar_buscador.js comprueba que salga entre las 5 primeras). Como mucho 12: se quita la última.
 const RECIENTES = [
+  { id:"anki", txt:"Tarjetas de memoria con repetición espaciada.", q:["tarjetas de memoria", "flashcards", "repetición espaciada", "memorizar vocabulario"] },
   { id:"openboard", txt:"Pizarra digital libre que se instala.", q:["pizarra digital", "pizarra interactiva", "software para la pizarra digital"] },
   { id:"obs", txt:"Graba la pantalla y la cámara, gratis.", q:["grabar la pantalla", "grabar un vídeo tutorial", "emitir en directo"] },
   { id:"excalidraw", txt:"Pizarra compartida para dibujar a mano alzada.", q:["pizarra colaborativa", "dibujar a mano alzada", "pizarra compartida sin registro"] },
@@ -765,8 +770,7 @@ const RECIENTES = [
   { id:"twine", txt:"Historias interactivas en las que el lector elige.", q:["historias interactivas", "elige tu propia aventura", "narrativa interactiva", "relato con decisiones"] },
   { id:"csunplugged", txt:"Informática sin ordenador, con juegos y puzles.", q:["informática sin ordenador", "actividades desenchufadas", "pensamiento computacional sin pantallas", "números binarios"] },
   { id:"matesgg", txt:"Actividades de GeoGebra con guía, por curso.", q:["actividades de geogebra", "recursos de matemáticas", "materiales de matemáticas por curso"] },
-  { id:"ptable", txt:"Tabla periódica interactiva en español.", q:["tabla periódica", "elementos químicos", "configuración electrónica", "isótopos"] },
-  { id:"virtualmusical", txt:"Instrumentos que se tocan en el navegador.", q:["piano virtual", "instrumentos virtuales", "tocar el xilófono", "afinador de guitarra"] }
+  { id:"ptable", txt:"Tabla periódica interactiva en español.", q:["tabla periódica", "elementos químicos", "configuración electrónica", "isótopos"] }
 ];
 
 const CHANGES = [

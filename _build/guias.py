@@ -129,6 +129,7 @@ COLECCIONES = [
  dict(slug="software-libre", t="Software libre", s="Gratis de verdad y sin depender de una empresa",
       d="Las herramientas de Didákora que la guía del INTEF marca como software libre o de código abierto. Su código es público y se pueden usar, instalar y compartir sin pagar licencias.",
       items=[
+             ("anki", "Tarjetas de memoria con repetición espaciada."),
              ("apertium", "Traduce entre lenguas, también al catalán y al gallego."),
              ("audacity", "Graba y edita audio."),
              ("blockly", "Juegos para empezar a programar con bloques."),
