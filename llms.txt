@@ -2,7 +2,7 @@
 
 > Catálogo de herramientas digitales para docentes de Infantil, Primaria, Secundaria y Bachillerato en España. Cada ficha explica qué es la herramienta, para qué sirve en clase, en qué dispositivos funciona, si pide cuenta y la edad mínima cuando sus condiciones la indican. La hace Jorge Delgado Aguilera, profesor de Geografía e Historia y diseñador de materiales educativos digitales. Un equipo de agentes de IA le propone cambios y él los comprueba antes de publicarlos.
 
-Herramientas: 176. Última revisión: diciembre de 2026.
+Herramientas: 177. Última revisión: diciembre de 2026.
 
 ## Páginas principales
 
@@ -69,6 +69,7 @@ Cuestionarios, juegos y concursos para participar en clase y repasar.
 Presentaciones, vídeo, audio, cómic y publicaciones del alumnado y del docente.
 
 - [MindMup](https://didakora.es/mindmup/): MindMup sirve para hacer mapas mentales en el navegador.
+- [draw.io](https://didakora.es/drawio/): draw.io, que también se conoce como diagrams.net, es un editor de diagramas que se usa en el navegador o como aplicación de escritorio.
 - [Minecraft Education](https://didakora.es/minecraftedu/): Minecraft Education es la edición educativa del videojuego de construcción.
 - [Canva para Educación](https://didakora.es/canva/): Canva es una herramienta de diseño gráfico con miles de plantillas.
 - [Genially](https://didakora.es/genially/): Genially sirve para crear contenidos interactivos: presentaciones, infografías, imágenes con puntos que se pueden pulsar, juegos y escape rooms.

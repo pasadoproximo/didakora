@@ -1475,6 +1475,17 @@
    ],
    "n": "",
    "sl": true
+  },
+  "drawio": {
+   "u": [
+    {
+     "c": "verde",
+     "t": "Guardando los diagramas en el dispositivo, sin registrarse en ninguna nube",
+     "p": 49
+    }
+   ],
+   "n": "",
+   "sl": true
   }
  }
 }

@@ -163,6 +163,10 @@ const TOOLS = [
     a:"Hace mapas mentales en el navegador sin crear cuenta y los exporta al terminar.",
     i:["Esquema de una unidad","Lluvia de ideas antes de escribir","Resumen visual para estudiar"],
     c:"Toda la etapa", disp:"Uno por alumno o pareja (ordenador)", cta:"No necesita: sin cuenta, el mapa es temporal", coste:"Plan gratuito con límites", datos:"Úsalo sin cuenta y sin poner datos personales en el mapa" },
+  { id:"drawio", rev:"2026-12-10", s:"aula", cat:"crear", st:"nueva", n:"draw.io", url:"https://www.drawio.com/",
+    a:"Dibuja diagramas de flujo, esquemas y organigramas en el navegador o en el ordenador.",
+    i:["Diagrama de flujo de un algoritmo","Organigrama de una institución","Esquema de un proceso o un ciclo"],
+    c:"ESO y Bachillerato", disp:"Uno por alumno o pareja", cta:"No necesita", coste:"Gratuito y libre" },
   { id:"minecraftedu", rev:"2026-11-26", s:"aula", cat:"crear", st:"nueva", n:"Minecraft Education", url:"https://education.minecraft.net/es-es",
     a:"Explora y construye en mundos de Minecraft preparados para aprender, solo o con su clase.",
     i:["Recorrer una civilización antigua","Construir un edificio histórico en equipo","Resolver un desafío como «Misterio maya»"],
@@ -739,6 +743,7 @@ const TOOLS = [
 // herramienta, se pone la primera con un texto corto, como el de las destacadas; en q van 2 a 4 búsquedas típicas de un docente
 // (probar_buscador.js comprueba que salga entre las 5 primeras). Como mucho 12: se quita la última.
 const RECIENTES = [
+  { id:"drawio", txt:"Diagramas de flujo y organigramas sin cuenta.", q:["diagrama de flujo", "hacer un organigrama", "esquemas y diagramas"] },
   { id:"freecad", txt:"Diseño 3D paramétrico libre, sin registro.", q:["diseño 3D", "modelado 3D", "diseñar piezas", "CAD 3D"] },
   { id:"ejemplode", txt:"Suma de fracciones paso a paso, para proyectar.", q:["suma de fracciones", "calculadora de fracciones", "fracciones equivalentes", "mínimo común múltiplo"] },
   { id:"jclic", txt:"Rompecabezas, asociaciones y crucigramas, sin cuenta.", q:["rompecabezas", "actividades de asociación", "crucigramas", "actividades autocorregibles sin cuenta"] },
@@ -749,8 +754,7 @@ const RECIENTES = [
   { id:"virtualmusical", txt:"Instrumentos que se tocan en el navegador.", q:["piano virtual", "instrumentos virtuales", "tocar el xilófono", "afinador de guitarra"] },
   { id:"biomodel", txt:"Modelos 3D de biomoléculas para Biología.", q:["moléculas en 3D", "estructura del ADN", "biomoléculas", "modelos moleculares"] },
   { id:"seeingtheory", txt:"Probabilidad y estadística con simulaciones visuales.", q:["probabilidad", "simulador de estadística", "lanzar una moneda", "distribuciones de probabilidad"] },
-  { id:"collatinus", txt:"Analiza textos en latín palabra por palabra.", q:["analizar un texto en latín", "diccionario de latín", "declinar palabras latinas", "traducir latín"] },
-  { id:"rubistar", txt:"Rúbricas con plantillas por áreas.", q:["rúbrica", "crear rúbricas", "plantillas de rúbricas"] }
+  { id:"collatinus", txt:"Analiza textos en latín palabra por palabra.", q:["analizar un texto en latín", "diccionario de latín", "declinar palabras latinas", "traducir latín"] }
 ];
 
 const CHANGES = [
