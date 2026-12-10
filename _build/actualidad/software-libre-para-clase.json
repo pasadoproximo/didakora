@@ -11,7 +11,9 @@
  },
  "portada": {
   "src": "img/portada.jpg",
-  "alt": "Ilustración con el símbolo de código abierto sobre fondo cielo y coral"
+  "alt": "Alumnado con auriculares trabaja en un aula de informática con programas de bloques en las pantallas",
+  "credito": "Foto: Ron Lach · Licencia de Pexels, modificada",
+  "url_credito": "https://www.pexels.com/photo/students-using-computers-in-their-class-10638075/"
  },
  "bloques": [
   {
