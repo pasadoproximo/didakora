@@ -308,4 +308,10 @@ VIDEOS = {
         fecha="9 de febrero de 2024", ensena="Lo básico para escribir una partitura y una tablatura y escucharla"),
     "ejemplode": dict(mp4=True, titulo="Ejemplode, paso a paso", dur="0:58", canal="Didákora",
         fecha="10 de diciembre de 2026", ensena="El Modo profe para proyectar, escribir las fracciones o usar un caso preparado, el resultado simplificado y cada paso explicado"),
+    "metmuseum": dict(mp4=True, titulo="The Met Open Access, paso a paso", dur="1:13", canal="Didákora",
+        fecha="10 de diciembre de 2026", ensena="Buscar un artista, filtrar las obras de acceso abierto, ver sus datos, descargarlas y ampliarlas para observar los detalles"),
+    "drawio": dict(mp4=True, titulo="draw.io, paso a paso", dur="0:48", canal="Didákora",
+        fecha="10 de diciembre de 2026", ensena="Las formas, unir con flechas un diagrama de flujo con una pregunta y guardar o exportar el diagrama"),
+    "ancientearth": dict(mp4=True, titulo="Ancient Earth, paso a paso", dur="0:52", canal="Didákora",
+        fecha="10 de diciembre de 2026", ensena="Buscar una ciudad y sus fósiles cercanos, elegir una época para ver Pangea y mostrar el ecuador o las fronteras para orientarse"),
 }
