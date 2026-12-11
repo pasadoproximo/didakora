@@ -155,6 +155,7 @@ Administrador web y Auditor. Actualidad (el blog): Hospitalero, Cronista, Redact
   Al cerrar cada post, el Auditor (modo boletín) compara el texto de Lucas con el de Jorge
   (`python _build/comparar_texto.py agentes/boletin/numeros/<id>`) junto con sus decisiones; después pone al día
   `agentes/boletin/estilo-jorge.md`, la guía de su forma de escribir que leen Redactor, Cronista y Maquetador.
+- `/sesiones [encargo]` → el Sesionista (Fray Benito, `.claude/agents/sesionista.md`, 11-12-2026): revisa las sesiones de «Elige tu sesión», propone mejoras y escribe sesiones nuevas en `agentes/sesiones/<fecha>/`. Nunca toca `sesiones.py`: se aplica solo lo que Jorge aprueba.
 - `/optimizar` → solo el Optimizador; propone mejoras a los agentes de los dos ciclos y nunca las aplica.
 - `/aprendizaje <corrección>` → registra una corrección de Jorge para los próximos ciclos.
 - `/monasterio` → abre el monasterio (`agentes/monasterio/`, privado): juego en pixel art (LPC) donde Jorge habla con los
