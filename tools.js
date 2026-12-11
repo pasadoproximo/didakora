@@ -653,7 +653,7 @@ const TOOLS = [
     p:"Pizarra interactiva de software libre para dar clase con la pizarra digital, con una tableta y el proyector o solo con el ordenador.",
     i:["Clase con la pizarra digital del aula","Explicar con una tableta gráfica y el proyector","Pizarra en el ordenador del aula"],
     coste:"Gratuito y libre" },
-  { id:"koalendar", rev:"2026-11-05", s:"docente", cat:"gestion", st:"nueva", n:"Koalendar", url:"https://koalendar.com/es/software-agendar-citas-para/educacion",
+  { id:"koalendar", rev:"2026-12-11", s:"docente", cat:"gestion", st:"nueva", n:"Koalendar", url:"https://koalendar.com/es/software-agendar-citas-para/educacion",
     p:"Agenda en línea para que las familias reserven cita de tutoría en los huecos que tú marcas.",
     i:["Tutorías con familias","Reservar el aula de informática o el material","Revisiones de examen por turnos"],
     coste:"Plan gratuito", datos:"Guarda los datos de quien reserva: comprueba que el centro lo autorice" },
