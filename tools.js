@@ -168,7 +168,7 @@ const TOOLS = [
   { id:"geosapiens", rev:"2026-12-11", s:"aula", cat:"geohis", st:"nueva", n:"GeoSapiens", url:"https://educativo.ign.es/geosapiens",
     a:"Juega con mapas interactivos de España y del mundo: localiza países, ríos, relieve, capitales y banderas.",
     i:["Repasar provincias y capitales antes de un examen","Juego personalizado con los ríos del tema","Adivinar un parque nacional por su foto"],
-    c:"Primaria, ESO y Bachillerato", disp:"Uno por alumno o pareja (ordenador, tableta o móvil, también en app)", cta:"No necesita (correo solo para la zona de evaluación)", coste:"Gratuito", datos:"Carga Google Analytics sin pedir permiso. El nombre para puntuar es opcional: usa un alias" },
+    c:"Primaria, ESO y Bachillerato", disp:"Uno por alumno o pareja (ordenador, tableta o móvil, también en app)", cta:"No necesita (correo solo para la zona de evaluación)", coste:"Gratuito", datos:"Carga Google Analytics sin pedir permiso y su código enlaza un script de polyfill.io, un servicio comprometido en 2024. El nombre para puntuar es opcional: usa un alias" },
 
   // --- Crear y presentar
   { id:"mindmup", rev:"2026-11-26", s:"aula", cat:"crear", st:"nueva", n:"MindMup", url:"https://www.mindmup.com",
@@ -661,7 +661,7 @@ const TOOLS = [
     i:["Vídeo con preguntas intercaladas","Cuestionario de rellenar huecos","Presentación interactiva para repasar"], coste:"Gratuito y libre", datos:"Úsalo sin cuenta: Lumi Cloud, que pide registro, es otro servicio" },
   { id:"ardora", rev:"2026-12-11", s:"docente", cat:"crear", st:"nueva", n:"Ardora", url:"https://webardora.net/index_cas.htm",
     p:"Crea crucigramas, sopas de letras y más de 40 tipos de actividades web sin saber programar.",
-    i:["Sopa de letras con el vocabulario del tema","Paquete de actividades para repasar una unidad","Actividades autocorregibles para Moodle"], coste:"Gratuito para uso personal, sin ánimo de lucro y educativo" },
+    i:["Sopa de letras con el vocabulario del tema","Paquete de actividades para repasar una unidad","Actividades autocorregibles para Moodle"], coste:"Gratuito para uso personal, sin ánimo de lucro y educativo", datos:"Las actividades no guardan datos. Sus páginas en servidor (chat, usuarios) sí guardan los del alumnado en el servidor del centro" },
   { id:"pictotraductor", rev:"2026-12-11", s:"docente", cat:"crear", st:"nueva", n:"Pictotraductor", url:"https://www.pictotraductor.com/",
     p:"Escribe una frase y conviértela en pictogramas de ARASAAC para imprimirla o compartirla.",
     i:["Normas de clase con pictogramas","Aviso de un cambio en la rutina","Instrucciones de una actividad"], coste:"Gratuito", datos:"Úsala sin crear cuenta ni subir fotos del alumnado y cita la autoría de los pictogramas" },
