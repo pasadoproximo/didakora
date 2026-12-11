@@ -4,9 +4,10 @@
 #   redirige        responde, pero acaba en otro dominio: revisar si la herramienta ha cambiado de web o de nombre
 #   roto            404, 410, el dominio no existe o acaba en una página de error (…/404, ?404, not-found)
 #   no verificable  403, 429, 5xx o sin respuesta: muchas webs bloquean a los robots; abrirla a mano antes de concluir nada
-# Uso: python _build/comprobar_enlaces.py [--json salida.json] [--solo id1,id2 (o id1 id2)]
+# Uso: python _build/comprobar_enlaces.py [--json salida.json] [--solo id1,id2 (o id1 id2)] [--fuentes]
+#   --fuentes  también las fuentes de las fichas: fu.url y faq[].url de _build/fichas.py
 import json, os, re, subprocess, sys, socket, urllib.request, urllib.error
-from urllib.parse import urlparse
+from urllib.parse import urlparse, quote
 from concurrent.futures import ThreadPoolExecutor
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -23,6 +24,7 @@ def dominio(u):
     return h[4:] if h.startswith("www.") else h
 
 def comprobar(u):
+    u = quote(u, safe=":/?#[]@!$&'()*+,;=%~")   # las direcciones con tilde (TypingClub) se codifican antes de pedirlas
     req = urllib.request.Request(u, headers={"User-Agent": UA, "Accept-Language": "es-ES,es;q=0.9"})
     try:
         with urllib.request.urlopen(req, timeout=20) as r:
@@ -54,6 +56,12 @@ def main():
         if faltan: print("Ids que no están en tools.js:", ", ".join(sorted(faltan)))
     enlaces = [(t["id"], campo, t[campo]) for t in TOOLS if not solo or t["id"] in solo
                for campo in ("url", "edadUrl") if t.get(campo)]
+    if "--fuentes" in a:   # también las fuentes de las fichas: fu.url y faq[].url de _build/fichas.py
+        sys.path.insert(0, os.path.join(ROOT, "_build"))
+        from fichas import F
+        enlaces += [(i, "fu", f["fu"]["url"]) for i, f in F.items() if f.get("fu") and (not solo or i in solo)]
+        enlaces += [(i, f"faq{n + 1}", x["url"]) for i, f in F.items() if not solo or i in solo
+                    for n, x in enumerate(f.get("faq", [])) if x.get("url")]
     with ThreadPoolExecutor(8) as ex:
         res = list(ex.map(lambda e: comprobar(e[2]), enlaces))
     filas = [dict(id=i, campo=c, url=u, estado=r[0], codigo=r[1], destino=r[2]) for (i, c, u), r in zip(enlaces, res)]

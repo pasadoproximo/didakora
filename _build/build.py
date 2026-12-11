@@ -711,6 +711,22 @@ def alternativas_de(t):
         i = group.index(t); return [group[(i + k) % len(group)] for k in range(1, len(group))]
     same = ring([o for o in TOOLS if o["sub"] == t["sub"] and o["cs"] == t["cs"]])
     return (same + [o for o in ring([o for o in TOOLS if o["cs"] == t["cs"]]) if o not in same])[:3]
+def comprobar_comas():   # «Nunca coma antes de «y»» (CLAUDE.md), como ya se hace en las sesiones (M2 del 2-12-2026)
+    malos = []
+    for t in TOOLS:
+        f = F[t["id"]]
+        textos = [v for k, v in t.items() if isinstance(v, str) and not k.lower().endswith("url")]
+        textos += [x for v in t.values() if isinstance(v, list) for x in v if isinstance(x, str)]
+        textos += [f["q"], *f["usos"], f.get("fu", {}).get("t", "")] + [x[k] for x in f.get("faq", []) for k in ("p", "r")]
+        malos += [f'{t["id"]}: «…{s[max(0, s.find(", y ") - 30):s.find(", y ") + 10]}…»' for s in textos if ", y " in s]
+    if malos: sys.exit("Coma antes de «y»: " + " | ".join(malos))
+
+def comprobar_software_libre():   # la colección «Software libre» y sl de intef.json dicen lo mismo (M2 del 2-12-2026)
+    sl = {t["id"] for t in TOOLS if INTEF["t"][t["id"]].get("sl")}
+    col = {i for i, _ in next(c for c in COLECCIONES if c["slug"] == "software-libre")["items"]}
+    if sl != col: sys.exit(f"Software libre: faltan en la colección {sorted(sl - col)} y sobran {sorted(col - sl)}")
+    return len(sl)
+
 def comprobar_alternativas():
     # ALT_FIJAS bien escrito y toda herramienta como alternativa en alguna ficha
     for i, l in ALT_FIJAS.items():
@@ -1176,7 +1192,7 @@ def datos():
 if __name__ == "__main__":
     if "--vista" in sys.argv:
         i = sys.argv.index("--vista"); vista(sys.argv[i + 1], sys.argv[i + 2]); sys.exit()
-    comprobar_alternativas()
+    comprobar_alternativas(); comprobar_comas(); n_sl = comprobar_software_libre()
     shutil.copyfile(os.path.join(ROOT, "_build", "didakora.css"), os.path.join(H, "didakora.css"))
     shutil.copyfile(os.path.join(ROOT, "_build", "didakora.js"), os.path.join(H, "didakora.js"))
     datos(); portada(); todas(); destacadas(); nuevas(); categorias(); PRIV_PUB and privacidad(); mi_caja(); pagina_semaforo(); sobremi(); extras(); actualidad(); sesion(); comparar(); alternativas(); colecciones()
@@ -1184,4 +1200,5 @@ if __name__ == "__main__":
     n_og = og.genera([(t["id"], split_name(t["n"])[0], CAT[t["cs"]][1]) for t in TOOLS])
     print("· og: falta Pillow, no se han tocado las imágenes para compartir" if n_og is None else f"· og: {n_og} imágenes nuevas o cambiadas")
     for t in TOOLS: ficha(t)
-    print("didakora:", len(TOOLS), "fichas,", len(CATS), "categorías")
+    sin_faq = [t["id"] for t in TOOLS if not F[t["id"]].get("faq")]
+    print("didakora:", len(TOOLS), "fichas,", len(CATS), "categorías,", n_sl, "de software libre ·", len(TOOLS) - len(sin_faq), "con «Para saber más»" + (" (sin ellas: " + ", ".join(sin_faq) + ")" if sin_faq else ""))
