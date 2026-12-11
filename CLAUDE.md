@@ -88,7 +88,7 @@ La antigua dirección pasadoproximo.github.io/didakora/ redirige sola al dominio
   Páginas por etapa y objetivo (11-12-2026): `/sesion/<objetivo>/<etapa>/` (`repasar/secundaria`…), solo las combinaciones con 2 o más sesiones. Son «Elige tu sesión» ya filtrada,
   con su título. Al cambiar un filtro vuelve a `/sesion/?…`. Van al sitemap y cada sesión las enlaza en «Más como esta». Sin bloques de enlaces ocultos ni visibles para Google (Jorge los quitó).
   Calendario (`/sesion/calendario/`, `CAL` en `build.py`): una sesión por semana ligada a un día mundial o internacional comprobado, con `didakora.ics`. Franja «Esta semana» encima de los
-  filtros de `/sesion/` (la elige el navegador por la fecha) y tarjeta «Calendario» en la portada, en «¿No sabes por dónde empezar?» (mismas tarjetas que las categorías). Hay que ampliar `CAL` antes de abril de 2027.
+  filtros de `/sesion/` (la elige el navegador por la fecha) y tarjeta «Calendario» en la portada, en «¿No sabes por dónde empezar?» (mismas tarjetas que las categorías, justo debajo de ellas). Hay que ampliar `CAL` antes de abril de 2027.
   Prueba: `node _build/probar_sesion.js`.
 - Etapas (`etapas()` en `build.py`): revisadas el 23-11-2026 (Infantil 18 herramientas del alumnado, Primaria 41); las del alumnado son de Secundaria salvo las de `SOLO_IP` (GCompris, Tux Paint y ScratchJr, altas del 23-11-2026 para
   Infantil y Primaria); `REPO_I` y `REPO_P` dicen cuáles valen además para Infantil y Primaria. Las cuatro altas de Infantil (con Chrome Music Lab) están

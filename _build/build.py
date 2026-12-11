@@ -21,7 +21,7 @@ WEB = "https://didakora.es" if not B else SITE + B  # dirección pública de Did
 # Contador de visitas de Jorge (GoatCounter, sin cookies; el mismo que el portfolio). No cuenta en local.
 # Las visitas se apuntan como «didakora.es/ruta» para no mezclarse con las del portfolio, que tienen las mismas rutas («/»).
 GOATCOUNTER = '<script>window.goatcounter={path:function(p){return location.host+p}}</script><script data-goatcounter="https://pasadoproximo.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>'
-V = "144"  # versión de didakora.css / didakora.js
+V = "145"  # versión de didakora.css / didakora.js
 
 d = json.loads(subprocess.check_output(["node", "-e",
     "const s=require('fs').readFileSync(process.argv[1],'utf8');const d=new Function(s+';return {SECTIONS,TOOLS,CHANGES,RECIENTES:typeof RECIENTES==`undefined`?[]:RECIENTES}')();process.stdout.write(JSON.stringify(d))",
@@ -365,7 +365,7 @@ def bloque_sesion():
     pasos = [("voz", "Empieza por lo que ya saben", "Una pregunta, una votación o una hipótesis"), ("main", "La actividad de la clase", "Con una o dos herramientas del catálogo"), ("", "Comprueba qué se llevan", "Una frase, una regla o una segunda votación")]
     li = "".join(f'<li class="ps-p {c}"><span class="ps-n">{k}</span><span class="ps-t"><b>{esc(t)}</b><small>{esc(d)}</small></span></li>' for k, (c, t, d) in enumerate(pasos, 1))
     return f'''<section class="sec ps" aria-labelledby="h-ses">
-  <div class="ps-a"><span class="lab">Nuevo</span><h2 id="h-ses">Elige tu sesión</h2>
+  <div class="ps-a"><h2 id="h-ses">Elige tu sesión</h2>
    <p>Elige etapa, dispositivos y lo que buscas. Te enseño sesiones completas, con minutos, preparación y un plan sin wifi.</p>
    <p class="more"><a class="btn solid" href="{B}/sesion/">Elegir una sesión {ICO["arrow"]}</a></p></div>
   <ol class="ps-l" aria-label="Ejemplo de sesión">{li}</ol>
@@ -392,8 +392,8 @@ def portada():
   <div class="ccg c4">{"".join(catcard(c) for c in CATS[:4])}</div>
   <p class="more"><a class="btn solid" href="{B}/categorias/">Ver categorías {ICO["arrow"]}</a></p>
  </section>
- {bloque_sesion() if SES_PUB else ""}
  {bloque_guias()}
+ {bloque_sesion() if SES_PUB else ""}
 
 {seccion_nuevas()}
 {seccion_actualidad()}
