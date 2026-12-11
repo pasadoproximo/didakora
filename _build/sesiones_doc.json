@@ -18,7 +18,7 @@
    "Crea en Educaplay un juego de memoria con seis parejas de imágenes: dos animales de granja, dos de bosque y dos de mar.",
    "Imprime y recorta los mismos seis animales. Necesitas un juego de tarjetas para ti y otro para cada equipo.",
    "Dibuja o imprime los tres carteles: granja, bosque y mar. Deja los aros a mano.",
-   "Abre el juego antes de encender el proyector. En el plan gratuito salen anuncios."
+   "Abre el juego antes de encender el proyector. En el plan gratuito salen anuncios. Juega como invitado, sin que el alumnado se registre."
   ],
   "pasos": [
    [
@@ -4440,5 +4440,479 @@
    "svg": "<rect x=\"1\" y=\"1\" width=\"36\" height=\"34\" rx=\"2.5\" fill=\"#DDE4F6\"/><path d=\"M4 31H34\" stroke=\"#061033\" stroke-width=\".7\"/><path d=\"M20 12 L15 21\" fill=\"none\" stroke=\"#061033\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M15 21 L22 24 L18 30.5 L22 30.5\" fill=\"none\" stroke=\"#061033\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M19 14 L12 13\" fill=\"none\" stroke=\"#061033\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"22\" cy=\"9\" r=\"2.6\" fill=\"#FF8A6B\" stroke=\"#061033\" stroke-width=\".7\"/><text x=\"19\" y=\"42\" text-anchor=\"middle\" font-family=\"Bricolage Grotesque,sans-serif\" font-weight=\"700\" font-size=\"4.4\" fill=\"#061033\">Impulso</text><rect x=\"43\" y=\"1\" width=\"36\" height=\"34\" rx=\"2.5\" fill=\"#DDE4F6\"/><path d=\"M46 31H76\" stroke=\"#061033\" stroke-width=\".7\"/><path d=\"M58 11 L59 20\" fill=\"none\" stroke=\"#061033\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M59 20 L67 18 L71 23\" fill=\"none\" stroke=\"#061033\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M58 13 L65 8\" fill=\"none\" stroke=\"#061033\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"58\" cy=\"8\" r=\"2.6\" fill=\"#FF8A6B\" stroke=\"#061033\" stroke-width=\".7\"/><text x=\"61\" y=\"42\" text-anchor=\"middle\" font-family=\"Bricolage Grotesque,sans-serif\" font-weight=\"700\" font-size=\"4.4\" fill=\"#061033\">Vuelo</text><rect x=\"85\" y=\"1\" width=\"36\" height=\"34\" rx=\"2.5\" fill=\"#DDE4F6\"/><path d=\"M88 31H118\" stroke=\"#061033\" stroke-width=\".7\"/><path d=\"M102 14 L96 23\" fill=\"none\" stroke=\"#061033\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M96 23 L104 22 L107 30.5 L111 30.5\" fill=\"none\" stroke=\"#061033\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M101 16 L109 17\" fill=\"none\" stroke=\"#061033\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"104\" cy=\"11\" r=\"2.6\" fill=\"#FF8A6B\" stroke=\"#061033\" stroke-width=\".7\"/><text x=\"103\" y=\"42\" text-anchor=\"middle\" font-family=\"Bricolage Grotesque,sans-serif\" font-weight=\"700\" font-size=\"4.4\" fill=\"#061033\">Caída</text><path d=\"M38.5 18h3M80.500 18h3\" stroke=\"#FF8A6B\" stroke-width=\"1.2\" stroke-linecap=\"round\"/>"
   },
   "etapa": "1.º y 2.º de ESO"
+ },
+ "repaso-por-equipos-con-informe": {
+  "lead": "La clase repasa el tema con un juego de Blooket por equipos. Con el informe, cada equipo explica una de las preguntas más falladas.",
+  "obj": [
+   "Recordar los conceptos clave del tema.",
+   "Explicar con sus palabras una pregunta que la clase ha fallado.",
+   "Completar lo que les faltaba con lo que explican los demás."
+  ],
+  "mat": [
+   "Un dispositivo por alumno",
+   "El juego de Blooket preparado",
+   "El libro de texto",
+   "Una hoja por alumno"
+  ],
+  "prep": [
+   "Crea un juego de 12 a 15 preguntas o adapta uno ya hecho y revísalo.",
+   "Elige un modo de juego por equipos.",
+   "Pide que entren con su número de lista, nunca con su nombre completo.",
+   "Ten a mano el informe del final."
+  ],
+  "pasos": [
+   [
+    [
+     "Reparte una hoja.",
+     "Escriben cinco palabras clave del tema sin mirar el libro."
+    ],
+    "Cinco palabras del tema."
+   ],
+   [
+    [
+     "Proyecta el código de la partida.",
+     "Juegan por equipos.",
+     "No corrijas mientras juegan."
+    ],
+    "Juega con tu equipo."
+   ],
+   [
+    [
+     "Abre el informe.",
+     "Escribe en la pizarra las tres preguntas con más fallos."
+    ],
+    "¿Cuáles hemos fallado más?"
+   ],
+   [
+    [
+     "Da una pregunta fallada a cada equipo.",
+     "Buscan la respuesta en el libro.",
+     "Preparan una explicación de un minuto con un ejemplo."
+    ],
+    "Explícala con un ejemplo."
+   ],
+   [
+    [
+     "Cada equipo explica su pregunta.",
+     "Los demás completan su hoja."
+    ],
+    "¿Qué te faltaba?"
+   ]
+  ],
+  "bien": "La sesión ha salido bien si cada equipo explica bien su pregunta y las hojas se completan.",
+  "obs": [
+   "Escribe palabras clave del tema sin mirar.",
+   "Busca la respuesta en el libro.",
+   "Explica una pregunta con un ejemplo."
+  ],
+  "div": [
+   "Lee en voz alta las preguntas a quien lo necesite.",
+   "Forma equipos mezclados."
+  ],
+  "wifi": "Lee tú las preguntas y que respondan por equipos con tarjetas A, B, C y D. Cuenta los fallos en la pizarra y sigue igual.",
+  "otra": "Mándalo después como tarea de repaso en casa con el mismo número de lista.",
+  "rub": {
+   "curso": "1.º y 2.º ESO (Geografía e Historia como ejemplo)",
+   "nota": "No es para poner nota. Escucha las explicaciones y mira las hojas.",
+   "niv": [
+    "Está empezando",
+    "En proceso",
+    "Lo consigue"
+   ],
+   "filas": [
+    [
+     "Usa los términos",
+     [
+      "217",
+      "Geografía e Historia",
+      "Cursos primero y segundo",
+      "2.3"
+     ],
+     [
+      "Usa pocas palabras del tema.",
+      "Usa los términos sin explicarlos.",
+      "Usa los términos y los explica."
+     ]
+    ],
+    [
+     "Busca y explica",
+     [
+      "217",
+      "Geografía e Historia",
+      "Cursos primero y segundo",
+      "1.1"
+     ],
+     [
+      "No encuentra la respuesta.",
+      "Encuentra la respuesta y la lee.",
+      "Encuentra la respuesta y la explica con un ejemplo."
+     ]
+    ]
+   ]
+  },
+  "dib": {
+   "rot": "Del informe a la pizarra",
+   "svg": "<rect x=\"4\" y=\"4\" width=\"60\" height=\"38\" rx=\"1.4\" fill=\"#fff\" stroke=\"#061033\" stroke-width=\"0.5\"/><text x=\"34\" y=\"10\" text-anchor=\"middle\" font-family=\"Bricolage Grotesque,sans-serif\" font-weight=\"700\" font-size=\"3.9\" fill=\"#061033\">Fallos por pregunta</text><rect x=\"9.0\" y=\"31.45\" width=\"3.6\" height=\"5.550000000000001\" rx=\"0.6\" fill=\"#DDE4F6\" stroke=\"#061033\" stroke-width=\"0.4\"/><rect x=\"14.2\" y=\"20.349999999999998\" width=\"3.6\" height=\"16.650000000000002\" rx=\"0.6\" fill=\"#DDE4F6\" stroke=\"#061033\" stroke-width=\"0.4\"/><rect x=\"19.4\" y=\"33.3\" width=\"3.6\" height=\"3.7\" rx=\"0.6\" fill=\"#DDE4F6\" stroke=\"#061033\" stroke-width=\"0.4\"/><rect x=\"24.6\" y=\"11.099999999999998\" width=\"3.6\" height=\"25.900000000000002\" rx=\"0.6\" fill=\"#FF8A6B\" stroke=\"#061033\" stroke-width=\"0.4\"/><rect x=\"29.8\" y=\"29.6\" width=\"3.6\" height=\"7.4\" rx=\"0.6\" fill=\"#DDE4F6\" stroke=\"#061033\" stroke-width=\"0.4\"/><rect x=\"35.0\" y=\"16.65\" width=\"3.6\" height=\"20.35\" rx=\"0.6\" fill=\"#FF8A6B\" stroke=\"#061033\" stroke-width=\"0.4\"/><rect x=\"40.2\" y=\"35.15\" width=\"3.6\" height=\"1.85\" rx=\"0.6\" fill=\"#DDE4F6\" stroke=\"#061033\" stroke-width=\"0.4\"/><rect x=\"45.4\" y=\"14.799999999999997\" width=\"3.6\" height=\"22.200000000000003\" rx=\"0.6\" fill=\"#FF8A6B\" stroke=\"#061033\" stroke-width=\"0.4\"/><rect x=\"50.6\" y=\"27.75\" width=\"3.6\" height=\"9.25\" rx=\"0.6\" fill=\"#DDE4F6\" stroke=\"#061033\" stroke-width=\"0.4\"/><rect x=\"55.800000000000004\" y=\"31.45\" width=\"3.6\" height=\"5.550000000000001\" rx=\"0.6\" fill=\"#DDE4F6\" stroke=\"#061033\" stroke-width=\"0.4\"/><path d=\"M8 37L60 37\" stroke=\"#061033\" stroke-width=\"0.5\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M67 23L75 23\" stroke=\"#FF8A6B\" stroke-width=\"0.9\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M77 23l-2.6 -1.61v3.22z\" fill=\"#FF8A6B\"/><rect x=\"80\" y=\"6\" width=\"38\" height=\"34\" rx=\"1.4\" fill=\"#061033\" stroke=\"#061033\" stroke-width=\"0\"/><circle cx=\"86\" cy=\"12.8\" r=\"2.6\" fill=\"#FF8A6B\"/><text x=\"86\" y=\"14\" text-anchor=\"middle\" font-family=\"Bricolage Grotesque,sans-serif\" font-weight=\"700\" font-size=\"3.2\" fill=\"#061033\">4</text><text x=\"91\" y=\"14\" font-family=\"Alegreya Sans,sans-serif\" font-weight=\"700\" font-size=\"3.6\" fill=\"#fff\">Un equipo</text><circle cx=\"86\" cy=\"21.8\" r=\"2.6\" fill=\"#FF8A6B\"/><text x=\"86\" y=\"23\" text-anchor=\"middle\" font-family=\"Bricolage Grotesque,sans-serif\" font-weight=\"700\" font-size=\"3.2\" fill=\"#061033\">8</text><text x=\"91\" y=\"23\" font-family=\"Alegreya Sans,sans-serif\" font-weight=\"700\" font-size=\"3.6\" fill=\"#fff\">Un equipo</text><circle cx=\"86\" cy=\"30.8\" r=\"2.6\" fill=\"#FF8A6B\"/><text x=\"86\" y=\"32\" text-anchor=\"middle\" font-family=\"Bricolage Grotesque,sans-serif\" font-weight=\"700\" font-size=\"3.2\" fill=\"#061033\">6</text><text x=\"91\" y=\"32\" font-family=\"Alegreya Sans,sans-serif\" font-weight=\"700\" font-size=\"3.6\" fill=\"#fff\">Un equipo</text>"
+  }
+ },
+ "una-melodia-para-la-flauta": {
+  "lead": "Cada pareja inventa ocho compases para la flauta, los escribe en MuseScore, los escucha, los corrige y los toca.",
+  "obj": [
+   "Escribir una melodía sencilla en el pentagrama.",
+   "Corregir lo escrito escuchándolo.",
+   "Tocar su melodía con la flauta."
+  ],
+  "mat": [
+   "Un ordenador por pareja con MuseScore Studio",
+   "Flautas",
+   "Papel pautado",
+   "Impresora"
+  ],
+  "prep": [
+   "Instala MuseScore Studio. Se puede descargar sin MuseHub.",
+   "Crea una partitura para flauta en 4/4 con ocho compases vacíos y cópiala en cada equipo.",
+   "Escribe en la pizarra las notas que saben tocar."
+  ],
+  "pasos": [
+   [
+    [
+     "Toca dos frases de cuatro compases.",
+     "Pregunta cuál suena a final.",
+     "Acordad que la melodía acabará en do."
+    ],
+    "¿Cuál suena a final?"
+   ],
+   [
+    [
+     "Cada pareja inventa los cuatro primeros compases en papel.",
+     "Los cantan antes de pasarlos al ordenador."
+    ],
+    "Cántala antes de escribirla."
+   ],
+   [
+    [
+     "Pasan la melodía a MuseScore.",
+     "La escuchan y corrigen lo que no suena como esperaban.",
+     "Escriben la respuesta de cuatro compases."
+    ],
+    "¿Suena como pensabas?"
+   ],
+   [
+    [
+     "Imprimen la partitura.",
+     "La tocan con la flauta.",
+     "Otra pareja la sigue y marca dónde se paran."
+    ],
+    "Tócala sin pararte."
+   ],
+   [
+    [
+     "Tres parejas tocan la suya.",
+     "El resto dice si acaba en do y si la respuesta se parece a la pregunta."
+    ],
+    "¿Acaba en do?"
+   ]
+  ],
+  "bien": "La sesión ha salido bien si cada pareja toca una melodía que ha escrito y corregido.",
+  "obs": [
+   "Escribe las notas en su sitio.",
+   "Corrige una nota tras escucharla.",
+   "Toca su melodía con la flauta."
+  ],
+  "div": [
+   "Deja que algunas parejas usen solo tres notas.",
+   "Quien acabe antes puede añadir una segunda voz."
+  ],
+  "wifi": "No hace falta el wifi: MuseScore va instalado. Sin ordenadores, escriben en papel pautado y lo comprueban con la flauta.",
+  "otra": "En 3.º ESO, añadid una segunda voz para otro instrumento.",
+  "rub": {
+   "curso": "1.º y 2.º ESO (Música)",
+   "nota": "No es para poner nota. Mira la partitura y escucha cómo la tocan.",
+   "niv": [
+    "Está empezando",
+    "En proceso",
+    "Lo consigue"
+   ],
+   "filas": [
+    [
+     "Lee y escribe",
+     [
+      "217",
+      "Música",
+      "Cursos de primero a tercero",
+      "3.1"
+     ],
+     [
+      "Escribe notas sin comprobarlas.",
+      "Escribe y corrige alguna nota.",
+      "Escribe, escucha y corrige toda la melodía."
+     ]
+    ],
+    [
+     "Crea",
+     [
+      "217",
+      "Música",
+      "Cursos de primero a tercero",
+      "4.1"
+     ],
+     [
+      "Copia una melodía conocida.",
+      "Inventa una melodía sin final claro.",
+      "Inventa una pregunta y una respuesta que acaba en do."
+     ]
+    ],
+    [
+     "Toca",
+     [
+      "217",
+      "Música",
+      "Cursos de primero a tercero",
+      "3.2"
+     ],
+     [
+      "Se para a menudo.",
+      "Toca con alguna parada.",
+      "Toca su melodía de principio a fin."
+     ]
+    ]
+   ]
+  },
+  "dib": {
+   "rot": "Pregunta y respuesta",
+   "svg": "<text x=\"4\" y=\"13.4\" text-anchor=\"start\" font-family=\"Bricolage Grotesque,sans-serif\" font-weight=\"700\" font-size=\"3.6\" fill=\"#061033\">Pregunta</text><path d=\"M28 8.0L118 8.0\" stroke=\"#061033\" stroke-width=\"0.3\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M28 10.2L118 10.2\" stroke=\"#061033\" stroke-width=\"0.3\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M28 12.4L118 12.4\" stroke=\"#061033\" stroke-width=\"0.3\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M28 14.600000000000001L118 14.600000000000001\" stroke=\"#061033\" stroke-width=\"0.3\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M28 16.8L118 16.8\" stroke=\"#061033\" stroke-width=\"0.3\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M28.0 8L28.0 16.8\" stroke=\"#061033\" stroke-width=\"0.45\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M50.5 8L50.5 16.8\" stroke=\"#061033\" stroke-width=\"0.45\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M73.0 8L73.0 16.8\" stroke=\"#061033\" stroke-width=\"0.45\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M95.5 8L95.5 16.8\" stroke=\"#061033\" stroke-width=\"0.45\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M118.0 8L118.0 16.8\" stroke=\"#061033\" stroke-width=\"0.45\" stroke-linecap=\"round\" fill=\"none\"/><ellipse cx=\"31.5\" cy=\"13.5\" rx=\"1.35\" ry=\"1\" fill=\"#061033\" transform=\"rotate(-20 31.5 13.5)\"/><path d=\"M32.75 13.5L32.75 8.0\" stroke=\"#061033\" stroke-width=\"0.4\" stroke-linecap=\"round\" fill=\"none\"/><ellipse cx=\"36.5\" cy=\"14.600000000000001\" rx=\"1.35\" ry=\"1\" fill=\"#061033\" transform=\"rotate(-20 36.5 14.600000000000001)\"/><path d=\"M37.75 14.600000000000001L37.75 9.100000000000001\" stroke=\"#061033\" stroke-width=\"0.4\" stroke-linecap=\"round\" fill=\"none\"/><ellipse cx=\"41.5\" cy=\"15.700000000000001\" rx=\"1.35\" ry=\"1\" fill=\"#061033\" transform=\"rotate(-20 41.5 15.700000000000001)\"/><path d=\"M42.75 15.700000000000001L42.75 10.200000000000001\" stroke=\"#061033\" stroke-width=\"0.4\" stroke-linecap=\"round\" fill=\"none\"/><ellipse cx=\"46.5\" cy=\"14.600000000000001\" rx=\"1.35\" ry=\"1\" fill=\"#061033\" transform=\"rotate(-20 46.5 14.600000000000001)\"/><path d=\"M47.75 14.600000000000001L47.75 9.100000000000001\" stroke=\"#061033\" stroke-width=\"0.4\" stroke-linecap=\"round\" fill=\"none\"/><ellipse cx=\"54.0\" cy=\"13.5\" rx=\"1.35\" ry=\"1\" fill=\"#061033\" transform=\"rotate(-20 54.0 13.5)\"/><path d=\"M55.25 13.5L55.25 8.0\" stroke=\"#061033\" stroke-width=\"0.4\" stroke-linecap=\"round\" fill=\"none\"/><ellipse cx=\"59.0\" cy=\"13.5\" rx=\"1.35\" ry=\"1\" fill=\"#061033\" transform=\"rotate(-20 59.0 13.5)\"/><path d=\"M60.25 13.5L60.25 8.0\" stroke=\"#061033\" stroke-width=\"0.4\" stroke-linecap=\"round\" fill=\"none\"/><ellipse cx=\"64.0\" cy=\"12.4\" rx=\"1.35\" ry=\"1\" fill=\"#061033\" transform=\"rotate(-20 64.0 12.4)\"/><path d=\"M65.25 12.4L65.25 6.9\" stroke=\"#061033\" stroke-width=\"0.4\" stroke-linecap=\"round\" fill=\"none\"/><ellipse cx=\"69.0\" cy=\"13.5\" rx=\"1.35\" ry=\"1\" fill=\"#061033\" transform=\"rotate(-20 69.0 13.5)\"/><path d=\"M70.25 13.5L70.25 8.0\" stroke=\"#061033\" stroke-width=\"0.4\" stroke-linecap=\"round\" fill=\"none\"/><ellipse cx=\"76.5\" cy=\"14.600000000000001\" rx=\"1.35\" ry=\"1\" fill=\"#061033\" transform=\"rotate(-20 76.5 14.600000000000001)\"/><path d=\"M77.75 14.600000000000001L77.75 9.100000000000001\" stroke=\"#061033\" stroke-width=\"0.4\" stroke-linecap=\"round\" fill=\"none\"/><ellipse cx=\"81.5\" cy=\"15.700000000000001\" rx=\"1.35\" ry=\"1\" fill=\"#061033\" transform=\"rotate(-20 81.5 15.700000000000001)\"/><path d=\"M82.75 15.700000000000001L82.75 10.200000000000001\" stroke=\"#061033\" stroke-width=\"0.4\" stroke-linecap=\"round\" fill=\"none\"/><ellipse cx=\"86.5\" cy=\"14.600000000000001\" rx=\"1.35\" ry=\"1\" fill=\"#061033\" transform=\"rotate(-20 86.5 14.600000000000001)\"/><path d=\"M87.75 14.600000000000001L87.75 9.100000000000001\" stroke=\"#061033\" stroke-width=\"0.4\" stroke-linecap=\"round\" fill=\"none\"/><ellipse cx=\"91.5\" cy=\"13.5\" rx=\"1.35\" ry=\"1\" fill=\"#061033\" transform=\"rotate(-20 91.5 13.5)\"/><path d=\"M92.75 13.5L92.75 8.0\" stroke=\"#061033\" stroke-width=\"0.4\" stroke-linecap=\"round\" fill=\"none\"/><ellipse cx=\"99.0\" cy=\"12.4\" rx=\"1.35\" ry=\"1\" fill=\"#061033\" transform=\"rotate(-20 99.0 12.4)\"/><path d=\"M100.25 12.4L100.25 6.9\" stroke=\"#061033\" stroke-width=\"0.4\" stroke-linecap=\"round\" fill=\"none\"/><ellipse cx=\"104.0\" cy=\"13.5\" rx=\"1.35\" ry=\"1\" fill=\"#061033\" transform=\"rotate(-20 104.0 13.5)\"/><path d=\"M105.25 13.5L105.25 8.0\" stroke=\"#061033\" stroke-width=\"0.4\" stroke-linecap=\"round\" fill=\"none\"/><ellipse cx=\"109.0\" cy=\"15.700000000000001\" rx=\"1.35\" ry=\"1\" fill=\"#061033\" transform=\"rotate(-20 109.0 15.700000000000001)\"/><path d=\"M110.25 15.700000000000001L110.25 10.200000000000001\" stroke=\"#061033\" stroke-width=\"0.4\" stroke-linecap=\"round\" fill=\"none\"/><ellipse cx=\"114.0\" cy=\"16.8\" rx=\"1.35\" ry=\"1\" fill=\"#061033\" transform=\"rotate(-20 114.0 16.8)\"/><path d=\"M115.25 16.8L115.25 11.3\" stroke=\"#061033\" stroke-width=\"0.4\" stroke-linecap=\"round\" fill=\"none\"/><text x=\"4\" y=\"32.4\" text-anchor=\"start\" font-family=\"Bricolage Grotesque,sans-serif\" font-weight=\"700\" font-size=\"3.6\" fill=\"#061033\">Respuesta</text><path d=\"M28 27.0L118 27.0\" stroke=\"#061033\" stroke-width=\"0.3\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M28 29.2L118 29.2\" stroke=\"#061033\" stroke-width=\"0.3\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M28 31.4L118 31.4\" stroke=\"#061033\" stroke-width=\"0.3\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M28 33.6L118 33.6\" stroke=\"#061033\" stroke-width=\"0.3\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M28 35.8L118 35.8\" stroke=\"#061033\" stroke-width=\"0.3\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M28.0 27L28.0 35.8\" stroke=\"#061033\" stroke-width=\"0.45\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M50.5 27L50.5 35.8\" stroke=\"#061033\" stroke-width=\"0.45\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M73.0 27L73.0 35.8\" stroke=\"#061033\" stroke-width=\"0.45\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M95.5 27L95.5 35.8\" stroke=\"#061033\" stroke-width=\"0.45\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M118.0 27L118.0 35.8\" stroke=\"#061033\" stroke-width=\"0.45\" stroke-linecap=\"round\" fill=\"none\"/><ellipse cx=\"31.5\" cy=\"33.599999999999994\" rx=\"1.35\" ry=\"1\" fill=\"#061033\" transform=\"rotate(-20 31.5 33.599999999999994)\"/><path d=\"M32.75 33.599999999999994L32.75 28.099999999999994\" stroke=\"#061033\" stroke-width=\"0.4\" stroke-linecap=\"round\" fill=\"none\"/><ellipse cx=\"36.5\" cy=\"32.5\" rx=\"1.35\" ry=\"1\" fill=\"#061033\" transform=\"rotate(-20 36.5 32.5)\"/><path d=\"M37.75 32.5L37.75 27.0\" stroke=\"#061033\" stroke-width=\"0.4\" stroke-linecap=\"round\" fill=\"none\"/><ellipse cx=\"41.5\" cy=\"31.4\" rx=\"1.35\" ry=\"1\" fill=\"#061033\" transform=\"rotate(-20 41.5 31.4)\"/><path d=\"M42.75 31.4L42.75 25.9\" stroke=\"#061033\" stroke-width=\"0.4\" stroke-linecap=\"round\" fill=\"none\"/><ellipse cx=\"46.5\" cy=\"32.5\" rx=\"1.35\" ry=\"1\" fill=\"#061033\" transform=\"rotate(-20 46.5 32.5)\"/><path d=\"M47.75 32.5L47.75 27.0\" stroke=\"#061033\" stroke-width=\"0.4\" stroke-linecap=\"round\" fill=\"none\"/><ellipse cx=\"54.0\" cy=\"33.599999999999994\" rx=\"1.35\" ry=\"1\" fill=\"#061033\" transform=\"rotate(-20 54.0 33.599999999999994)\"/><path d=\"M55.25 33.599999999999994L55.25 28.099999999999994\" stroke=\"#061033\" stroke-width=\"0.4\" stroke-linecap=\"round\" fill=\"none\"/><ellipse cx=\"59.0\" cy=\"34.699999999999996\" rx=\"1.35\" ry=\"1\" fill=\"#061033\" transform=\"rotate(-20 59.0 34.699999999999996)\"/><path d=\"M60.25 34.699999999999996L60.25 29.199999999999996\" stroke=\"#061033\" stroke-width=\"0.4\" stroke-linecap=\"round\" fill=\"none\"/><ellipse cx=\"64.0\" cy=\"33.599999999999994\" rx=\"1.35\" ry=\"1\" fill=\"#061033\" transform=\"rotate(-20 64.0 33.599999999999994)\"/><path d=\"M65.25 33.599999999999994L65.25 28.099999999999994\" stroke=\"#061033\" stroke-width=\"0.4\" stroke-linecap=\"round\" fill=\"none\"/><ellipse cx=\"69.0\" cy=\"32.5\" rx=\"1.35\" ry=\"1\" fill=\"#061033\" transform=\"rotate(-20 69.0 32.5)\"/><path d=\"M70.25 32.5L70.25 27.0\" stroke=\"#061033\" stroke-width=\"0.4\" stroke-linecap=\"round\" fill=\"none\"/><ellipse cx=\"76.5\" cy=\"31.4\" rx=\"1.35\" ry=\"1\" fill=\"#061033\" transform=\"rotate(-20 76.5 31.4)\"/><path d=\"M77.75 31.4L77.75 25.9\" stroke=\"#061033\" stroke-width=\"0.4\" stroke-linecap=\"round\" fill=\"none\"/><ellipse cx=\"81.5\" cy=\"32.5\" rx=\"1.35\" ry=\"1\" fill=\"#061033\" transform=\"rotate(-20 81.5 32.5)\"/><path d=\"M82.75 32.5L82.75 27.0\" stroke=\"#061033\" stroke-width=\"0.4\" stroke-linecap=\"round\" fill=\"none\"/><ellipse cx=\"86.5\" cy=\"33.599999999999994\" rx=\"1.35\" ry=\"1\" fill=\"#061033\" transform=\"rotate(-20 86.5 33.599999999999994)\"/><path d=\"M87.75 33.599999999999994L87.75 28.099999999999994\" stroke=\"#061033\" stroke-width=\"0.4\" stroke-linecap=\"round\" fill=\"none\"/><ellipse cx=\"91.5\" cy=\"34.699999999999996\" rx=\"1.35\" ry=\"1\" fill=\"#061033\" transform=\"rotate(-20 91.5 34.699999999999996)\"/><path d=\"M92.75 34.699999999999996L92.75 29.199999999999996\" stroke=\"#061033\" stroke-width=\"0.4\" stroke-linecap=\"round\" fill=\"none\"/><ellipse cx=\"99.0\" cy=\"33.599999999999994\" rx=\"1.35\" ry=\"1\" fill=\"#061033\" transform=\"rotate(-20 99.0 33.599999999999994)\"/><path d=\"M100.25 33.599999999999994L100.25 28.099999999999994\" stroke=\"#061033\" stroke-width=\"0.4\" stroke-linecap=\"round\" fill=\"none\"/><ellipse cx=\"104.0\" cy=\"34.699999999999996\" rx=\"1.35\" ry=\"1\" fill=\"#061033\" transform=\"rotate(-20 104.0 34.699999999999996)\"/><path d=\"M105.25 34.699999999999996L105.25 29.199999999999996\" stroke=\"#061033\" stroke-width=\"0.4\" stroke-linecap=\"round\" fill=\"none\"/><ellipse cx=\"109.0\" cy=\"35.25\" rx=\"1.35\" ry=\"1\" fill=\"#061033\" transform=\"rotate(-20 109.0 35.25)\"/><path d=\"M110.25 35.25L110.25 29.75\" stroke=\"#061033\" stroke-width=\"0.4\" stroke-linecap=\"round\" fill=\"none\"/><ellipse cx=\"114.0\" cy=\"35.8\" rx=\"1.35\" ry=\"1\" fill=\"#FF8A6B\" transform=\"rotate(-20 114.0 35.8)\"/><path d=\"M115.25 35.8L115.25 30.299999999999997\" stroke=\"#FF8A6B\" stroke-width=\"0.4\" stroke-linecap=\"round\" fill=\"none\"/><text x=\"106\" y=\"44\" text-anchor=\"middle\" font-family=\"Bricolage Grotesque,sans-serif\" font-weight=\"700\" font-size=\"3.6\" fill=\"#061033\">Acaba en do</text>"
+  }
+ },
+ "leer-en-voz-alta-con-nativos": {
+  "lead": "Antes de leer un texto en voz alta, las parejas buscan en Forvo cómo dicen los nativos las palabras difíciles y las ensayan.",
+  "obj": [
+   "Pronunciar diez palabras difíciles de un texto.",
+   "Notar diferencias entre acentos.",
+   "Leer un texto en voz alta con más seguridad."
+  ],
+  "mat": [
+   "Un dispositivo por pareja",
+   "Auriculares",
+   "El texto impreso con diez palabras subrayadas",
+   "Ordenador y proyector"
+  ],
+  "prep": [
+   "Elige un texto de 80 a 100 palabras.",
+   "Subraya diez palabras difíciles, con algún nombre propio.",
+   "Usad Forvo sin registraros: la guía del INTEF solo da en verde esa opción."
+  ],
+  "pasos": [
+   [
+    [
+     "Leen en voz baja las diez palabras.",
+     "Marcan cómo creen que se pronuncian."
+    ],
+    "¿Cómo crees que suena?"
+   ],
+   [
+    [
+     "Buscan cada palabra en Forvo.",
+     "La oyen dicha por dos hablantes y la repiten.",
+     "Corrigen su marca si fallaron."
+    ],
+    "Escucha y repite."
+   ],
+   [
+    [
+     "Proyecta una palabra con varias pronunciaciones.",
+     "Pregunta en qué cambian."
+    ],
+    "¿En qué cambian?"
+   ],
+   [
+    [
+     "Leen el texto por turnos.",
+     "Quien escucha marca las palabras que suenan raras.",
+     "Vuelven a ellas."
+    ],
+    "Marca lo que suena raro."
+   ],
+   [
+    [
+     "Varias parejas leen el texto entero.",
+     "La clase dice qué palabra ha mejorado más."
+    ],
+    "¿Qué palabra ha mejorado más?"
+   ]
+  ],
+  "bien": "La sesión ha salido bien si la lectura final suena mejor que el primer ensayo.",
+  "obs": [
+   "Corrige su marca tras escuchar.",
+   "Repite la palabra como la ha oído.",
+   "Lee el texto entero sin pararse en las palabras difíciles."
+  ],
+  "div": [
+   "Reduce la lista a cinco palabras para quien lo necesite.",
+   "Quien acabe antes busca otra pronunciación de la misma palabra."
+  ],
+  "wifi": "Pronuncia tú las palabras y que las repitan en eco. Después ensayan igual.",
+  "otra": "Sirve para los nombres propios de un tema de historia o los topónimos de un mapa.",
+  "rub": {
+   "curso": "1.º y 2.º ESO (Lengua Extranjera)",
+   "nota": "No es para poner nota. Escucha el ensayo y la lectura final.",
+   "niv": [
+    "Está empezando",
+    "En proceso",
+    "Lo consigue"
+   ],
+   "filas": [
+    [
+     "Pronuncia",
+     [
+      "217",
+      "Lengua Extranjera",
+      "Cursos primero y segundo",
+      "2.1"
+     ],
+     [
+      "Lee con muchas pausas y fallos.",
+      "Pronuncia bien la mayoría de las palabras.",
+      "Lee el texto con fluidez y buena pronunciación."
+     ]
+    ],
+    [
+     "Revisa",
+     [
+      "217",
+      "Lengua Extranjera",
+      "Cursos primero y segundo",
+      "2.3"
+     ],
+     [
+      "No corrige sus marcas.",
+      "Corrige algunas tras escuchar.",
+      "Corrige y ensaya hasta que le sale."
+     ]
+    ]
+   ]
+  },
+  "dib": {
+   "rot": "Mi marca y lo que oyen",
+   "svg": "<rect x=\"4\" y=\"3\" width=\"114\" height=\"40\" rx=\"1.4\" fill=\"#fff\" stroke=\"#061033\" stroke-width=\"0.5\"/><text x=\"9\" y=\"9.5\" text-anchor=\"start\" font-family=\"Bricolage Grotesque,sans-serif\" font-weight=\"700\" font-size=\"3.6\" fill=\"#061033\">Palabra</text><text x=\"50\" y=\"9.5\" text-anchor=\"start\" font-family=\"Bricolage Grotesque,sans-serif\" font-weight=\"700\" font-size=\"3.6\" fill=\"#061033\">Cómo creo que suena</text><text x=\"92\" y=\"9.5\" text-anchor=\"start\" font-family=\"Bricolage Grotesque,sans-serif\" font-weight=\"700\" font-size=\"3.6\" fill=\"#061033\">Tras oírla</text><path d=\"M7 12L115 12\" stroke=\"#061033\" stroke-width=\"0.5\" stroke-linecap=\"round\" fill=\"none\"/><text x=\"9\" y=\"19.5\" text-anchor=\"start\" font-family=\"Alegreya Sans,sans-serif\" font-weight=\"700\" font-size=\"3.8\" fill=\"#061033\">island</text><text x=\"50\" y=\"19.5\" text-anchor=\"start\" font-family=\"Alegreya Sans,sans-serif\" font-weight=\"700\" font-size=\"3.8\" fill=\"#061033\">is-land</text><path d=\"M50 18.2L62.25  18.2\" stroke=\"#FF8A6B\" stroke-width=\"0.6\" stroke-linecap=\"round\" fill=\"none\"/><rect x=\"91\" y=\"15.5\" width=\"17.700000000000003\" height=\"5.2\" rx=\"2.6\" fill=\"#FFE1D8\" stroke=\"#061033\" stroke-width=\"0.4\"/><text x=\"92.5\" y=\"19.5\" text-anchor=\"start\" font-family=\"Alegreya Sans,sans-serif\" font-weight=\"700\" font-size=\"3.8\" fill=\"#061033\">ai-land</text><path d=\"M7 22.9L115 22.9\" stroke=\"#061033\" stroke-width=\"0.3\" stroke-linecap=\"round\" fill=\"none\" stroke-dasharray=\"1.2 1.4\"/><text x=\"9\" y=\"28.0\" text-anchor=\"start\" font-family=\"Alegreya Sans,sans-serif\" font-weight=\"700\" font-size=\"3.8\" fill=\"#061033\">Leicester</text><text x=\"50\" y=\"28.0\" text-anchor=\"start\" font-family=\"Alegreya Sans,sans-serif\" font-weight=\"700\" font-size=\"3.8\" fill=\"#061033\">lei-ces-ter</text><path d=\"M50 26.7L69.25  26.7\" stroke=\"#FF8A6B\" stroke-width=\"0.6\" stroke-linecap=\"round\" fill=\"none\"/><rect x=\"91\" y=\"24.0\" width=\"17.700000000000003\" height=\"5.2\" rx=\"2.6\" fill=\"#FFE1D8\" stroke=\"#061033\" stroke-width=\"0.4\"/><text x=\"92.5\" y=\"28.0\" text-anchor=\"start\" font-family=\"Alegreya Sans,sans-serif\" font-weight=\"700\" font-size=\"3.8\" fill=\"#061033\">les-ter</text><path d=\"M7 31.4L115 31.4\" stroke=\"#061033\" stroke-width=\"0.3\" stroke-linecap=\"round\" fill=\"none\" stroke-dasharray=\"1.2 1.4\"/><text x=\"9\" y=\"36.5\" text-anchor=\"start\" font-family=\"Alegreya Sans,sans-serif\" font-weight=\"700\" font-size=\"3.8\" fill=\"#061033\">Worcester</text><text x=\"50\" y=\"36.5\" text-anchor=\"start\" font-family=\"Alegreya Sans,sans-serif\" font-weight=\"700\" font-size=\"3.8\" fill=\"#061033\">wor-ces-ter</text><path d=\"M50 35.2L69.25  35.2\" stroke=\"#FF8A6B\" stroke-width=\"0.6\" stroke-linecap=\"round\" fill=\"none\"/><rect x=\"91\" y=\"32.5\" width=\"17.700000000000003\" height=\"5.2\" rx=\"2.6\" fill=\"#FFE1D8\" stroke=\"#061033\" stroke-width=\"0.4\"/><text x=\"92.5\" y=\"36.5\" text-anchor=\"start\" font-family=\"Alegreya Sans,sans-serif\" font-weight=\"700\" font-size=\"3.8\" fill=\"#061033\">wus-ter</text>"
+  }
+ },
+ "circuito-por-estaciones": {
+  "lead": "Los equipos pasan por cuatro estaciones con el temporizador de Classroomscreen a la vista. El selector al azar decide dónde empieza cada uno.",
+  "obj": [
+   "Practicar botes, equilibrio, lanzamientos y saltos.",
+   "Turnarse en el equipo: uno hace, otro cuenta y otro anima.",
+   "Decir en qué ha mejorado."
+  ],
+  "mat": [
+   "Portátil o pantalla que se vea desde la pista",
+   "Balones, bancos, aros y cuerdas",
+   "Petos o cartulinas de colores"
+  ],
+  "prep": [
+   "Abre Classroomscreen sin registrarte.",
+   "Pon un temporizador de cuatro minutos.",
+   "Pon el selector al azar con los colores de los equipos, sin nombres.",
+   "Monta las cuatro estaciones antes de que lleguen."
+  ],
+  "pasos": [
+   [
+    [
+     "Movilidad y carrera suave.",
+     "Enseña cada estación con un ejemplo."
+    ],
+    "Mira cómo se hace."
+   ],
+   [
+    [
+     "Lanza el selector al azar.",
+     "Cada equipo va a su primera estación."
+    ],
+    "¿Dónde empezamos?"
+   ],
+   [
+    [
+     "Cuatro rondas de cuatro minutos.",
+     "Dos minutos para cambiar.",
+     "Uno hace, otro cuenta y otro anima. Cambian de papel."
+    ],
+    "Mira el reloj y cambia."
+   ],
+   [
+    [
+     "Estiramientos.",
+     "Cada equipo dice en qué estación ha mejorado y qué le ha costado."
+    ],
+    "¿Dónde has mejorado?"
+   ]
+  ],
+  "bien": "La sesión ha salido bien si todos los equipos pasan por las cuatro estaciones sin esperas.",
+  "obs": [
+   "Cambia de estación a tiempo.",
+   "Hace su papel en el equipo.",
+   "Dice en qué ha mejorado."
+  ],
+  "div": [
+   "Cada estación tiene una versión más fácil y otra más difícil.",
+   "Quien no pueda hacer una estación cuenta o anima."
+  ],
+  "wifi": "Cuenta tú los minutos en voz alta y sortea con papeles de colores.",
+  "otra": "En el tercer ciclo, que cada equipo diseñe una estación nueva.",
+  "rub": {
+   "curso": "3.º y 4.º de Primaria (Educación Física)",
+   "nota": "No es para poner nota. Observa a cada equipo en las estaciones.",
+   "niv": [
+    "Está empezando",
+    "En proceso",
+    "Lo consigue"
+   ],
+   "filas": [
+    [
+     "Se prepara",
+     [
+      "157",
+      "Educación Física",
+      "Segundo ciclo",
+      "1.2"
+     ],
+     [
+      "Empieza sin calentar.",
+      "Calienta si se le recuerda.",
+      "Calienta y estira por su cuenta."
+     ]
+    ],
+    [
+     "Decide",
+     [
+      "157",
+      "Educación Física",
+      "Segundo ciclo",
+      "2.2"
+     ],
+     [
+      "Repite siempre lo mismo.",
+      "Prueba una forma distinta.",
+      "Elige la forma que mejor le sale."
+     ]
+    ],
+    [
+     "Respeta",
+     [
+      "157",
+      "Educación Física",
+      "Segundo ciclo",
+      "3.2"
+     ],
+     [
+      "Le cuesta esperar su turno.",
+      "Respeta los turnos con ayuda.",
+      "Respeta los turnos y anima a su equipo."
+     ]
+    ]
+   ]
+  },
+  "dib": {
+   "rot": "Cuatro estaciones y un reloj",
+   "svg": "<rect x=\"48\" y=\"12\" width=\"26\" height=\"22\" rx=\"1.4\" fill=\"#061033\" stroke=\"#061033\" stroke-width=\"0\"/><text x=\"61\" y=\"27\" text-anchor=\"middle\" font-family=\"Bricolage Grotesque,sans-serif\" font-weight=\"700\" font-size=\"8\" fill=\"#fff\">4:00</text><rect x=\"6\" y=\"4\" width=\"30\" height=\"14\" rx=\"1.4\" fill=\"#FFE1D8\" stroke=\"#061033\" stroke-width=\"0.5\"/><text x=\"21\" y=\"12.6\" text-anchor=\"middle\" font-family=\"Bricolage Grotesque,sans-serif\" font-weight=\"700\" font-size=\"3.8\" fill=\"#061033\">Botes</text><rect x=\"86\" y=\"4\" width=\"30\" height=\"14\" rx=\"1.4\" fill=\"#9FB3FF\" stroke=\"#061033\" stroke-width=\"0.5\"/><text x=\"101\" y=\"12.6\" text-anchor=\"middle\" font-family=\"Bricolage Grotesque,sans-serif\" font-weight=\"700\" font-size=\"3.8\" fill=\"#061033\">Equilibrio</text><rect x=\"6\" y=\"28\" width=\"30\" height=\"14\" rx=\"1.4\" fill=\"#9FB3FF\" stroke=\"#061033\" stroke-width=\"0.5\"/><text x=\"21\" y=\"36.6\" text-anchor=\"middle\" font-family=\"Bricolage Grotesque,sans-serif\" font-weight=\"700\" font-size=\"3.8\" fill=\"#061033\">Lanzamientos</text><rect x=\"86\" y=\"28\" width=\"30\" height=\"14\" rx=\"1.4\" fill=\"#FFE1D8\" stroke=\"#061033\" stroke-width=\"0.5\"/><text x=\"101\" y=\"36.6\" text-anchor=\"middle\" font-family=\"Bricolage Grotesque,sans-serif\" font-weight=\"700\" font-size=\"3.8\" fill=\"#061033\">Saltos</text><path d=\"M37 11C44 9 46 12 48 15\" stroke=\"#061033\" stroke-width=\"0.5\" stroke-linecap=\"round\" fill=\"none\" stroke-dasharray=\"1.2 1.4\"/><path d=\"M85 11C78 9 76 12 74 15\" stroke=\"#061033\" stroke-width=\"0.5\" stroke-linecap=\"round\" fill=\"none\" stroke-dasharray=\"1.2 1.4\"/><path d=\"M37 35C44 37 46 34 48 31\" stroke=\"#061033\" stroke-width=\"0.5\" stroke-linecap=\"round\" fill=\"none\" stroke-dasharray=\"1.2 1.4\"/><path d=\"M85 35C78 37 76 34 74 31\" stroke=\"#061033\" stroke-width=\"0.5\" stroke-linecap=\"round\" fill=\"none\" stroke-dasharray=\"1.2 1.4\"/>"
+  }
  }
 }
