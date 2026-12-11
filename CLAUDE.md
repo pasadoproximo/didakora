@@ -47,8 +47,9 @@ La antigua dirección pasadoproximo.github.io/didakora/ redirige sola al dominio
   cada `fu.url` en cada ciclo. Primera: NotebookLM (23-10-2026).
   «Para saber más» (bajo «Ir a…»): `faq=[dict(p, r, url, fuente, fecha)]` en `fichas.py` (`saber_mas()`), de 3 a 5 preguntas que
   no repiten la Ficha rápida, cada una con su fuente oficial y fecha. Desde el 11-12-2026 las llevan todas: el build dice al acabar cuántas y cuáles no. También se para si hay una coma antes de «y» en `tools.js` o `fichas.py`. `python _build/comprobar_enlaces.py --fuentes` prueba además las fuentes `fu` y `faq` de las fichas. Para saber cuáles faltan: `python -c "import sys;sys.path.insert(0,'_build');import fichas;print([k for k,v in fichas.F.items() if not v.get('faq')])"`. Las altas nuevas las traen propuestas por el Coordinador y aprobadas por Jorge.
-- SEO y GEO (todo generado por `build.py`, no editar a mano): título de cada ficha «Nombre: qué es y para qué sirve en clase ·
-  Didákora» (`titulo_ficha()`); datos estructurados JSON-LD en cada página (`ld_html()`: web, Jorge, ficha con la herramienta como
+- SEO y GEO (todo generado por `build.py`, no editar a mano): título de cada ficha «Nombre: qué es y cómo se usa en clase», sin «· Didákora» y de 60 letras como mucho (`titulo_buscador()`,
+  11-12-2026). Descripción con qué es, la cuenta, la etapa y lo que trae la ficha (`descripcion_buscador()`, frase corta a mano en `QCORTO` si la primera de «Qué es» no deja sitio).
+  Categorías con `CAT_SEO`, alternativas con el número delante; datos estructurados JSON-LD en cada página (`ld_html()`: web, Jorge, ficha con la herramienta como
   `Thing` (no `SoftwareApplication`: Google exige precio o valoraciones, que no tenemos), preguntas con `FAQPage`, categorías, posts y «Sobre mí»); `sitemap.xml` con `lastmod` y `llms.txt`.
   Migas de pan solo en los datos estructurados (`migas()`: fichas, categorías y posts; no se ven). Tarjeta al compartir completa en
   `head()` (`og:url`, `og:site_name`, `og:locale`, `twitter:image`, `max-image-preview:large`). Cada ficha tiene su imagen para

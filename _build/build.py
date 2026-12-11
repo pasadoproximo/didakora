@@ -60,6 +60,17 @@ CATS = [
  ("bancos-de-recursos", "Bancos de recursos e imágenes", "Situaciones de aprendizaje, formación, imágenes y recursos abiertos.", "recursos"),
 ]
 CAT = {c[0]: c for c in CATS}
+# PROPUESTA (11-12-2026): títulos de categoría para buscadores, con lo que se teclea («herramientas para…», «apps de…») y el número
+CAT_SEO = {"participar-y-repasar": "Herramientas para hacer cuestionarios y juegos en clase",
+           "crear-y-presentar": "Herramientas para crear presentaciones, vídeo y audio",
+           "colaborar-y-organizar": "Murales, mapas mentales y pizarras digitales para clase",
+           "explorar-por-materias": "Herramientas por materias: Historia, Ciencias, Idiomas…",
+           "programacion-y-diseno-3d": "Programación por bloques y diseño 3D en clase",
+           "inteligencia-artificial": "Inteligencia artificial para docentes y para el aula",
+           "evaluacion-y-seguimiento": "Herramientas para evaluar: formularios, rúbricas e insignias",
+           "gestion-del-aula": "Gestión del aula y comunicación con las familias",
+           "aulas-virtuales": "Aulas virtuales: Classroom, Teams, Moodle y otras",
+           "bancos-de-recursos": "Bancos de recursos e imágenes libres para clase"}
 # texto corto de las tarjetas de categoría (la página de cada categoría usa el largo)
 CORTO = {"participar-y-repasar": "Cuestionarios y juegos", "crear-y-presentar": "Presentaciones, vídeo y audio",
          "colaborar-y-organizar": "Murales, mapas y pizarras", "explorar-por-materias": "Historia, Ciencias, Idiomas, Música…",
@@ -206,6 +217,45 @@ def descripcion(q):
         d += " " + x
     if len(d) < 70 and len(fr) > 1: d = q
     return d if len(d) <= 165 else d[:158].rsplit(" ", 1)[0].rstrip(",:") + "…"
+def titulo_buscador(t, nm, alias):
+    # PROPUESTA (11-12-2026): corto para que no se corte (Google ya pone «Didákora» encima) y con el nombre anterior si lo hay
+    n = f"{nm} ({alias})" if alias and alias.startswith("antes") else nm
+    for tit in (f"{n}: qué es y cómo se usa en clase", f"{nm}: qué es y cómo se usa en clase", f"{nm}: qué es"):
+        if len(tit) <= 60: return tit
+    return tit
+def y_lista(xs): return xs[0] if len(xs) == 1 else ", ".join(xs[:-1]) + " y " + xs[-1]
+# «Qué es» corto, solo para buscadores, en las fichas cuya primera frase no deja sitio a la cuenta ni a la etapa (11-12-2026)
+QCORTO = {"codeorg": "Code.org ofrece cursos gratuitos de programación por niveles, con actividades de una hora",
+          "jclic": "JClic son programas libres de la Generalitat de Cataluña para crear y hacer actividades educativas",
+          "matesgg": "MatesGG es el espacio de matemáticas con GeoGebra de la FESPM, el INTEF y el CIEM",
+          "readua": "El banco REA de la Junta de Andalucía ofrece situaciones de aprendizaje completas con enfoque DUA",
+          "snap": "Snap! es un lenguaje de programación por bloques de Berkeley, como Scratch pero más avanzado",
+          "loop": "Microsoft Loop es un espacio de trabajo compartido con tareas, tablas y notas en tiempo real",
+          "phet": "PhET ofrece simulaciones gratuitas de física, química, biología y matemáticas, en español"}
+def descripcion_buscador(t, f):
+    """PROPUESTA (11-12-2026): frases cortas que deciden el clic. Qué es (la primera idea de «Qué es»), qué cuenta hace falta,
+    para qué etapa (solo las del alumnado) y qué trae la ficha. Si pasa de 160 letras, sale primero lo que trae la ficha."""
+    q = (QCORTO.get(t["id"]) or re.split(r"(?<=[.]) ", f["q"])[0]).rstrip(".")
+    if len(q) > 130 and 40 < len(q.split(":")[0]) <= 130: q = q.split(":")[0]   # «X es…: detalle» → sin el detalle; si no, la frase entera
+    aula = t["s"] == "aula"
+    cta = (t["cta"] if aula else f.get("cta", "")).rstrip(".")
+    if aula and re.match(r"No necesita", cta): cuenta = "El alumnado no necesita cuenta" + cta[len("No necesita"):]
+    elif re.match(r"No necesita", cta): cuenta = "Sin cuenta" + cta[len("No necesita"):]
+    elif re.match(r"Cuenta", cta): cuenta = "Necesita " + cta[0].lower() + cta[1:]
+    elif cta: cuenta = "Cuenta: " + cta[0].lower() + cta[1:]
+    else: cuenta = ""
+    et = ""
+    if aula:
+        et = "Para todas las etapas" if len(t["et"]) == 3 else "Para " + y_lista([{"I": "Infantil", "P": "Primaria", "S": "ESO y Bachillerato"}[e] for e in t["et"]])
+        et = et.replace("Primaria y ESO y Bachillerato", "Primaria, ESO y Bachillerato")
+    trae = (["vídeo"] if t["id"] in VIDEOS else []) + (["preguntas frecuentes"] if f.get("faq") else []) + ["alternativas"]
+    piezas = [q + ".", (cuenta + ".") if cuenta else "", (et + ".") if et else "", "Con " + y_lista(trae) + "."]
+    if len(" ".join(x for x in piezas if x)) > 160: piezas[3] = "Con " + y_lista([x for x in trae if x != "preguntas frecuentes"]) + "."
+    if len(" ".join(x for x in piezas if x)) > 160: piezas[3] = ""
+    if len(" ".join(x for x in piezas if x)) > 160: piezas[2] = ""
+    if len(" ".join(x for x in piezas if x)) > 160: piezas[1] = ""
+    d = " ".join(x for x in piezas if x)
+    return d if len(d) <= 160 else descripcion(f["q"])
 def titulo_ficha(nm):
     # título para buscadores: lo que buscan los docentes («qué es», «para qué sirve en clase»); sin «!:» en Kahoot!
     return f'{nm}{" " if nm.endswith(("!", "?")) else ": "}{"Q" if nm.endswith(("!", "?")) else "q"}ué es y para qué sirve en clase · Didákora'
@@ -475,7 +525,7 @@ def categorias():
  {blocks}
  <section class="sec others" aria-labelledby="h-otras"><h2 id="h-otras">Otras categorías</h2><div class="oc">{others}</div></section>
 </main>'''
-        write(f"categorias/{c[0]}/index.html", head(f"{c[1]} · Didákora", f"{c[2]} {len(ts)} herramientas revisadas en {mes_revision()}.", f"/categorias/{c[0]}/", "categorias", ld=[{"@type": "CollectionPage", "name": c[1], "url": f"{WEB}/categorias/{c[0]}/", "isPartOf": {"@id": SITIO["@id"]}, "mainEntity": {"@type": "ItemList", "numberOfItems": len(ts), "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": f"{WEB}/{x['id']}/", "name": split_name(x["n"])[0]} for i, x in enumerate(ts)]}}, migas(("Inicio", "/"), ("Categorías", "/categorias/"), (c[1], f"/categorias/{c[0]}/"))]) + body + foot())
+        write(f"categorias/{c[0]}/index.html", head(f"{CAT_SEO[c[0]]}", f"{len(ts)} herramientas revisadas a mano: {c[2][0].lower() + c[2][1:]}", f"/categorias/{c[0]}/", "categorias", ld=[{"@type": "CollectionPage", "name": c[1], "url": f"{WEB}/categorias/{c[0]}/", "isPartOf": {"@id": SITIO["@id"]}, "mainEntity": {"@type": "ItemList", "numberOfItems": len(ts), "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": f"{WEB}/{x['id']}/", "name": split_name(x["n"])[0]} for i, x in enumerate(ts)]}}, migas(("Inicio", "/"), ("Categorías", "/categorias/"), (c[1], f"/categorias/{c[0]}/"))]) + body + foot())
 
 # ---------------------------------------------------------------- compartir (fila de iconos, como en los periódicos)
 # Enlaces normales (funcionan sin JavaScript) y un botón que copia el enlace (`data-copia`, en didakora.js).
@@ -801,7 +851,7 @@ def ficha(t):
     con_og = os.path.exists(os.path.join(H, "og", t["id"] + ".png"))
     if con_og: pagina["primaryImageOfPage"] = {"@type": "ImageObject", "url": f'{WEB}/og/{t["id"]}.png', "width": 1200, "height": 630}
     ld = [pagina, migas(("Inicio", "/"), (c[1], f"/categorias/{c[0]}/"), (nm, f'/{t["id"]}/'))] + ([{"@type": "FAQPage", "url": f'{WEB}/{t["id"]}/#h-faq', "mainEntity": [{"@type": "Question", "name": x["p"], "acceptedAnswer": {"@type": "Answer", "text": x["r"]}} for x in f["faq"]]}] if f.get("faq") else [])
-    write(f'{t["id"]}/index.html', head(titulo_ficha(nm), descripcion(f["q"]), f'/{t["id"]}/', ld=ld,
+    write(f'{t["id"]}/index.html', head(titulo_buscador(t, nm, alias), descripcion_buscador(t, f), f'/{t["id"]}/', ld=ld,
           img=f'{WEB}/og/{t["id"]}.png' if con_og else None, img_alt=f"{nm}: qué es y para qué sirve en clase. Ficha de Didákora" if con_og else "") + body + foot())
 
 
@@ -895,7 +945,7 @@ def alternativas():
         ld = [migas(("Inicio", "/"), ("Alternativas", "/alternativas/"), (nm, f"/alternativas/{i}/")),
               {"@type": "ItemList", "name": f"Alternativas a {nm}", "itemListElement": [{"@type": "ListItem", "position": k + 1, "name": split_name(BYID[a]["n"])[0], "url": f"{WEB}/{a}/"} for k, (a, x) in enumerate(alts)]}]
         nombres = ", ".join(split_name(BYID[a]["n"])[0] for a, x in alts[:-1]) + " y " + split_name(BYID[alts[-1][0]]["n"])[0]
-        write(f"alternativas/{i}/index.html", head(f"Alternativas a {nm} para clase · Didákora", f"{nombres}: cuándo conviene cada una en lugar de {nm}, con sus dispositivos y su cuenta.", f"/alternativas/{i}/", ld=ld) + body + foot())
+        write(f"alternativas/{i}/index.html", head(f"{len(alts)} alternativas a {nm} y cuándo elegir cada una", f"{nombres}: cuándo conviene cada una en lugar de {nm}, qué dispositivos piden y si el alumnado necesita cuenta.", f"/alternativas/{i}/", ld=ld) + body + foot())
         cards += (f'<a class="al-c" href="{B}/alternativas/{i}/"><span class="lg">{logo(t, 30)}</span><span class="al-ct"><small>Alternativas a</small><b>{esc(nm)}</b></span>'
                   f'<span class="al-cl">{"".join(logo(BYID[a], 20) for a, x in alts[:4])}</span></a>')
     body = f'''
@@ -920,7 +970,7 @@ def colecciones():
 </main>'''
         ld = [migas(("Inicio", "/"), ("Colecciones", "/colecciones/"), (c["t"], f'/colecciones/{c["slug"]}/')),
               {"@type": "ItemList", "name": c["t"], "itemListElement": [{"@type": "ListItem", "position": n + 1, "name": split_name(t["n"])[0], "url": f'{WEB}/{t["id"]}/'} for n, (t, x) in enumerate(ts)]}]
-        write(f'colecciones/{c["slug"]}/index.html', head(f'{c["t"]}: herramientas para clase · Didákora', f'{c["d"]} {len(ts)} herramientas elegidas y por qué.', f'/colecciones/{c["slug"]}/', ld=ld) + body + foot())
+        write(f'colecciones/{c["slug"]}/index.html', head(f'{c["t"]}: {len(ts)} herramientas' + ("" if "clase" in c["t"].lower() else " para clase"), f'{c["d"]} {len(ts)} herramientas elegidas y por qué.', f'/colecciones/{c["slug"]}/', ld=ld) + body + foot())
         cards += (f'<a class="co-c" href="{B}/colecciones/{c["slug"]}/"><i aria-hidden="true">{k:02d}</i><span class="co-t"><b>{esc(c["t"])}</b><small>{esc(c["s"])}</small></span>'
                   f'<span class="co-g">{"".join(logo(t, 22) for t, x in ts[:5])}</span></a>')
     body = f'''
