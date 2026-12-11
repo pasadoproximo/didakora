@@ -2,7 +2,7 @@
 
 > Catálogo de herramientas digitales para docentes de Infantil, Primaria, Secundaria y Bachillerato en España. Cada ficha explica qué es la herramienta, para qué sirve en clase, en qué dispositivos funciona, si pide cuenta y la edad mínima cuando sus condiciones la indican. La hace Jorge Delgado Aguilera, profesor de Geografía e Historia y diseñador de materiales educativos digitales. Un equipo de agentes de IA le propone cambios y él los comprueba antes de publicarlos.
 
-Herramientas: 185. Última revisión: diciembre de 2026.
+Herramientas: 199. Última revisión: diciembre de 2026.
 
 ## Páginas principales
 
@@ -64,6 +64,7 @@ Cuestionarios, juegos y concursos para participar en clase y repasar.
 - [TypingClub](https://didakora.es/typingclub/): TypingClub es una plataforma para aprender mecanografía con lecciones guiadas, de la posición de los dedos a la escritura de textos.
 - [Cerebriti](https://didakora.es/cerebriti/): Cerebriti es una plataforma española de juegos educativos que crea su propia comunidad de usuarios.
 - [GCompris](https://didakora.es/gcompris/): GCompris es un programa con más de cien actividades educativas para niños de 2 a 10 años: letras, números, colores, el reloj o la lógica.
+- [Cyberscouts](https://didakora.es/cyberscouts/): Cyberscouts es un juego de INCIBE para aprender ciberseguridad jugando, pensado para que jueguen tanto los hijos como los padres.
 
 ## Crear y presentar
 
@@ -99,6 +100,9 @@ Presentaciones, vídeo, audio, cómic y publicaciones del alumnado y del docente
 - [PicsArt](https://didakora.es/picsart/): PicsArt es un editor de imágenes para móvil y web.
 - [ARASAAC](https://didakora.es/arasaac/): ARASAAC es el centro aragonés de comunicación aumentativa y alternativa, del Gobierno de Aragón.
 - [Calibre](https://didakora.es/calibre/): Calibre es un programa libre para gestionar libros electrónicos.
+- [Lumi](https://didakora.es/lumi/): Lumi es un editor de escritorio para crear contenido H5P, el formato abierto de los vídeos con preguntas, los cuestionarios o las presentaciones interactivas.
+- [Ardora](https://didakora.es/ardora/): Ardora es un programa para que el docente cree sus propios contenidos web sin saber de diseño ni de programación.
+- [Pictotraductor](https://didakora.es/pictotraductor/): Pictotraductor es un proyecto de la Fundación Pictoaplicaciones para comunicarse con personas que se expresan mejor con imágenes que con el lenguaje oral.
 
 ## Colaborar y organizar
 
@@ -130,6 +134,7 @@ Herramientas propias de Geografía e Historia, Ciencias, Idiomas, Educación Fí
 - [KGeography](https://didakora.es/kgeography/): KGeography es un programa libre para aprender geografía jugando.
 - [Ancient Earth](https://didakora.es/ancientearth/): Ancient Earth es un globo interactivo que muestra la posición de los continentes en distintos momentos de la historia de la Tierra.
 - [Atlas Didáctico del IGN](https://didakora.es/atlasign/): El Atlas Didáctico es un recurso educativo abierto del Instituto Geográfico Nacional.
+- [GeoSapiens](https://didakora.es/geosapiens/): GeoSapiens es un juego de mapas interactivos del Instituto Geográfico Nacional para estudiar la geografía física y política.
 - [GeoGebra](https://didakora.es/geogebra/): GeoGebra es una aplicación de matemáticas dinámicas que une geometría, álgebra, funciones, estadística y cálculo.
 - [Desmos](https://didakora.es/desmos/): Desmos reúne calculadoras gráfica, geométrica y científica en línea.
 - [PhET](https://didakora.es/phet/): PhET, de la Universidad de Colorado, ofrece simulaciones interactivas y gratuitas de física, química, biología y matemáticas, traducidas al español.
@@ -147,6 +152,12 @@ Herramientas propias de Geografía e Historia, Ciencias, Idiomas, Educación Fí
 - [Seeing Theory](https://didakora.es/seeingtheory/): Seeing Theory, que en español se llama Viendo la Teoría, es una introducción visual a la probabilidad y la estadística creada en la Universidad de Brown.
 - [Biomodel](https://didakora.es/biomodel/): Biomodel es una web de la Universidad de Alcalá con modelos moleculares en 3D para estudiar la estructura de las biomoléculas: glúcidos, lípidos, vitaminas, proteínas y ácidos nucleicos.
 - [Ptable](https://didakora.es/ptable/): Ptable es una tabla periódica interactiva, en español, que diseña y mantiene Michael Dayah.
+- [Pilas Bloques](https://didakora.es/pilasbloques/): Pilas Bloques es una aplicación para aprender a programar encajando bloques, creada en Argentina por la iniciativa Program.AR de la Fundación Sadosky.
+- [PSeInt](https://didakora.es/pseint/): PSeInt es un programa para dar los primeros pasos en programación con un pseudolenguaje en español, sin pelearse con la sintaxis de un lenguaje real.
+- [Gobstones](https://didakora.es/gobstones/): Gobstones es un lenguaje pensado para empezar a programar, creado en la Universidad Nacional de Quilmes, en Argentina.
+- [Sweet Home 3D](https://didakora.es/sweethome3d/): Sweet Home 3D es un programa de diseño de interiores para dibujar el plano de una casa y amueblarla.
+- [ChemCollective](https://didakora.es/chemcollective/): ChemCollective reúne recursos para enseñar y aprender química.
+- [KiCad](https://didakora.es/kicad/): KiCad es un conjunto de programas de código abierto para diseñar circuitos electrónicos.
 - [MuseScore](https://didakora.es/musescore/): MuseScore es un programa libre y gratuito para escribir, editar y reproducir partituras.
 - [TuxGuitar](https://didakora.es/tuxguitar/): TuxGuitar es un editor y reproductor libre de tablaturas de varias pistas, pensado para guitarra y bajo aunque admite otros instrumentos.
 - [Incredibox](https://didakora.es/incredibox/): Incredibox es una aplicación para crear música arrastrando sonidos sobre unos personajes animados.
@@ -159,6 +170,7 @@ Herramientas propias de Geografía e Historia, Ciencias, Idiomas, Educación Fí
 - [Krita](https://didakora.es/krita/): Krita es un programa profesional de pintura digital, libre y de código abierto, creado por artistas.
 - [GIMP](https://didakora.es/gimp/): GIMP es un editor de imágenes libre para retocar fotos, recortar, ajustar el color y hacer montajes por capas.
 - [Inkscape](https://didakora.es/inkscape/): Inkscape es un programa libre de diseño con gráficos vectoriales: las figuras se guardan como formas y no como píxeles, así que se pueden ampliar sin perder calidad.
+- [Pencil2D](https://didakora.es/pencil2d/): Pencil2D es un programa para hacer animación tradicional, dibujada a mano.
 - [LearnEnglish Kids](https://didakora.es/lekids/): LearnEnglish Kids es la web gratuita del British Council para niños de 5 a 12 años que aprenden inglés.
 - [LearnEnglish Teens](https://didakora.es/leteens/): LearnEnglish Teens es la web gratuita del British Council para estudiantes de 13 a 17 años que aprenden inglés.
 - [Write & Improve](https://didakora.es/writeimprove/): Write & Improve es una herramienta gratuita de la Universidad de Cambridge para practicar la escritura en inglés.
@@ -200,6 +212,7 @@ Asistentes y herramientas de IA para preparar clase y para el alumnado.
 - [SchoolAI](https://didakora.es/schoolai/): SchoolAI sirve para que el docente cree espacios de conversación con un tutor de inteligencia artificial que sigue sus reglas y límites.
 - [Snorkl](https://didakora.es/snorkl/): Snorkl pide al alumnado que explique su razonamiento en voz alta y con dibujos sobre una pizarra.
 - [LearningML](https://didakora.es/learningml/): LearningML es una plataforma educativa para entender cómo aprende una inteligencia artificial.
+- [Machine Learning for Kids](https://didakora.es/mlforkids/): Machine Learning for Kids es una web para descubrir cómo aprende una máquina construyendo algo con ella.
 - [Gemini](https://didakora.es/gemini/): Gemini es el asistente de inteligencia artificial de Google.
 - [NotebookLM](https://didakora.es/notebooklm/): NotebookLM es una herramienta de Google que responde solo a partir de los documentos que le subes: apuntes, artículos, la programación o un vídeo.
 - [Microsoft Copilot Chat](https://didakora.es/copilot/): Microsoft Copilot Chat es el asistente de inteligencia artificial de Microsoft.
@@ -275,6 +288,7 @@ Situaciones de aprendizaje, formación, imágenes y recursos abiertos.
 - [Profesor Productivo](https://didakora.es/profeprod/): Profesor Productivo es el proyecto de Guillermo Antón sobre inteligencia artificial para docentes.
 - [Blog de Rosa Liarte](https://didakora.es/rosaliarte/): El blog de Rosa Liarte, profesora de Geografía e Historia, comparte experiencias y recursos sobre tecnología y aprendizaje móvil en el aula.
 - [Academia Play](https://didakora.es/academiaplay/): Academia Play es un canal de divulgación en vídeo sobre Historia, Arte y Geografía, que también trata temas de actualidad.
+- [AseguraTIC](https://didakora.es/aseguratic/): AseguraTIC es la web del INTEF sobre la seguridad de los menores en el entorno digital.
 
 ## Actualidad
 

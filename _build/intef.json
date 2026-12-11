@@ -1567,6 +1567,148 @@
    ],
    "n": "",
    "sl": true
+  },
+  "geosapiens": {
+   "u": [],
+   "n": ""
+  },
+  "cyberscouts": {
+   "u": [
+    {
+     "c": "verde",
+     "t": "Sin registro",
+     "p": 34
+    }
+   ],
+   "n": ""
+  },
+  "pilasbloques": {
+   "u": [
+    {
+     "c": "verde",
+     "t": "Con y sin registro",
+     "p": 165
+    }
+   ],
+   "n": "",
+   "sl": true
+  },
+  "mlforkids": {
+   "u": [
+    {
+     "c": "verde",
+     "t": "Con y sin registro",
+     "p": 127
+    }
+   ],
+   "n": "",
+   "sl": true
+  },
+  "pseint": {
+   "u": [
+    {
+     "c": "verde",
+     "t": "Sin registro",
+     "p": 168
+    }
+   ],
+   "n": "",
+   "sl": true
+  },
+  "gobstones": {
+   "u": [
+    {
+     "c": "verde",
+     "t": "Sin registro",
+     "p": 168
+    }
+   ],
+   "n": "",
+   "sl": true
+  },
+  "sweethome3d": {
+   "u": [
+    {
+     "c": "verde",
+     "t": "Con y sin registro",
+     "p": 180
+    }
+   ],
+   "n": "",
+   "sl": true
+  },
+  "pencil2d": {
+   "u": [
+    {
+     "c": "verde",
+     "t": "Sin registro",
+     "p": 25
+    }
+   ],
+   "n": "",
+   "sl": true
+  },
+  "chemcollective": {
+   "u": [
+    {
+     "c": "verde",
+     "t": "Sin registro",
+     "p": 35
+    }
+   ],
+   "n": ""
+  },
+  "lumi": {
+   "u": [
+    {
+     "c": "verde",
+     "t": "Sin registro y sin aportar datos personales",
+     "p": 23
+    }
+   ],
+   "n": "",
+   "sl": true
+  },
+  "ardora": {
+   "u": [
+    {
+     "c": "verde",
+     "t": "Programa de escritorio, sin registro",
+     "p": 20
+    }
+   ],
+   "n": ""
+  },
+  "pictotraductor": {
+   "u": [
+    {
+     "c": "verde",
+     "t": "Solo sin registrarse",
+     "p": 157
+    }
+   ],
+   "n": ""
+  },
+  "kicad": {
+   "u": [
+    {
+     "c": "verde",
+     "t": "Sin registro",
+     "p": 62
+    }
+   ],
+   "n": "",
+   "sl": true
+  },
+  "aseguratic": {
+   "u": [
+    {
+     "c": "verde",
+     "t": "Sin registro",
+     "p": 34
+    }
+   ],
+   "n": ""
   }
  }
 }

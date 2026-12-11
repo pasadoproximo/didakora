@@ -95,6 +95,7 @@ REPO_P |= {"wordwall","visitas","artsculture","earth","incredibox","wayground","
 REPO_P |= {"stellarium","polypad","makecode","learningml"}   # altas del 24-11-2026: sin cuenta, con curso recomendado en la ficha
 REPO_I |= {"jclic"}; REPO_P |= {"jclic"}   # alta del 2-12-2026: sin cuenta, dirigida por el docente, sin edad mínima y en verde
 REPO_P |= {"ejemplode","ejemplodeconversion"}   # alta del 10-12-2026: sin cuenta, fracciones de 5.º de Primaria en adelante
+REPO_P |= {"pilasbloques","mlforkids","cyberscouts","geosapiens"}   # altas del 11-12-2026: sin cuenta, desde Primaria según su web
 SOLO_IP = {"gcompris","tuxpaint","scratchjr","lekids"}
 def etapas(t):
     if t["s"] != "aula": return ["I", "P", "S"]  # herramientas del docente y recursos: para el profesorado de cualquier etapa
@@ -695,7 +696,8 @@ ALT_FIJAS = {
     "learningmusic": ["musiclab", "lmms", "incredibox"],
     "lmms": ["learningmusic", "musiclab", "musescore"],
     "librecad": ["tinkercad", "krita", "gimp"],
-    "krita": ["gimp", "librecad", "canva"],
+    "krita": ["gimp", "pencil2d", "librecad"],
+    "pencil2d": ["krita", "stopmotion", "gimp"],   # alta del 11-12-2026
     "gimp": ["krita", "inkscape", "canva"],
     "inkscape": ["gimp", "krita", "librecad"],
     "kdenlive": ["shotcut", "clipchamp", "kinovea"],

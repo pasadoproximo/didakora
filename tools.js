@@ -125,6 +125,10 @@ const TOOLS = [
     a:"Juega con actividades de letras, números, colores y lógica.",
     i:["Reconocer letras en la pizarra digital","Contar objetos por turnos","Mezclar colores antes de pintar"],
     c:"Infantil y Primaria", disp:"Uno por pareja o proyectado (se instala)", cta:"No necesita" },
+  { id:"cyberscouts", rev:"2026-12-11", s:"aula", cat:"part", st:"nueva", n:"Cyberscouts", url:"https://cyberscouts.osi.es/",
+    a:"Aprende a usar internet con seguridad con minijuegos sobre contraseñas, virus y estafas.",
+    i:["Distinguir contraseñas seguras","Detectar estafas en mensajes","Reto por equipos para conseguir la medalla de oro"],
+    c:"Primaria y 1.º y 2.º ESO", disp:"Ordenador o tableta (no recomendado en móviles)", cta:"No necesita", coste:"Gratuito" },
   { id:"artsculture", rev:"2026-10-23", s:"aula", cat:"geohis", st:"vigente", n:"Google Arts & Culture", url:"https://artsandculture.google.com",
     a:"Explora colecciones de museos en alta resolución, visitas virtuales e historias.",
     i:["Analizar una obra con todo detalle","Visita virtual a un monumento antes de estudiarlo","Juegos de arte para repasar estilos"],
@@ -161,6 +165,10 @@ const TOOLS = [
     a:"Estudia la geografía de España por temas, con mapas interactivos y actividades.",
     i:["Estudiar el clima con mapas interactivos","Repasar términos con el glosario","Leer un mapa del relieve en parejas"],
     c:"ESO y Bachillerato", disp:"Uno por pareja o proyectado", cta:"No necesita", coste:"Gratuito", datos:"Carga Google Analytics sin pedir permiso y parte de sus actividades abre Genially o Educaplay" },
+  { id:"geosapiens", rev:"2026-12-11", s:"aula", cat:"geohis", st:"nueva", n:"GeoSapiens", url:"https://educativo.ign.es/geosapiens",
+    a:"Juega con mapas interactivos de España y del mundo: localiza países, ríos, relieve, capitales y banderas.",
+    i:["Repasar provincias y capitales antes de un examen","Juego personalizado con los ríos del tema","Adivinar un parque nacional por su foto"],
+    c:"Primaria, ESO y Bachillerato", disp:"Uno por alumno o pareja (ordenador, tableta o móvil, también en app)", cta:"No necesita (correo solo para la zona de evaluación)", coste:"Gratuito", datos:"Carga Google Analytics sin pedir permiso. El nombre para puntuar es opcional: usa un alias" },
 
   // --- Crear y presentar
   { id:"mindmup", rev:"2026-11-26", s:"aula", cat:"crear", st:"nueva", n:"MindMup", url:"https://www.mindmup.com",
@@ -399,6 +407,30 @@ const TOOLS = [
     a:"Consulta las propiedades, los electrones, los isótopos y los compuestos de cada elemento en una tabla periódica interactiva.",
     i:["Buscar los datos de un elemento para una ficha","Ver la configuración electrónica al explicarla","Comparar los isótopos de un elemento"],
     c:"ESO y Bachillerato", disp:"Uno por alumno o pareja, o proyectado", cta:"No necesita", coste:"Gratuito, con un anuncio que se puede cerrar", datos:"Muestra un anuncio de Google que se puede cerrar" },
+  { id:"pilasbloques", rev:"2026-12-11", s:"aula", cat:"cienc", st:"nueva", n:"Pilas Bloques", url:"https://pilasbloques.program.ar/",
+    a:"Resuelve desafíos de programación por bloques con personajes y una dificultad que va creciendo.",
+    i:["Primeros desafíos de secuencias de órdenes","Repeticiones y condicionales con los personajes","Sesión sin pantallas con Pilas Bloques Desenchufado"],
+    c:"Primaria y 1.º ESO", disp:"Uno por alumno o pareja (ordenador)", cta:"No necesita", coste:"Gratuito y libre", datos:"Mejor la versión descargada y sin cuenta: la web carga Google Analytics sin pedir permiso" },
+  { id:"pseint", rev:"2026-12-11", s:"aula", cat:"cienc", st:"nueva", n:"PSeInt", url:"https://pseint.sourceforge.net/",
+    a:"Escribe algoritmos en pseudocódigo en español, mira su diagrama de flujo y ejecútalos paso a paso.",
+    i:["Algoritmo que calcula la media de unas notas","Seguir una ejecución paso a paso con sus variables","Pasar un algoritmo terminado a Python"],
+    c:"3.º, 4.º ESO y Bachillerato", disp:"Ordenador (se instala)", cta:"No necesita", coste:"Gratuito y libre" },
+  { id:"gobstones", rev:"2026-12-11", s:"aula", cat:"cienc", st:"nueva", n:"Gobstones", url:"https://gobstones.github.io/",
+    a:"Programa un cabezal que pone y saca bolitas de colores en un tablero, primero con bloques y luego con texto.",
+    i:["Dibujar una figura con bolitas en el tablero","Resolver el mismo ejercicio con bloques y con texto","Dividir un problema en procedimientos"],
+    c:"ESO y Bachillerato", disp:"Uno por alumno o pareja (ordenador)", cta:"No necesita", coste:"Gratuito y libre" },
+  { id:"sweethome3d", rev:"2026-12-11", s:"aula", cat:"cienc", st:"nueva", n:"Sweet Home 3D", url:"https://www.sweethome3d.com/es/",
+    a:"Dibuja el plano de una vivienda, amuéblala y recórrela en 3D con un programa libre.",
+    i:["Plano a escala del aula o de casa","Diseñar una vivienda accesible","Visita virtual para presentar un proyecto"],
+    c:"ESO y Bachillerato", disp:"Ordenador (se instala o en el navegador)", cta:"No necesita en el ordenador. En el navegador, cuenta gratuita para guardar", coste:"Gratis desde su web y en el navegador. En las tiendas de Microsoft, Mac, iOS y Android es de pago" },
+  { id:"chemcollective", rev:"2026-12-11", s:"aula", cat:"cienc", st:"nueva", n:"ChemCollective", url:"https://chemcollective.org/",
+    a:"Haz experimentos de química en un laboratorio virtual con cientos de reactivos y su material de vidrio.",
+    i:["Preparar una disolución de concentración dada","Valorar un ácido con una base","Identificar un metal por su densidad"],
+    c:"4.º ESO y Bachillerato", disp:"Uno por alumno o pareja (ordenador o tableta)", cta:"No necesita", coste:"Gratuito para uso educativo", datos:"La web y los enunciados están en inglés. El laboratorio se pone en español con su selector de idioma" },
+  { id:"kicad", rev:"2026-12-11", s:"aula", cat:"cienc", st:"nueva", n:"KiCad", url:"https://www.kicad.org/",
+    a:"Diseña circuitos electrónicos: dibuja el esquema, monta la placa y mírala en 3D.",
+    i:["Esquema de un circuito con un sensor y un LED","Placa de circuito impreso para un proyecto","Simular un circuito antes de montarlo"],
+    c:"Bachillerato y FP", disp:"Ordenador (se instala)", cta:"No necesita", coste:"Gratuito y libre", datos:"El programa está en español, pero los manuales de su web están en inglés" },
   // --- Música y Arte
   { id:"musescore", rev:"2026-10-23", s:"aula", cat:"arte", st:"vigente", n:"MuseScore", url:"https://musescore.org/es",
     a:"Escribe, edita y escucha partituras.",
@@ -448,6 +480,10 @@ const TOOLS = [
     a:"Dibuja logotipos, carteles e iconos con gráficos vectoriales en un programa libre.",
     i:["Logotipo para un proyecto del centro","Cartel o infografía para imprimir en grande","Iconos y señales para el aula"],
     c:"3.º, 4.º ESO y Bachillerato", disp:"Ordenador (se instala)", cta:"No necesita", coste:"Gratuito y libre" },
+  { id:"pencil2d", rev:"2026-12-11", s:"aula", cat:"arte", st:"nueva", n:"Pencil2D", url:"https://www.pencil2d.org/",
+    a:"Anima en 2D dibujando a mano fotograma a fotograma, con capas de dibujo, cámara y sonido.",
+    i:["Animar el ciclo del agua","Personaje que camina en bucle","Animación corta con su música"],
+    c:"ESO y Bachillerato", disp:"Ordenador (se instala)", cta:"No necesita", coste:"Gratuito y libre", datos:"El manual y las preguntas frecuentes de su web están en inglés" },
 
   // --- IA y apoyo al aprendizaje
   { id:"lekids", rev:"2026-11-23", s:"aula", cat:"idiomas", st:"nueva", n:"LearnEnglish Kids", url:"https://learnenglishkids.britishcouncil.org",
@@ -529,6 +565,10 @@ const TOOLS = [
     a:"Entrena un modelo con textos, imágenes, números o sonidos y úsalo en Scratch.",
     i:["Clasificar textos en alegres y tristes","Reconocer dibujos hechos en clase","Ver qué pasa con pocos ejemplos"],
     c:"Tercer ciclo de Primaria, ESO y Bachillerato", disp:"Un ordenador por pareja", cta:"No necesita", coste:"Gratuito", datos:"Carga Google Analytics sin pedir permiso: no uses fotos, voces ni datos personales del alumnado" },
+  { id:"mlforkids", rev:"2026-12-11", s:"aula", cat:"ia", st:"nueva", n:"Machine Learning for Kids", url:"https://machinelearningforkids.co.uk/?lang=es",
+    a:"Entrena un modelo de IA con textos, imágenes, números o sonidos y úsalo en un juego de Scratch.",
+    i:["Aula inteligente que obedece órdenes escritas","Panda que deja de bailar si lo miras","Cartero que lee códigos postales escritos a mano"],
+    c:"Tercer ciclo de Primaria, ESO y Bachillerato", disp:"Un ordenador por pareja", cta:"No necesita con «Pruébalo ahora» (se borra a las 4 horas)", coste:"Gratuito", datos:"Parte de la web y muchas fichas están en inglés. No metas datos personales en los ejemplos" },
 
   // ===================== DOCENTE =====================
   // --- IA para preparar clase
@@ -616,6 +656,15 @@ const TOOLS = [
     p:"Organiza libros electrónicos y convierte documentos a EPUB para leerlos en cualquier lector.",
     i:["Pasar unos apuntes de Word a EPUB","Biblioteca de lecturas libres para la clase","Enviar libros a los lectores del aula"],
     coste:"Gratuito y libre" },
+  { id:"lumi", rev:"2026-12-11", s:"docente", cat:"crear", st:"nueva", n:"Lumi", url:"https://lumi.education/en/lumi-h5p-offline-desktop-editor/",
+    p:"Crea actividades interactivas H5P en tu ordenador sin conexión y compártelas como página web.",
+    i:["Vídeo con preguntas intercaladas","Cuestionario de rellenar huecos","Presentación interactiva para repasar"], coste:"Gratuito y libre", datos:"Úsalo sin cuenta: Lumi Cloud, que pide registro, es otro servicio" },
+  { id:"ardora", rev:"2026-12-11", s:"docente", cat:"crear", st:"nueva", n:"Ardora", url:"https://webardora.net/index_cas.htm",
+    p:"Crea crucigramas, sopas de letras y más de 40 tipos de actividades web sin saber programar.",
+    i:["Sopa de letras con el vocabulario del tema","Paquete de actividades para repasar una unidad","Actividades autocorregibles para Moodle"], coste:"Gratuito para uso personal, sin ánimo de lucro y educativo" },
+  { id:"pictotraductor", rev:"2026-12-11", s:"docente", cat:"crear", st:"nueva", n:"Pictotraductor", url:"https://www.pictotraductor.com/",
+    p:"Escribe una frase y conviértela en pictogramas de ARASAAC para imprimirla o compartirla.",
+    i:["Normas de clase con pictogramas","Aviso de un cambio en la rutina","Instrucciones de una actividad"], coste:"Gratuito", datos:"Úsala sin crear cuenta ni subir fotos del alumnado y cita la autoría de los pictogramas" },
   // --- Gestionar el aula
   { id:"classroom", rev:"2026-10-23", s:"docente", cat:"gestion", st:"nueva", n:"Google Classroom", url:"https://classroom.google.com",
     p:"Aula virtual de Google: tareas, materiales, calificaciones y avisos.",
@@ -767,7 +816,9 @@ const TOOLS = [
   { id:"rosaliarte", rev:"2026-11-24", s:"recursos", cat:"form", st:"vigente", n:"Blog de Rosa Liarte", url:"https://rosaliarte.com",
     d:"Tecnología y aprendizaje móvil en el aula, de una profesora de Geografía e Historia." },
   { id:"academiaplay", rev:"2026-10-23", s:"recursos", cat:"form", st:"vigente", n:"Academia Play", url:"https://academiaplay.net",
-    d:"Vídeos de divulgación de Historia, Arte y Geografía, muy útiles para clase." }
+    d:"Vídeos de divulgación de Historia, Arte y Geografía, muy útiles para clase." },
+  { id:"aseguratic", rev:"2026-12-11", s:"recursos", cat:"form", st:"nueva", n:"AseguraTIC", url:"https://intef.es/recursos-educativos/aseguratic/",
+    d:"Web del INTEF con recursos para proteger a los menores en internet, para docentes, familias y alumnado." },
 ];
 
 // Lo que ha cambiado desde el repositorio de 2024
@@ -777,17 +828,17 @@ const TOOLS = [
 // fija:true = la deja delante aunque entren otras (decisión de Jorge): la nueva va justo después de las fijas y una fija nunca se quita al pasar de 12.
 const RECIENTES = [
   { id:"ejemplode", fija:true, txt:"Suma de fracciones paso a paso, para proyectar.", q:["suma de fracciones", "calculadora de fracciones", "fracciones equivalentes", "mínimo común múltiplo"] },
-  { id:"ejemplodeconversion", txt:"Fracción a número mixto, decimal y porcentaje, paso a paso.", q:["convertir fracciones", "fracción a decimal", "número mixto", "fracción a porcentaje"] },
-  { id:"inkscape", txt:"Gráficos vectoriales: logotipos y carteles.", q:["gráficos vectoriales", "diseñar un logotipo", "hacer un cartel", "dibujo vectorial"] },
-  { id:"lmms", txt:"Componer y producir música en el ordenador.", q:["producción musical", "crear ritmos", "componer música en el ordenador", "mezclar sonidos"] },
-  { id:"tuxguitar", txt:"Tablaturas de guitarra y bajo.", q:["tablaturas de guitarra", "editor de tablaturas", "partituras para guitarra"] },
-  { id:"anki", txt:"Tarjetas de memoria con repetición espaciada.", q:["tarjetas de memoria", "flashcards", "repetición espaciada", "memorizar vocabulario"] },
-  { id:"openboard", txt:"Pizarra digital libre que se instala.", q:["pizarra digital", "pizarra interactiva", "software para la pizarra digital"] },
-  { id:"obs", txt:"Graba la pantalla y la cámara, gratis.", q:["grabar la pantalla", "grabar un vídeo tutorial", "emitir en directo"] },
-  { id:"excalidraw", txt:"Pizarra compartida para dibujar a mano alzada.", q:["pizarra colaborativa", "dibujar a mano alzada", "pizarra compartida sin registro"] },
-  { id:"drawio", txt:"Diagramas de flujo y organigramas sin cuenta.", q:["diagrama de flujo", "hacer un organigrama", "esquemas y diagramas"] },
-  { id:"freecad", txt:"Diseño 3D paramétrico libre, sin registro.", q:["diseño 3D", "modelado 3D", "diseñar piezas", "CAD 3D"] },
-  { id:"jclic", txt:"Rompecabezas, asociaciones y crucigramas, sin cuenta.", q:["rompecabezas", "actividades de asociación", "crucigramas", "actividades autocorregibles sin cuenta"] }
+  { id:"geosapiens", txt:"Juegos de mapas de España y del mundo, del IGN.", q:["juegos de mapas", "mapas interactivos", "capitales y banderas", "ríos de España"] },
+  { id:"cyberscouts", txt:"Minijuegos de ciberseguridad de INCIBE.", q:["ciberseguridad", "contraseñas seguras", "seguridad en internet", "juegos de ciberseguridad"] },
+  { id:"pilasbloques", txt:"Desafíos de programación por bloques, también sin internet.", q:["desafíos de programación", "programación por bloques", "desafíos con bloques"] },
+  { id:"mlforkids", txt:"Entrena una IA y úsala en Scratch.", q:["machine learning", "entrenar una IA", "inteligencia artificial con Scratch"] },
+  { id:"pseint", txt:"Pseudocódigo en español y diagramas de flujo.", q:["pseudocódigo", "diagramas de flujo", "algoritmos en español"] },
+  { id:"gobstones", txt:"Programar con bloques y dar el salto al texto.", q:["pasar de bloques a código", "programar con bloques y con texto", "de bloques a texto"] },
+  { id:"sweethome3d", txt:"Planos de casas amuebladas y en 3D.", q:["diseño de interiores", "plano de una casa", "planos de viviendas", "amueblar en 3D"] },
+  { id:"pencil2d", txt:"Animación 2D dibujada a mano, fotograma a fotograma.", q:["animación 2D", "animar dibujos", "animación fotograma a fotograma", "papel cebolla"] },
+  { id:"chemcollective", txt:"Laboratorio virtual de química, gratis y sin cuenta.", q:["laboratorio virtual de química", "laboratorio de química", "valoración ácido base", "estequiometría"] },
+  { id:"lumi", txt:"Actividades H5P en el ordenador, sin conexión.", q:["H5P", "actividades H5P", "crear actividades sin conexión", "editor H5P sin conexión"] },
+  { id:"ardora", txt:"Crucigramas, sopas de letras y paquetes de actividades.", q:["crear crucigramas", "sopa de letras", "paquete de actividades"] }
 ];
 
 const CHANGES = [
