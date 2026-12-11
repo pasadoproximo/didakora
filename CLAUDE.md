@@ -91,7 +91,7 @@ La antigua dirección pasadoproximo.github.io/didakora/ redirige sola al dominio
 - **Idiomas** (23-11-2026): apartado de «Explorar por materias» (`cat:"idiomas"` en `tools.js`) y materia en «Elige tu sesión». Nueve fichas (la de TV5MONDE, del 24-11-2026) y, del 23-11-2026: LearnEnglish Kids y Teens
   (British Council, con su logo), Write & Improve, Forvo, DeepL, Dicta2.0, Traductor de Google y Apertium (las cinco últimas, en verde en la guía del INTEF, sección
   «Idiomas y revisión de textos»). Sin añadir por falta de fuente oficial comprobada: Language Reactor.
-  Al dar de alta una herramienta se busca también su icono oficial (64×64 en `logos/`).
+  Al dar de alta una herramienta se busca también su icono oficial (128×128 en `logos/`, con `python _build/logo.py <imagen> <id>`).
 - **Comparar, Alternativas y Colecciones** (24-11-2026, de la investigación de webs similares; datos en `_build/guias.py`, textos propuestos por revisar):
   `/comparar/` (`comparar()`: dos o tres herramientas lado a lado, se comparte con `?c=id,id`; diseño elegido por Jorge el 24-11-2026: una columna de color por herramienta, con el «Si…» de `ALTERNATIVAS` en grande (o qué hace, si no hay), solo los datos que cambian y debajo en qué coinciden),
   `/alternativas/` y `/alternativas/<id>/` (`ALTERNATIVAS`: «Mejor si…» de cada alternativa, que el comparador reutiliza en «Para decidir») y

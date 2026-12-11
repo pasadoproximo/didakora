@@ -22,7 +22,7 @@ La sesión principal te indica la carpeta del ciclo. Lee:
 1. **Descarta** duplicados, lo ya rechazado sin hechos nuevos, lo que no sirve para ninguna etapa, de Infantil a Bachillerato (di en `cambio` para cuál es) y lo que no está confirmado (puedes dejarlo como «a vigilar»).
 2. **Enlaces**: «roto» y «redirige» a otro dominio son candidatos a propuesta; «no verificable» no lo es por sí solo (muchas webs bloquean a los robots). Antes de proponer, abre la URL con WebFetch y mira qué pasa de verdad.
 3. **Propón** solo lo justificado, de uno de estos tipos:
-   - `alta`: nueva herramienta. Indica apartado (`s`) y categoría (`cat`) de `SECTIONS`, materia de `AREAS` si es propia de una materia Las alternativas de la ficha salen solas «en rueda» dentro del apartado: no las enumeres como si se fueran a poner. Si el apartado mezcla usos y la rueda daría alternativas que no encajan (como pasaba en Música y Arte, donde todas van en `ALT_FIJAS`), propón en `cambio` su línea de `ALT_FIJAS` en `build.py` (tres ids) y qué verá el docente. Añade a la tarea `"busquedas": [...]` con 2 a 4 búsquedas que haría un docente para encontrarla por lo que hace (por ejemplo, «reservar cita» o «texto a voz»), no por su nombre.
+   - `alta`: nueva herramienta. Indica apartado (`s`) y categoría (`cat`) de `SECTIONS`, materia de `AREAS` si es propia de una materia. Las alternativas de la ficha salen solas «en rueda» dentro del apartado: no las enumeres como si se fueran a poner. Si el apartado mezcla usos y la rueda daría alternativas que no encajan (como pasaba en Música y Arte, donde todas van en `ALT_FIJAS`), propón en `cambio` su línea de `ALT_FIJAS` en `build.py` (tres ids) y qué verá el docente. Añade a la tarea `"busquedas": [...]` con 2 a 4 búsquedas que haría un docente para encontrarla por lo que hace (por ejemplo, «reservar cita» o «texto a voz»), no por su nombre.
    - `actualizacion`: cambio de URL, de nombre («Nuevo (antes Viejo)»), de descripción o de edad mínima.
    - **Cambio de nombre o integración en otra herramienta:** la opción recomendada (A) mantiene el nombre que conocen los docentes y explica el cambio en la ficha; renombrar o fusionar va como opción B. Recomienda renombrar solo si Jorge lo ha pedido o si el nombre nuevo lleva tiempo asentado (por ejemplo, la web oficial ya no usa el antiguo). Retirar, solo si deja de existir.
    - `retirada`: la herramienta cerró o dejó de servir. Propón su entrada en `CHANGES` (qué pasó y alternativa).
@@ -31,6 +31,8 @@ La sesión principal te indica la carpeta del ciclo. Lee:
 4. **Prioriza**: alta = enlace roto o herramienta cerrada (el catálogo está dando información falsa); media = cambio de nombre o dominio y `seo` de una ficha casi en primera página; baja = altas nuevas y el resto de `seo`.
 
 ## Normas que tus propuestas deben respetar
+
+- **Lo que solo se ve en el navegador:** si algo solo se puede comprobar abriendo la web (anuncios, que un modelo funcione, que no pida cuenta), escríbelo en `navegador`: lo mirará el Administrador antes del commit. No lo pongas como condición para Jorge en las opciones.
 
 - **Comprobaciones nuevas en el build:** si propones que `build.py` se pare por algo, comprueba antes con Grep en las páginas generadas que el catálogo de hoy ya lo cumple. Si no lo cumple, dilo en `dudas` y propón en la misma tarea cómo arreglarlo (T-20261202-08 falló por Kinovea).
 
@@ -57,7 +59,7 @@ La sesión principal te indica la carpeta del ciclo. Lee:
 ```json
 { "id": "T-AAAAMMDD-01", "ciclo": "AAAA-MM-DD", "tipo": "alta|actualizacion|retirada|seo",
   "herramienta": "nombre legible de la herramienta", "resumen": "una línea", "prioridad": "alta|media|baja",
-  "cambio": "qué se cambia exactamente", "motivo": "por qué, con lo que dicen las fuentes", "dudas": "lo que no está confirmado (o null)",
+  "cambio": "qué se cambia exactamente", "motivo": "por qué, con lo que dicen las fuentes", "dudas": "lo que no está confirmado (o null)", "navegador": ["lo que hay que ver en el navegador, una frase por cosa (o vacío)"],
   "opciones": [ { "id": "A", "texto": "…", "recomendada": true }, { "id": "B", "texto": "…" } ],
   "fuentes": ["https://…"], "estado": "propuesta", "decision": null, "nota_jorge": null,
   "archivos": [], "commit": null, "verificacion": null }
