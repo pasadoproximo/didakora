@@ -28,7 +28,7 @@
 <meta name="theme-color" content="#9FB3FF">
 <link rel="preload" href="/letras/alegreyasans-400-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/letras/bricolagegrotesque-500-800-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/didakora.css?v=143">
+<link rel="stylesheet" href="/didakora.css?v=144">
 <script>window.goatcounter={path:function(p){return location.host+p}}</script><script data-goatcounter="https://pasadoproximo.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
@@ -44,7 +44,8 @@
 
 <main class="pg">
  <div class="pg-h"><div class="pg-t"><a class="back" href="/" data-back><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg><span class="sr">Atrás</span></a><h1>Elige tu sesión</h1></div><p>Dime etapa, dispositivos y qué buscas. Te enseño las sesiones de tres en tres, lado a lado, para que elijas comparando.</p></div>
- <form class="cp-f xa-f" id="sf" onsubmit="return false">
+ <div class="sem-w"><a class="sem" data-l="2026-12-07" href="/sesion/bucles-sin-miedo/" hidden><span class="lab">Esta semana · Hora del Código</span><b>Bucles sin miedo</b></a><a class="sem" data-l="2026-12-14" href="/sesion/ticket-de-salida/" hidden><span class="lab">Esta semana · Antes de las vacaciones</span><b>Ticket de salida</b></a><a class="sem" data-l="2027-01-11" href="/sesion/primer-dia-con-voz-para-todos/" hidden><span class="lab">Esta semana · Vuelta de las vacaciones</span><b>Primer día con voz para todos</b></a><a class="sem" data-l="2027-01-18" href="/sesion/debate-con-votacion/" hidden><span class="lab">Esta semana · Día Internacional de la Educación</span><b>Debate con votación antes y después</b></a><a class="sem" data-l="2027-01-25" href="/sesion/debate-por-escrito/" hidden><span class="lab">Esta semana · Día Escolar de la No Violencia y la Paz</span><b>Un debate por escrito y de viva voz</b></a><a class="sem" data-l="2027-02-01" href="/sesion/quien-vive-cerca/" hidden><span class="lab">Esta semana · Día Mundial de los Humedales</span><b>¿Quién vive cerca?</b></a><a class="sem" data-l="2027-02-08" href="/sesion/laboratorio-con-prediccion/" hidden><span class="lab">Esta semana · Día de Internet Segura</span><b>Laboratorio con predicción</b></a><a class="sem" data-l="2027-02-15" href="/sesion/leer-en-voz-alta-con-nativos/" hidden><span class="lab">Esta semana · Día Internacional de la Lengua Materna</span><b>Leer en voz alta como un nativo</b></a><a class="sem" data-l="2027-02-22" href="/sesion/repaso-en-dos-vueltas/" hidden><span class="lab">Esta semana · Antes de la evaluación</span><b>Repaso en dos vueltas</b></a><a class="sem" data-l="2027-03-01" href="/sesion/viaje-con-preguntas/" hidden><span class="lab">Esta semana · Día Mundial de la Vida Silvestre</span><b>Un viaje con preguntas</b></a><a class="sem" data-l="2027-03-08" href="/sesion/arrancar-un-proyecto/" hidden><span class="lab">Esta semana · Día Internacional de la Mujer</span><b>Arrancar un proyecto</b></a><a class="sem" data-l="2027-03-15" href="/sesion/predice-y-comprueba-fracciones/" hidden><span class="lab">Esta semana · Día de Pi</span><b>Predice y comprueba</b></a><a class="sem" data-l="2027-03-22" href="/sesion/animar-un-proceso/" hidden><span class="lab">Esta semana · Día Mundial del Agua</span><b>Animar un proceso</b></a><a class="sem sem-0" href="/sesion/calendario/"><span class="lab">Calendario</span><b>Una sesión para cada semana del curso</b></a><a class="sem-c" href="/sesion/calendario/">Ver el calendario <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div><script>(function(){var h=new Date(),w=document.querySelector(".sem-w");[].some.call(w.querySelectorAll("[data-l]"),function(a){var l=new Date(a.dataset.l+"T00:00:00"),f=new Date(l);f.setDate(f.getDate()+7);if(h>=l&&h<f){a.hidden=false;w.querySelector(".sem-0").hidden=true;return true}})})()</script>
+ <form class="cp-f xa-f" id="sf" onsubmit="return false" data-pre='{}'>
   <label class="cp-s"><span>Etapa</span><select data-k="e"><option value="">Todas</option><option value="I">Infantil</option><option value="P">Primaria</option><option value="S">Secundaria y Bachillerato</option></select></label>
   <label class="cp-s"><span>Dispositivos</span><select data-k="d"><option value="">Los que haya</option><option value="p">Solo mi ordenador y el proyector</option><option value="e">Uno por pareja o equipo</option><option value="a">Uno por alumno</option></select></label>
   <label class="cp-s"><span>Qué buscas</span><select data-k="o"><option value="">Todo</option><option value="exp">Explorar un tema</option><option value="cre">Crear algo</option><option value="equ">Debatir y organizarse</option><option value="rep">Practicar y repasar</option><option value="eva">Comprobar qué saben</option></select></label>
@@ -59,7 +60,7 @@
 </main>
 <script>
 (function(){
- var $=function(i){return document.getElementById(i)},st={e:"",d:"",o:"",s:""},pg=0,ORD="pea";
+ var $=function(i){return document.getElementById(i)},st={e:"",d:"",o:"",s:""},PRE=JSON.parse(document.getElementById("sf").dataset.pre||"{}"),pg=0,ORD="pea";
  var C=[].slice.call(document.querySelectorAll(".xa")),X=[].slice.call(document.querySelectorAll("#sx li")),Se=[].slice.call(document.querySelectorAll("#sf select"));
  function cabe(c,f){var x=c.dataset;return(!f.e||x.e.indexOf(f.e)>-1)&&(!f.o||x.o===f.o)&&(!f.d||ORD.indexOf(x.d)<=ORD.indexOf(f.d))&&(!f.s||(f.s==="*"?x.s.split(" ").indexOf("*")>-1:x.s.split(" ").some(function(m){return m===f.s||m==="*"})))}
  function n(f){return C.filter(function(c){return cabe(c,f)}).length}
@@ -70,11 +71,12 @@
   Se.forEach(function(s){var q=s.dataset.k;s.value=st[q];[].forEach.call(s.options,function(o){var f=Object.assign({},st);f[q]=o.value;o.disabled=!n(f)})});
   $("sg").className="cp-l xa-l n"+V.length;$("sx").hidden=k<4||!(st.e||st.d||st.o||st.s);$("sg").hidden=$("sy").hidden=!k;$("sv").hidden=k>0;
   $("sn").textContent=k===1?"1 sesión":k+" sesiones";$("sr").textContent=k>3?"De la "+(pg*3+1)+" a la "+(pg*3+V.length):"";$("sa").hidden=$("sd").hidden=k<4;
-  if(g){var q=Object.keys(st).filter(function(x){return st[x]}).map(function(x){return x+"="+encodeURIComponent(st[x])}).join("&");try{history.replaceState(null,"",q?"?"+q:location.pathname)}catch(e){}}
+  if(g){var q=Object.keys(st).filter(function(x){return st[x]}).map(function(x){return x+"="+encodeURIComponent(st[x])}).join("&");try{history.replaceState(null,"","/sesion/"+(q?"?"+q:""))}catch(e){}}
  }
  Se.forEach(function(s){s.addEventListener("change",function(){st[s.dataset.k]=s.value;pg=0;pinta(true)})});
  $("sa").addEventListener("click",function(){pg--;pinta()});$("sd").addEventListener("click",function(){pg++;pinta()});
  $("sz").addEventListener("click",function(){for(var k in st)st[k]="";pinta(true)});
+ for(var k0 in PRE)st[k0]=PRE[k0];
  new URLSearchParams(location.search).forEach(function(v,k){if(k in st&&Se.some(function(s){return s.dataset.k===k&&[].some.call(s.options,function(o){return o.value===v})}))st[k]=v});
  pinta(false);
 })();
@@ -91,6 +93,6 @@
 </footer>
 </div>
 <script>window.DK_BASE=""</script>
-<script src="/didakora.js?v=143"></script>
+<script src="/didakora.js?v=144"></script>
 </body>
 </html>

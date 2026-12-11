@@ -21,7 +21,7 @@ WEB = "https://didakora.es" if not B else SITE + B  # dirección pública de Did
 # Contador de visitas de Jorge (GoatCounter, sin cookies; el mismo que el portfolio). No cuenta en local.
 # Las visitas se apuntan como «didakora.es/ruta» para no mezclarse con las del portfolio, que tienen las mismas rutas («/»).
 GOATCOUNTER = '<script>window.goatcounter={path:function(p){return location.host+p}}</script><script data-goatcounter="https://pasadoproximo.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>'
-V = "143"  # versión de didakora.css / didakora.js
+V = "144"  # versión de didakora.css / didakora.js
 
 d = json.loads(subprocess.check_output(["node", "-e",
     "const s=require('fs').readFileSync(process.argv[1],'utf8');const d=new Function(s+';return {SECTIONS,TOOLS,CHANGES,RECIENTES:typeof RECIENTES==`undefined`?[]:RECIENTES}')();process.stdout.write(JSON.stringify(d))",
@@ -575,25 +575,36 @@ def sesion():
                   f'<dl><div><dt>Etapa</dt><dd>{esc(et)}</dd></div><div><dt>Hace falta</dt><dd>{esc(ap)}</dd></div><div><dt>Con</dt><dd class="xa-c">{"".join(f"<span>{logo(BYID[h], 20)}{esc(corto(h))}</span>" for h in x["h"])}</dd></div><div><dt>Pasos</dt><dd>{len(x["pasos"])}</dd></div></dl>'
                   f'<span class="xgo">Ver la sesión {ICO["arrow"]}</span></article>')
         ix += f'<li data-id="{x["id"]}"><a href="{B}/sesion/{x["id"]}/"><span>{x["min"]} min</span><b>{esc(x["t"])}</b></a></li>'
-    body = f"""
+    def cabe(x, f): return all(not f.get(k) or (f[k] in x[k] if k == "e" else f[k] == x[k]) for k in f)
+    def pagina(ruta, pre, h1, intro, titulo, desc):
+      L = [x for x in SESIONES if cabe(x, pre)]; ver = [x["id"] for x in L[:3]]
+      import re as _re
+      def art(m):
+        k = m.group(1); a = m.group(0).replace(" hidden>", ">")
+        if k in ver: a = _re.sub(r'class="xa c\d"', f'class="xa c{ver.index(k)+1}"', a)
+        else: a = a[:-1] + " hidden>"
+        return a
+      cs = _re.sub(r'<article class="xa c\d" data-id="([^"]+)"[^>]*>', art, cards)
+      body = f"""
 <main class="pg">
- <div class="pg-h"><div class="pg-t">{crumbs([("Inicio", f"{B}/"), ("Elige tu sesión", "")])}<h1>Elige tu sesión</h1></div><p>Dime etapa, dispositivos y qué buscas. Te enseño las sesiones de tres en tres, lado a lado, para que elijas comparando.</p></div>
- <form class="cp-f xa-f" id="sf" onsubmit="return false">
+ <div class="pg-h"><div class="pg-t">{crumbs([("Inicio", f"{B}/"), ("Elige tu sesión", f"{B}/sesion/" if ruta != "/sesion/" else "")])}<h1>{esc(h1)}</h1></div><p>{esc(intro)}</p></div>
+ {franja_semana()}
+ <form class="cp-f xa-f" id="sf" onsubmit="return false" data-pre='{json.dumps(pre)}'>
   {filtro("e", "Etapa", "Todas", [("I", "Infantil"), ("P", "Primaria"), ("S", "Secundaria y Bachillerato")])}
   {filtro("d", "Dispositivos", "Los que haya", APARATOS_S)}
   {filtro("o", "Qué buscas", "Todo", METAS_S)}
   {filtro("s", "Materia", "Todas", MATERIAS_S)}
  </form>
- <div class="xa-n"><b id="sn" aria-live="polite">{len(SESIONES)} sesiones</b><span id="sr" aria-live="polite"></span><button type="button" id="sa" aria-label="Las tres anteriores">{ICO["arrow"]}</button><button type="button" id="sd" aria-label="Las tres siguientes">{ICO["arrow"]}</button></div>
+ <div class="xa-n"><b id="sn" aria-live="polite">{len(L)} sesiones</b><span id="sr" aria-live="polite"></span><button type="button" id="sa" aria-label="Las tres anteriores">{ICO["arrow"]}</button><button type="button" id="sd" aria-label="Las tres siguientes">{ICO["arrow"]}</button></div>
  <h2 class="sr">Sesiones</h2>
- <section class="cp-l xa-l n3" id="sg">{cards}</section>
+ <section class="cp-l xa-l n{min(3, len(L))}" id="sg">{cs}</section>
  <div class="xley" id="sy"><i></i>Con la herramienta<i class="off"></i>Sin pantalla</div>
  <p class="sv" id="sv" hidden>No hay ninguna sesión con todo eso. <button type="button" class="btn line" id="sz">Quitar los filtros</button></p>
  <section class="xa-m" id="sx"><h2>También encajan</h2><ul>{ix}</ul></section>
 </main>
 <script>
 (function(){{
- var $=function(i){{return document.getElementById(i)}},st={{e:"",d:"",o:"",s:""}},pg=0,ORD="pea";
+ var $=function(i){{return document.getElementById(i)}},st={{e:"",d:"",o:"",s:""}},PRE=JSON.parse(document.getElementById("sf").dataset.pre||"{{}}"),pg=0,ORD="pea";
  var C=[].slice.call(document.querySelectorAll(".xa")),X=[].slice.call(document.querySelectorAll("#sx li")),Se=[].slice.call(document.querySelectorAll("#sf select"));
  function cabe(c,f){{var x=c.dataset;return(!f.e||x.e.indexOf(f.e)>-1)&&(!f.o||x.o===f.o)&&(!f.d||ORD.indexOf(x.d)<=ORD.indexOf(f.d))&&(!f.s||(f.s==="*"?x.s.split(" ").indexOf("*")>-1:x.s.split(" ").some(function(m){{return m===f.s||m==="*"}})))}}
  function n(f){{return C.filter(function(c){{return cabe(c,f)}}).length}}
@@ -604,16 +615,32 @@ def sesion():
   Se.forEach(function(s){{var q=s.dataset.k;s.value=st[q];[].forEach.call(s.options,function(o){{var f=Object.assign({{}},st);f[q]=o.value;o.disabled=!n(f)}})}});
   $("sg").className="cp-l xa-l n"+V.length;$("sx").hidden=k<4||!(st.e||st.d||st.o||st.s);$("sg").hidden=$("sy").hidden=!k;$("sv").hidden=k>0;
   $("sn").textContent=k===1?"1 sesión":k+" sesiones";$("sr").textContent=k>3?"De la "+(pg*3+1)+" a la "+(pg*3+V.length):"";$("sa").hidden=$("sd").hidden=k<4;
-  if(g){{var q=Object.keys(st).filter(function(x){{return st[x]}}).map(function(x){{return x+"="+encodeURIComponent(st[x])}}).join("&");try{{history.replaceState(null,"",q?"?"+q:location.pathname)}}catch(e){{}}}}
+  if(g){{var q=Object.keys(st).filter(function(x){{return st[x]}}).map(function(x){{return x+"="+encodeURIComponent(st[x])}}).join("&");try{{history.replaceState(null,"","{B}/sesion/"+(q?"?"+q:""))}}catch(e){{}}}}
  }}
  Se.forEach(function(s){{s.addEventListener("change",function(){{st[s.dataset.k]=s.value;pg=0;pinta(true)}})}});
  $("sa").addEventListener("click",function(){{pg--;pinta()}});$("sd").addEventListener("click",function(){{pg++;pinta()}});
  $("sz").addEventListener("click",function(){{for(var k in st)st[k]="";pinta(true)}});
+ for(var k0 in PRE)st[k0]=PRE[k0];
  new URLSearchParams(location.search).forEach(function(v,k){{if(k in st&&Se.some(function(s){{return s.dataset.k===k&&[].some.call(s.options,function(o){{return o.value===v}})}}))st[k]=v}});
  pinta(false);
 }})();
 </script>"""
-    write("sesion/index.html", head("Elige tu sesión: clases completas con herramientas digitales · Didákora", "Sesiones de Infantil, Primaria y Secundaria con sus minutos, lo que hay que preparar, las herramientas y un plan sin wifi.", "/sesion/", "sesion") + body + foot())
+      write(ruta[1:] + "index.html", head(titulo, desc, ruta, "sesion") + body + foot())
+    SLUG_O = dict(exp="explorar", cre="crear", equ="debatir", rep="repasar", eva="evaluar")
+    VERBO = dict(exp="explorar un tema", cre="crear algo", equ="debatir y organizarse", rep="practicar y repasar", eva="comprobar qué saben")
+    SLUG_E = dict(I=("infantil", "Infantil"), P=("primaria", "Primaria"), S=("secundaria", "Secundaria"))
+    combos = [(o, e) for o in SLUG_O for e in SLUG_E if sum(1 for x in SESIONES if x["o"] == o and e in x["e"]) >= 2]
+    enlaces_combos = "".join(f'<div class="pe-c"><h3>{SLUG_E[e][1]}</h3><ul>' + "".join(f'<li><a href="{B}/sesion/{SLUG_O[o]}/{SLUG_E[e][0]}/"><span>{dict(METAS_S)[o]}</span><b>{sum(1 for x in SESIONES if x["o"] == o and e in x["e"])}</b></a></li>' for o in SLUG_O if (o, e) in combos) + "</ul></div>" for e in SLUG_E)
+    pagina("/sesion/", {}, "Elige tu sesión", "Dime etapa, dispositivos y qué buscas. Te enseño las sesiones de tres en tres, lado a lado, para que elijas comparando.",
+           "Elige tu sesión: clases completas con herramientas digitales · Didákora", "Sesiones de Infantil, Primaria y Secundaria con sus minutos, lo que hay que preparar, las herramientas y un plan sin wifi.")
+    for o, e in combos:
+        n = sum(1 for x in SESIONES if x["o"] == o and e in x["e"]); ruta = f"/sesion/{SLUG_O[o]}/{SLUG_E[e][0]}/"; GUIAS_URL.append(ruta)
+        pagina(ruta, {"o": o, "e": e}, f"Sesiones para {VERBO[o]} en {SLUG_E[e][1]}", f"{n} sesiones completas, con sus minutos, lo que hay que preparar y qué hacer si falla el wifi. Cambia los filtros para ver otras.",
+               f"Sesiones para {VERBO[o]} en {SLUG_E[e][1]}", f"{n} sesiones para {VERBO[o]} en {SLUG_E[e][1]} con herramientas digitales: paso a paso, con minutos, preparación y plan sin wifi.")
+    calendario()
+    def mas(x):
+        ls = [f'<a href="{B}/sesion/{SLUG_O[x["o"]]}/{SLUG_E[e][0]}/">{esc(MET[x["o"]])} en {SLUG_E[e][1]}</a>' for e in x["e"] if (x["o"], e) in combos]
+        return f'<div class="se-m"><dt>Más como esta</dt><dd>{"<br>".join(ls)}</dd></div>' if ls else ""
     for x in SESIONES:
         mi, et, ap = datos_s(x)
         li = "".join(f'<li class="sp{"" if h else " sin"}"><span class="sp-m">{m}<small>min</small></span><div><span class="lab">{esc(g)}</span><h3>{esc(t)}</h3><p>{esc(d)}</p>'
@@ -626,7 +653,7 @@ def sesion():
  <p class="se-pie">{WEB.split("//")[1]}/sesion/{x["id"]}/ · Jorge Delgado Aguilera · CC BY-NC-SA 4.0</p>
  <div class="pg-h"><div class="pg-t">{crumbs([("Inicio", f"{B}/"), ("Elige tu sesión", f"{B}/sesion/"), (x["t"], "")])}<h1>{esc(x["t"])}</h1></div><p>{esc(x["r"])}</p></div>
  <div class="se-g">
-  <aside class="se-a"><div class="se-h">{hs}</div><dl><div><dt>Duración</dt><dd>{x["min"]} minutos</dd></div><div><dt>Etapa</dt><dd>{esc(et)}</dd></div><div><dt>Hace falta</dt><dd>{esc(ap)}</dd></div><div><dt>Ejemplo</dt><dd>{esc(x["ej"])}</dd></div></dl>
+  <aside class="se-a"><div class="se-h">{hs}</div><dl><div><dt>Duración</dt><dd>{x["min"]} minutos</dd></div><div><dt>Etapa</dt><dd>{esc(et)}</dd></div><div><dt>Hace falta</dt><dd>{esc(ap)}</dd></div><div><dt>Ejemplo</dt><dd>{esc(x["ej"])}</dd></div>{mas(x)}</dl>
    <div class="se-b"><a class="btn" href="{B}/pdf/{x["id"]}.pdf" target="_blank" rel="noopener" aria-label="Sesión en PDF">PDF</a>{boton_caja("s", x["id"])}</div></aside>
   <div><section class="se-p"><h2>Antes de empezar</h2><p>{esc(x["prep"])}</p></section>
    <section><h2 class="se-t">La sesión</h2><ol class="se-l">{li}</ol></section>
@@ -979,10 +1006,62 @@ def colecciones():
  <div class="co-gr">{cards}</div>
 </main>'''
     write("colecciones/index.html", head("Colecciones de herramientas para cada momento del curso · Didákora", "Listas cortas para una situación concreta: aula sin dispositivos, primer día de clase, evaluar sin examen, tutoría con familias o clase de idiomas.", "/colecciones/") + body + foot())
+# ---------------------------------------------------------------- calendario: una sesión cada semana (/sesion/calendario/, 11-12-2026)
+# (lunes, motivo, sesión, texto). La herramienta sale de la sesión. Solo días mundiales e internacionales comprobados.
+CAL = [("2026-12-07", "Hora del Código · Semana de la Educación en Informática", "bucles-sin-miedo", "Del 7 al 13 de diciembre: una sesión corta para entender qué es un bucle."),
+       ("2026-12-14", "Antes de las vacaciones · cierre del trimestre", "ticket-de-salida", "Veinte minutos para ver qué se llevan del trimestre y qué hay que repasar a la vuelta. Vale para cualquier materia y solo pide el proyector."),
+       ("2027-01-11", "Vuelta de las vacaciones", "primer-dia-con-voz-para-todos", "Buen momento para que todos opinen y renovéis tres normas del grupo."),
+       ("2027-01-18", "Día Internacional de la Educación · 24 de enero", "debate-con-votacion", "Un debate sobre la escuela, por ejemplo: ¿deberíamos tener deberes?"),
+       ("2027-01-25", "Día Escolar de la No Violencia y la Paz · 30 de enero", "debate-por-escrito", "Discrepar con razones y sin gritos: ordenan argumentos y los defienden."),
+       ("2027-02-01", "Día Mundial de los Humedales · 2 de febrero", "quien-vive-cerca", "Buscan datos fiables de los animales de su entorno y comparan especies."),
+       ("2027-02-08", "Día de Internet Segura · 9 de febrero · Día de la Mujer y la Niña en la Ciencia · 11 de febrero", "laboratorio-con-prediccion", "Cambian una variable y explican lo que ven. Para el día 9, repasad juntos el semáforo de las apps de clase."),
+       ("2027-02-15", "Día Internacional de la Lengua Materna · 21 de febrero", "leer-en-voz-alta-con-nativos", "Escuchan las palabras difíciles en boca de hablantes nativos y las leen mejor."),
+       ("2027-02-22", "Antes de la evaluación", "repaso-en-dos-vueltas", "Ven qué fallan y lo corrigen a tiempo, antes del examen."),
+       ("2027-03-01", "Día Mundial de la Vida Silvestre · 3 de marzo", "viaje-con-preguntas", "Describen paisajes y los comparan desde el satélite."),
+       ("2027-03-08", "Día Internacional de la Mujer · 8 de marzo", "arrancar-un-proyecto", "Por ejemplo, una exposición para el centro sobre mujeres de vuestra materia."),
+       ("2027-03-15", "Día de Pi · 14 de marzo", "predice-y-comprueba-fracciones", "Anticipan qué ocurrirá con las fracciones y explican por qué."),
+       ("2027-03-22", "Día Mundial del Agua · 22 de marzo", "animar-un-proceso", "Explican el ciclo del agua con una animación. Si ya estáis en Semana Santa, guárdala para la vuelta.")]
+def franja_semana():
+    """franja fina de «Elige tu sesión»: la sesión de esta semana (la elige el navegador por la fecha)"""
+    SX = {x["id"]: x for x in SESIONES}
+    it = "".join(f'<a class="sem" data-l="{l}" href="{B}/sesion/{i}/" hidden><span class="lab">Esta semana · {esc(m.split(" · ")[0])}</span><b>{esc(SX[i]["t"])}</b></a>' for l, m, i, _ in CAL)
+    return (f'<div class="sem-w">{it}<a class="sem sem-0" href="{B}/sesion/calendario/"><span class="lab">Calendario</span><b>Una sesión para cada semana del curso</b></a>'
+            f'<a class="sem-c" href="{B}/sesion/calendario/">Ver el calendario {ICO["arrow"]}</a></div>'
+            '<script>(function(){var h=new Date(),w=document.querySelector(".sem-w");[].some.call(w.querySelectorAll("[data-l]"),function(a){var l=new Date(a.dataset.l+"T00:00:00"),f=new Date(l);f.setDate(f.getDate()+7);if(h>=l&&h<f){a.hidden=false;w.querySelector(".sem-0").hidden=true;return true}})})()</script>')
+def calendario():
+    SX = {x["id"]: x for x in SESIONES}; MET = dict(METAS_S)
+    def fl(l): a, m, d = (int(x) for x in l.split("-")); return f"{d} de {MESES[m - 1]}"
+    def her(i): return '<div class="cal-h">' + "".join(f'<a class="sp-h" href="{B}/{h}/">{logo(BYID[h], 22)}{esc(corto(h))}</a>' for h in SX[i]["h"]) + "</div>"
+    li = "".join(f'<li data-l="{l}"><span class="cal-d">{fl(l)}</span><div class="cal-t"><span class="lab">{esc(m)}</span><h3><a href="{B}/sesion/{i}/">{esc(SX[i]["t"])}</a></h3><p>{esc(t)}</p></div>{her(i)}</li>' for l, m, i, t in CAL)
+    kit = [i for _, _, i, _ in CAL[1:]][:6]
+    body = f"""
+<main class="pg">
+ <div class="pg-h"><div class="pg-t">{crumbs([("Inicio", f"{B}/"), ("Elige tu sesión", f"{B}/sesion/"), ("Calendario", "")])}<h1>Una sesión cada semana</h1></div><p>El curso por semanas. Cada lunes, una sesión de Didákora y el motivo para darla esa semana.</p></div>
+ <section class="sec" aria-labelledby="h-tri">
+  <div class="sh"><h2 id="h-tri">Semana a semana</h2><p>Las fechas son de días mundiales e internacionales. La de esta semana va marcada.</p></div>
+  <ol class="cal">{li}</ol>
+  <div class="more"><a class="btn solid" href="{B}/sesion/calendario/didakora.ics" download>Añadir a mi calendario {ICO["arrow"]}</a></div>
+  <p class="cal-n">Cada lunes te aparece un aviso con la sesión y su enlace. Vale para Google Calendar, Outlook y el calendario del móvil.</p>
+ </section>
+ <section class="sec" aria-labelledby="h-kit">
+  <div class="cal-k">
+   <div><span class="lab">Para imprimir</span><h2 id="h-kit">El trimestre en papel</h2><p>Seis sesiones del trimestre con sus pasos, la herramienta y qué hacer si falla el wifi. Cada una tiene su PDF.</p></div>
+   <ol>{"".join(f'<li><a href="{B}/pdf/{i}.pdf" target="_blank" rel="noopener">{esc(SX[i]["t"])}</a></li>' for i in kit)}</ol>
+  </div>
+ </section>
+</main>
+<script>(function(){{var h=new Date();[].forEach.call(document.querySelectorAll(".cal li"),function(a){{var l=new Date(a.dataset.l+"T00:00:00"),f=new Date(l);f.setDate(f.getDate()+7);if(h>=l&&h<f)a.classList.add("hoy")}})}})()</script>"""
+    write("sesion/calendario/index.html", head("Una sesión cada semana: calendario escolar · Didákora", "Cada semana del curso, una sesión lista ligada a un día mundial o internacional. Añádelo a tu calendario y te llega un aviso cada lunes.", "/sesion/calendario/", "sesion") + body + foot())
+    ev = []
+    for l, m, i, t in CAL:
+        d = l.replace("-", ""); import datetime as _dt; f = (_dt.date.fromisoformat(l) + _dt.timedelta(days=1)).strftime("%Y%m%d")
+        ev.append(f"BEGIN:VEVENT\r\nUID:{l}-{i}@didakora.es\r\nDTSTAMP:20261211T000000Z\r\nDTSTART;VALUE=DATE:{d}\r\nDTEND;VALUE=DATE:{f}\r\nSUMMARY:Didákora: {SX[i]['t']}\r\nDESCRIPTION:{m.replace(',', chr(92)+',')}. {t.replace(',', chr(92)+',')} {WEB}/sesion/{i}/\r\nURL:{WEB}/sesion/{i}/\r\nEND:VEVENT\r\n")
+    p = os.path.join(H, "sesion/calendario/didakora.ics")
+    open(p, "w", encoding="utf-8", newline="").write("BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//Didákora//Calendario//ES\r\nX-WR-CALNAME:Didákora · una sesión cada semana\r\nCALSCALE:GREGORIAN\r\n" + "".join(ev) + "END:VCALENDAR\r\n")
 def bloque_guias():
     """portada: entrada a comparar, alternativas y colecciones"""
-    c = [("comparar", "Comparar", "Dos o tres herramientas, lado a lado."), ("alternativas", "Alternativas a…", "Parte de la que ya conoces."), ("colecciones", "Colecciones", "Elegidas para cada momento del curso.")]
-    return ('<section class="sec g3" aria-label="Más formas de elegir">' + "".join(f'<a href="{B}/{k}/"><b>{t}</b><span>{d}</span>{ICO["arrow"]}</a>' for k, t, d in c) + "</section>")
+    c = [("comparar", "Comparar", "Dos o tres, lado a lado."), ("alternativas", "Alternativas a…", "Parte de la que ya conoces."), ("colecciones", "Colecciones", "Para cada momento del curso."), ("sesion/calendario", "Calendario", "Una sesión cada semana.")]
+    return ('<section class="sec" aria-labelledby="h-mas"><div class="sh"><h2 id="h-mas">¿No sabes por dónde empezar?</h2><p>Otras formas de encontrar lo que buscas.</p></div><div class="ccg c4">' + "".join(f'<a class="cc" href="{B}/{k}/"><b>{t}</b><span class="cc-d">{d}</span><span class="cc-x" aria-hidden="true">{ICO["ext"]}</span></a>' for k, t, d in c) + "</div></section>")
 
 # ---------------------------------------------------------------- actualidad (blog)
 # Cada post es un JSON (_build/actualidad/<slug>.json) que deja el Maquetador cuando Jorge aprueba el diseño:
@@ -1191,7 +1270,7 @@ def extras():
     rev = lambda t: t.get("rev", REV)
     ult_post = max((p["fecha"][:10] for p in POSTS), default="")
     ult = max([rev(t) for t in TOOLS] + [ult_post])
-    urls = ([(u, ult) for u in ["/", "/todas/", "/destacadas/", "/nuevas/", "/categorias/"] + (["/sesion/"] + [f'/sesion/{x["id"]}/' for x in SESIONES] if SES_PUB else []) + GUIAS_URL] + [("/sobre-mi/", ""), ("/semaforo/", "")] + ([("/privacidad/", "")] if PRIV_PUB else [])
+    urls = ([(u, ult) for u in ["/", "/todas/", "/destacadas/", "/nuevas/", "/categorias/"] + (["/sesion/", "/sesion/calendario/"] + [f'/sesion/{x["id"]}/' for x in SESIONES] + [f"/sesion/{a}/{b}/" for o, a in dict(exp="explorar", cre="crear", equ="debatir", rep="repasar", eva="evaluar").items() for e, b in dict(I="infantil", P="primaria", S="secundaria").items() if sum(1 for x in SESIONES if x["o"] == o and e in x["e"]) >= 2] if SES_PUB else []) + GUIAS_URL] + [("/sobre-mi/", ""), ("/semaforo/", "")] + ([("/privacidad/", "")] if PRIV_PUB else [])
             + [(f"/categorias/{c[0]}/", max(rev(t) for t in TOOLS if t["cs"] == c[0])) for c in CATS]
             + [(f'/{t["id"]}/', rev(t)) for t in TOOLS])
     if POSTS: urls += [("/actualidad/", ult_post)] + [(f"/actualidad/{post_slug(p)}/", p["fecha"][:10]) for p in POSTS]

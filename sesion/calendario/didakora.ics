@@ -1,0 +1,123 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Didákora//Calendario//ES
+X-WR-CALNAME:Didákora · una sesión cada semana
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2026-12-07-bucles-sin-miedo@didakora.es
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Didákora: Bucles sin miedo
+DESCRIPTION:Hora del Código · Semana de la Educación en Informática. Del 7 al 13 de diciembre: una sesión corta para entender qué es un bucle. https://didakora.es/sesion/bucles-sin-miedo/
+URL:https://didakora.es/sesion/bucles-sin-miedo/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-14-ticket-de-salida@didakora.es
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Didákora: Ticket de salida
+DESCRIPTION:Antes de las vacaciones · cierre del trimestre. Veinte minutos para ver qué se llevan del trimestre y qué hay que repasar a la vuelta. Vale para cualquier materia y solo pide el proyector. https://didakora.es/sesion/ticket-de-salida/
+URL:https://didakora.es/sesion/ticket-de-salida/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-11-primer-dia-con-voz-para-todos@didakora.es
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Didákora: Primer día con voz para todos
+DESCRIPTION:Vuelta de las vacaciones. Buen momento para que todos opinen y renovéis tres normas del grupo. https://didakora.es/sesion/primer-dia-con-voz-para-todos/
+URL:https://didakora.es/sesion/primer-dia-con-voz-para-todos/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-18-debate-con-votacion@didakora.es
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Didákora: Debate con votación antes y después
+DESCRIPTION:Día Internacional de la Educación · 24 de enero. Un debate sobre la escuela\, por ejemplo: ¿deberíamos tener deberes? https://didakora.es/sesion/debate-con-votacion/
+URL:https://didakora.es/sesion/debate-con-votacion/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-25-debate-por-escrito@didakora.es
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Didákora: Un debate por escrito y de viva voz
+DESCRIPTION:Día Escolar de la No Violencia y la Paz · 30 de enero. Discrepar con razones y sin gritos: ordenan argumentos y los defienden. https://didakora.es/sesion/debate-por-escrito/
+URL:https://didakora.es/sesion/debate-por-escrito/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-01-quien-vive-cerca@didakora.es
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Didákora: ¿Quién vive cerca?
+DESCRIPTION:Día Mundial de los Humedales · 2 de febrero. Buscan datos fiables de los animales de su entorno y comparan especies. https://didakora.es/sesion/quien-vive-cerca/
+URL:https://didakora.es/sesion/quien-vive-cerca/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-08-laboratorio-con-prediccion@didakora.es
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Didákora: Laboratorio con predicción
+DESCRIPTION:Día de Internet Segura · 9 de febrero · Día de la Mujer y la Niña en la Ciencia · 11 de febrero. Cambian una variable y explican lo que ven. Para el día 9\, repasad juntos el semáforo de las apps de clase. https://didakora.es/sesion/laboratorio-con-prediccion/
+URL:https://didakora.es/sesion/laboratorio-con-prediccion/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-15-leer-en-voz-alta-con-nativos@didakora.es
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Didákora: Leer en voz alta como un nativo
+DESCRIPTION:Día Internacional de la Lengua Materna · 21 de febrero. Escuchan las palabras difíciles en boca de hablantes nativos y las leen mejor. https://didakora.es/sesion/leer-en-voz-alta-con-nativos/
+URL:https://didakora.es/sesion/leer-en-voz-alta-con-nativos/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-22-repaso-en-dos-vueltas@didakora.es
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:Didákora: Repaso en dos vueltas
+DESCRIPTION:Antes de la evaluación. Ven qué fallan y lo corrigen a tiempo\, antes del examen. https://didakora.es/sesion/repaso-en-dos-vueltas/
+URL:https://didakora.es/sesion/repaso-en-dos-vueltas/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-01-viaje-con-preguntas@didakora.es
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Didákora: Un viaje con preguntas
+DESCRIPTION:Día Mundial de la Vida Silvestre · 3 de marzo. Describen paisajes y los comparan desde el satélite. https://didakora.es/sesion/viaje-con-preguntas/
+URL:https://didakora.es/sesion/viaje-con-preguntas/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-08-arrancar-un-proyecto@didakora.es
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:Didákora: Arrancar un proyecto
+DESCRIPTION:Día Internacional de la Mujer · 8 de marzo. Por ejemplo\, una exposición para el centro sobre mujeres de vuestra materia. https://didakora.es/sesion/arrancar-un-proyecto/
+URL:https://didakora.es/sesion/arrancar-un-proyecto/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-15-predice-y-comprueba-fracciones@didakora.es
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Didákora: Predice y comprueba
+DESCRIPTION:Día de Pi · 14 de marzo. Anticipan qué ocurrirá con las fracciones y explican por qué. https://didakora.es/sesion/predice-y-comprueba-fracciones/
+URL:https://didakora.es/sesion/predice-y-comprueba-fracciones/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-22-animar-un-proceso@didakora.es
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:Didákora: Animar un proceso
+DESCRIPTION:Día Mundial del Agua · 22 de marzo. Explican el ciclo del agua con una animación. Si ya estáis en Semana Santa\, guárdala para la vuelta. https://didakora.es/sesion/animar-un-proceso/
+URL:https://didakora.es/sesion/animar-un-proceso/
+END:VEVENT
+END:VCALENDAR
