@@ -738,3 +738,6 @@ a.tag:hover{background:var(--coral3)}
 .se-m dd a{color:inherit;font-weight:700;text-decoration:underline;text-decoration-color:var(--coral);text-underline-offset:3px}.se-m dd a:hover{text-decoration-color:currentColor}
 /* portada en el móvil: menos tarjetas (11-12-2026) */
 @media (max-width:640px){.ps .ps-l{display:none}section[aria-labelledby=h-nuevas] .tcg>:nth-child(n+3),section[aria-labelledby=h-act] .pcg>:nth-child(n+3){display:none}}
+/* arreglos del 14-12-2026: compartir en el móvil y filtro de /todas/ */
+@media (max-width:420px){.comp-i{gap:4px}.comp-i a,.comp-i button{width:34px;height:34px}}
+@media (max-width:640px){.ls .dd{flex:1.15 1 0;min-width:0}.ls .ls-sl{flex:1 1 0;padding:0 12px;white-space:nowrap}.ls .dd-b{padding-left:14px;padding-right:12px;gap:6px}}

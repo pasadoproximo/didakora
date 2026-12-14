@@ -21,7 +21,7 @@ WEB = "https://didakora.es" if not B else SITE + B  # dirección pública de Did
 # Contador de visitas de Jorge (GoatCounter, sin cookies; el mismo que el portfolio). No cuenta en local.
 # Las visitas se apuntan como «didakora.es/ruta» para no mezclarse con las del portfolio, que tienen las mismas rutas («/»).
 GOATCOUNTER = '<script>window.goatcounter={path:function(p){return location.host+p}}</script><script data-goatcounter="https://pasadoproximo.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>'
-V = "145"  # versión de didakora.css / didakora.js
+V = "146"  # versión de didakora.css / didakora.js
 
 d = json.loads(subprocess.check_output(["node", "-e",
     "const s=require('fs').readFileSync(process.argv[1],'utf8');const d=new Function(s+';return {SECTIONS,TOOLS,CHANGES,RECIENTES:typeof RECIENTES==`undefined`?[]:RECIENTES}')();process.stdout.write(JSON.stringify(d))",
@@ -704,7 +704,7 @@ def franja_citas():
             f'<div class="ci-v"><ul class="ci-p">{items}</ul></div>{boton}</section>')
 def autoria():
     # bajo el hero de la portada: quién revisa, cuántas herramientas hay y el mes de la última revisión (se calculan solos)
-    return (f'<p class="hero-a"><img src="{B}/img/jorge.jpg" alt="" width="32" height="32">'
+    return (f'<p class="hero-a"><img src="{B}/img/jorge-64.jpg" alt="" width="32" height="32">'
             f'<span>Revisado a mano por <a href="{SITE}/">Jorge Delgado Aguilera</a> · {len(TOOLS)} herramientas · '
             f'actualizado en {mes_revision()}</span></p>')
 def saber_mas(f):
@@ -1139,7 +1139,7 @@ def post_card(p, img_base=None):
     tema = f'<span class="pc-tema">{esc(p["etiqueta"])}</span>' if p.get("etiqueta") else ""
     return (f'<article class="tc pc"><div class="pc-img">{img}{tema}'
             f'<time class="pc-fecha" datetime="{esc(p["fecha"])}">{esc(fecha_larga(p["fecha"]))}</time></div>'
-            f'<h3><a class="tc-a" href="{B}/actualidad/{s}/">{esc(p["titulo"])}</a></h3><p>{esc(bt_plano(p["entradilla"]))}</p></article>')
+            f'<h3><a class="tc-a" href="{B}/actualidad/{s}/">{esc(p["titulo"].rstrip("."))}</a></h3><p>{esc(bt_plano(p["entradilla"]))}</p></article>')
 def portada_post(p):
     """cabecera del post: la portada (21:9) en pantallas anchas y la miniatura (16:9) en el móvil, para que no se corte el titular"""
     h = bt_img(p.get("portada"), "pa-img portada")
@@ -1177,7 +1177,7 @@ def pagina_post(p, path):
 <main class="pg post">
  <div class="pa-volver">{crumbs([("Inicio", f"{B}/"), ("Actualidad", f"{B}/actualidad/"), (p["titulo"], "")])}</div>
  <header class="pa-h">
-  <h1>{esc(p["titulo"])}</h1>
+  <h1>{esc(p["titulo"].rstrip("."))}</h1>
   <span class="lab">{f"{esc(p['etiqueta'])} · " if p.get("etiqueta") else ""}<time datetime="{esc(p["fecha"])}">{esc(fecha_larga(p["fecha"]))}</time></span>
   <p class="pa-lead">{bt_inline(p["entradilla"])}</p></header>
  {portada_post(p)}
@@ -1194,7 +1194,7 @@ def pagina_post(p, path):
            "datePublished": p["fecha"][:10], "inLanguage": "es", "author": {"@id": PERSONA["@id"]}, "publisher": {"@id": PERSONA["@id"]}, "isPartOf": {"@id": SITIO["@id"]}}
     if (p.get("portada") or {}).get("src"): art["image"] = f'{WEB}{path}{p["portada"]["src"]}'
     mini_og = (p.get("miniatura") or {}).get("src")  # al compartir, la miniatura (16:9): la portada (21:9) se recorta en las redes
-    return head(f'{p["titulo"]} · Didákora', desc_post(p), path, "actualidad", ld=[art, migas(("Inicio", "/"), ("Actualidad", "/actualidad/"), (bt_plano(p["titulo"]).rstrip("."), path))],
+    return head(f'{p["titulo"].rstrip(".")} · Didákora', desc_post(p), path, "actualidad", ld=[art, migas(("Inicio", "/"), ("Actualidad", "/actualidad/"), (bt_plano(p["titulo"]).rstrip("."), path))],
                 img=f'{WEB}{path}{mini_og}' if mini_og else art.get("image"), img_alt=bt_plano(p["titulo"]).rstrip(".") if art.get("image") else "", tipo="article").replace("</head>", lectura + "</head>", 1) + body + foot()
 def seccion_actualidad():
     if not POSTS: return ""
