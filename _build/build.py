@@ -231,7 +231,8 @@ QCORTO = {"codeorg": "Code.org ofrece cursos gratuitos de programación por nive
           "readua": "El banco REA de la Junta de Andalucía ofrece situaciones de aprendizaje completas con enfoque DUA",
           "snap": "Snap! es un lenguaje de programación por bloques de Berkeley, como Scratch pero más avanzado",
           "loop": "Microsoft Loop es un espacio de trabajo compartido con tareas, tablas y notas en tiempo real",
-          "phet": "PhET ofrece simulaciones gratuitas de física, química, biología y matemáticas, en español"}
+          "phet": "PhET ofrece simulaciones gratuitas de física, química, biología y matemáticas, en español",
+          "bookcreator": "Book Creator permite crear libros digitales con texto, imágenes, dibujos, audio y vídeo"}
 def descripcion_buscador(t, f):
     """PROPUESTA (11-12-2026): frases cortas que deciden el clic. Qué es (la primera idea de «Qué es»), qué cuenta hace falta,
     para qué etapa (solo las del alumnado) y qué trae la ficha. Si pasa de 160 letras, sale primero lo que trae la ficha."""
