@@ -981,4 +981,4 @@ body:has(#mc-e[hidden]) .fin,body:has(#mc-e[hidden]) .dkm{margin-top:34px}
 @media (max-width:840px){.js .lockup .caja{display:none}.js .lockup{margin-left:-32.6px}}
 @media (max-width:440px){.js .lockup{margin-left:-29.3px}}
 @media (max-width:840px){.js .bar{padding-left:15px;padding-right:15px}}
-@media (max-width:440px){.js .bar{padding-left:23px;padding-right:23px}.js .bar .cj-b{margin-right:-4px}}
+@media (max-width:440px){.js .bar{padding-left:23px;padding-right:19px}.js .bar .cj-b{margin-right:-4px}}
