@@ -2,7 +2,7 @@
 
 > Catálogo de herramientas digitales para docentes de Infantil, Primaria, Secundaria y Bachillerato en España. Cada ficha explica qué es la herramienta, para qué sirve en clase, en qué dispositivos funciona, si pide cuenta y la edad mínima cuando sus condiciones la indican. La hace Jorge Delgado Aguilera, profesor de Geografía e Historia y diseñador de materiales educativos digitales. Un equipo de agentes de IA le propone cambios y él los comprueba antes de publicarlos.
 
-Herramientas: 212. Última revisión: diciembre de 2026.
+Herramientas: 222. Última revisión: diciembre de 2026.
 
 ## Páginas principales
 
@@ -24,6 +24,8 @@ Herramientas: 212. Última revisión: diciembre de 2026.
 - [Si el alumnado no tiene correo](https://didakora.es/colecciones/sin-correo/): Ninguna pide al alumnado una cuenta con correo. Solo te registras tú, si hace falta.
 - [Tutoría y familias](https://didakora.es/colecciones/tutoria-y-familias/): Para organizar las tutorías y mantener informadas a las familias.
 - [Clase de idiomas](https://didakora.es/colecciones/clase-de-idiomas/): Para escuchar, leer, escribir y pronunciar, sin cuenta del alumnado.
+- [Atención a la diversidad](https://didakora.es/colecciones/atencion-a-la-diversidad/): Pictogramas, lectura en voz alta, dictado y apoyos para que cada alumno acceda a la tarea a su manera.
+- [Alumnado recién llegado](https://didakora.es/colecciones/alumnado-recien-llegado/): Traducir, comunicarse con pictogramas y practicar el español con el alumnado que aún no lo habla.
 - [Software libre](https://didakora.es/colecciones/software-libre/): Las herramientas de Didákora que la guía del INTEF marca como software libre o de código abierto. Su código es público y se pueden usar, instalar y compartir sin pagar licencias.
 
 ## Alternativas
@@ -141,6 +143,16 @@ Herramientas propias de Geografía e Historia, Ciencias, Idiomas, Educación Fí
 - [Ancient Earth](https://didakora.es/ancientearth/): Ancient Earth es un globo interactivo que muestra la posición de los continentes en distintos momentos de la historia de la Tierra.
 - [Atlas Didáctico del IGN](https://didakora.es/atlasign/): El Atlas Didáctico es un recurso educativo abierto del Instituto Geográfico Nacional.
 - [GeoSapiens](https://didakora.es/geosapiens/): GeoSapiens es un juego de mapas interactivos del Instituto Geográfico Nacional para estudiar la geografía física y política.
+- [MAN Aula Virtual](https://didakora.es/manaula/): MAN Aula Virtual es la plataforma educativa del Museo Arqueológico Nacional, hecha con Samsung, para recorrer el museo desde el aula.
+- [Chronas](https://didakora.es/chronas/): Chronas es un mapa histórico interactivo del mundo con una línea del tiempo que va del 500 a.
+- [PARES](https://didakora.es/pares/): PARES es el Portal de Archivos Españoles, la principal plataforma del Ministerio de Cultura para difundir el patrimonio documental.
+- [Línea del tiempo del Museo del Prado](https://didakora.es/pradotiempo/): La Línea del tiempo del Museo del Prado es una herramienta de su web para comparar los autores y las obras de la colección con hasta cuatro capas de conocimiento a la vez.
+- [Comparador de ortofotos y Fototeca del IGN](https://didakora.es/ignpnoa/): El Comparador de ortofotos del IGN es un visor del Instituto Geográfico Nacional que enseña a la vez dos fotos aéreas de un mismo lugar, de años distintos, a pantalla partida.
+- [Seterra](https://didakora.es/seterra/): Seterra es un juego de geografía de GeoGuessr con más de 400 cuestionarios de mapas personalizables: países, capitales, banderas, océanos, lagos y mucho más.
+- [Gapminder](https://didakora.es/gapminder/): Gapminder es una fundación educativa sueca e independiente, sin ánimo de lucro, con herramientas gratuitas para entender el mundo con datos.
+- [Our World in Data](https://didakora.es/owid/): Our World in Data es una web gratuita y sin ánimo de lucro con más de 14.000 gráficos interactivos sobre más de 120 temas, como población, pobreza, salud o medio ambiente.
+- [Sutori](https://didakora.es/sutori/): Sutori es una herramienta en línea para crear líneas del tiempo y presentaciones en formato vertical, pensada para el aula y sobre todo para Historia.
+- [Timeline JS](https://didakora.es/timelinejs/): Timeline JS es una herramienta de código abierto del Knight Lab de la Universidad Northwestern para crear líneas del tiempo interactivas.
 - [GeoGebra](https://didakora.es/geogebra/): GeoGebra es una aplicación de matemáticas dinámicas que une geometría, álgebra, funciones, estadística y cálculo.
 - [Desmos](https://didakora.es/desmos/): Desmos reúne calculadoras gráfica, geométrica y científica en línea.
 - [GNU Octave](https://didakora.es/octave/): GNU Octave es un lenguaje de programación científica para hacer cálculos numéricos y dibujar gráficas en 2D y 3D.
