@@ -1,0 +1,89 @@
+WEBVTT
+
+00:00:03.300 --> 00:00:07.820
+Snap! es un lenguaje de programación
+por bloques de la Universidad de Berkeley.
+
+00:00:07.860 --> 00:00:10.780
+Se parece a Scratch, pero llega más lejos.
+
+00:00:10.820 --> 00:00:14.340
+Se abre en el navegador,
+sin instalar nada ni crear una cuenta.
+
+00:00:15.190 --> 00:00:18.830
+A la izquierda tienes los bloques,
+ordenados por colores.
+
+00:00:18.870 --> 00:00:22.430
+En el centro, el área de programas,
+donde los encajas.
+
+00:00:22.470 --> 00:00:25.590
+A la derecha, el escenario,
+donde ves lo que pasa.
+
+00:00:26.440 --> 00:00:28.320
+Vamos a dibujar un cuadrado.
+
+00:00:28.360 --> 00:00:33.760
+En Lápiz está el bloque bajar lápiz:
+así el objeto deja rastro al moverse.
+
+00:00:33.800 --> 00:00:39.320
+Después, repetir cuatro veces:
+avanzar cien pasos y girar noventa grados.
+
+00:00:40.170 --> 00:00:41.810
+Pulsa la bandera verde.
+
+00:00:41.850 --> 00:00:43.130
+Ahí está el cuadrado.
+
+00:00:43.980 --> 00:00:48.420
+Si repites seis veces
+y giras sesenta grados, sale un hexágono.
+
+00:00:48.460 --> 00:00:50.940
+Así se descubre de dónde
+salen los ángulos.
+
+00:00:51.790 --> 00:00:55.750
+Lo que hace especial a Snap!
+es que puedes crear tus propios bloques.
+
+00:00:55.790 --> 00:00:59.030
+Con Crear bloque hemos
+hecho uno nuevo: polígono.
+
+00:00:59.070 --> 00:01:01.630
+Le dices cuántos lados
+quieres y lo dibuja.
+
+00:01:02.480 --> 00:01:04.680
+Por dentro es el mismo programa:
+
+00:01:04.720 --> 00:01:06.920
+repite tantas veces como lados tenga
+
+00:01:06.960 --> 00:01:10.240
+y gira trescientos sesenta
+grados entre el número de lados.
+
+00:01:11.090 --> 00:01:16.170
+Para guardar sin cuenta, abre el menú
+del archivo y elige Exportar proyecto.
+
+00:01:16.210 --> 00:01:17.770
+Se descarga en tu ordenador.
+
+00:01:17.810 --> 00:01:19.810
+Otro día lo abres con Importar.
+
+00:01:20.660 --> 00:01:24.860
+Va muy bien cuando el grupo ya
+se maneja con Scratch y pide más.
+
+00:01:24.900 --> 00:01:27.700
+Tienes todo esto en la ficha de Snap!
+en Didákora.

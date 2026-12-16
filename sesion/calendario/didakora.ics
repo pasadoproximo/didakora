@@ -1,0 +1,231 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Didákora//Calendario//ES
+X-WR-CALNAME:Didákora · una sesión cada semana
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2026-12-07-bucles-sin-miedo@didakora.es
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Didákora: Bucles sin miedo
+DESCRIPTION:Hora del Código · Semana de la Educación en Informática. Del 7 al 13 de diciembre: una sesión corta para entender qué es un bucle. https://didakora.es/sesion/bucles-sin-miedo/
+URL:https://didakora.es/sesion/bucles-sin-miedo/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-14-ticket-de-salida@didakora.es
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Didákora: Ticket de salida
+DESCRIPTION:Antes de las vacaciones · cierre del trimestre. Doce minutos para ver qué se llevan del trimestre y qué hay que repasar a la vuelta. Vale para cualquier materia y solo pide el proyector. https://didakora.es/sesion/ticket-de-salida/
+URL:https://didakora.es/sesion/ticket-de-salida/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-11-del-bloque-al-texto@didakora.es
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Didákora: Del bloque al texto
+DESCRIPTION:Día Mundial de la Lógica · 14 de enero. Quien ya programa con bloques escribe su primer programa con texto y aprende a leer los avisos de error antes de pedir ayuda. https://didakora.es/sesion/del-bloque-al-texto/
+URL:https://didakora.es/sesion/del-bloque-al-texto/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-18-debate-con-votacion@didakora.es
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Didákora: Debate con votación antes y después
+DESCRIPTION:Día Internacional de la Educación · 24 de enero. Un debate sobre la escuela\, por ejemplo: ¿deberíamos tener deberes? https://didakora.es/sesion/debate-con-votacion/
+URL:https://didakora.es/sesion/debate-con-votacion/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-25-la-voz-de-cada-momento@didakora.es
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Didákora: La voz de cada momento
+DESCRIPTION:Día Internacional de la Coexistencia Pacífica · 28 de enero. Para convivir mejor en el aula\, acuerdan qué voz toca en cada momento y la ven subir y bajar en el medidor de ruido. https://didakora.es/sesion/la-voz-de-cada-momento/
+URL:https://didakora.es/sesion/la-voz-de-cada-momento/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-01-quien-vive-cerca@didakora.es
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Didákora: ¿Quién vive cerca?
+DESCRIPTION:Día Mundial de los Humedales · 2 de febrero. Investigan vertebrados de vuestra zona en una fuente fiable y comparan especies. Si tenéis un humedal cerca\, elegid sus aves y anfibios. https://didakora.es/sesion/quien-vive-cerca/
+URL:https://didakora.es/sesion/quien-vive-cerca/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-08-contrasenas-que-nadie-adivina@didakora.es
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Didákora: Contraseñas que nadie adivina
+DESCRIPTION:Día de Internet Segura · 9 de febrero · Primaria. Juegan a distinguir contraseñas seguras de mensajes trampa y acaban con cinco reglas en un cartel de la clase. https://didakora.es/sesion/contrasenas-que-nadie-adivina/
+URL:https://didakora.es/sesion/contrasenas-que-nadie-adivina/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-15-un-cuento-con-pictogramas@didakora.es
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Didákora: Un cuento con pictogramas
+DESCRIPTION:Día Internacional de la Lengua Materna · 21 de febrero · Infantil. Inventan un cuento entre todos y lo leen en pictogramas. Los dibujos ayudan a seguirlo también a quien en casa habla otra lengua. https://didakora.es/sesion/un-cuento-con-pictogramas/
+URL:https://didakora.es/sesion/un-cuento-con-pictogramas/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-22-repaso-en-dos-vueltas@didakora.es
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:Didákora: Repaso en dos vueltas
+DESCRIPTION:Antes de la evaluación. Ven qué fallan y lo corrigen a tiempo\, antes del examen. https://didakora.es/sesion/repaso-en-dos-vueltas/
+URL:https://didakora.es/sesion/repaso-en-dos-vueltas/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-01-dibujar-una-melodia@didakora.es
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Didákora: Dibujar una melodía
+DESCRIPTION:Día Mundial de la Audición · 3 de marzo. Escuchan con atención sonidos graves y agudos\, los ven en una cuadrícula y crean una melodía entre todos. https://didakora.es/sesion/dibujar-una-melodia/
+URL:https://didakora.es/sesion/dibujar-una-melodia/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-08-una-mujer-de-la-historia-se-presenta@didakora.es
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:Didákora: Una mujer de la historia se presenta
+DESCRIPTION:Día Internacional de la Mujer · 8 de marzo · Primaria. Cada equipo investiga a una mujer de la historia\, escribe lo que contaría de sí misma y le da voz en un retrato que habla. https://didakora.es/sesion/una-mujer-de-la-historia-se-presenta/
+URL:https://didakora.es/sesion/una-mujer-de-la-historia-se-presenta/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-15-leer-en-voz-alta-con-nativos@didakora.es
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Didákora: Leer en voz alta como un nativo
+DESCRIPTION:Día Mundial de la Poesía · 21 de marzo · Secundaria. Escuchan las palabras difíciles de un poema en boca de hablantes nativos y después lo leen mejor en voz alta. https://didakora.es/sesion/leer-en-voz-alta-con-nativos/
+URL:https://didakora.es/sesion/leer-en-voz-alta-con-nativos/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-22-animar-un-proceso@didakora.es
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:Didákora: Animar un proceso
+DESCRIPTION:Día Mundial del Agua · 22 de marzo. Explican el ciclo del agua con una animación. Si ya estáis en Semana Santa\, guárdala para la vuelta. https://didakora.es/sesion/animar-un-proceso/
+URL:https://didakora.es/sesion/animar-un-proceso/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-05-un-salto-a-camara-lenta@didakora.es
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270406
+SUMMARY:Didákora: Un salto a cámara lenta
+DESCRIPTION:Día Internacional del Deporte para el Desarrollo y la Paz · 6 de abril · Secundaria. Ven un salto a cámara lenta\, eligen en qué fijarse y mejoran el suyo por tríos. Nadie graba a nadie. https://didakora.es/sesion/un-salto-a-camara-lenta/
+URL:https://didakora.es/sesion/un-salto-a-camara-lenta/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-12-el-cole-desde-el-cielo@didakora.es
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270413
+SUMMARY:Didákora: El cole desde el cielo
+DESCRIPTION:Día Internacional de los Vuelos Espaciales Tripulados · 12 de abril. El mismo día que Gagarin voló al espacio\, miran su cole desde arriba y descubren cómo se ve el mundo a vista de satélite. https://didakora.es/sesion/el-cole-desde-el-cielo/
+URL:https://didakora.es/sesion/el-cole-desde-el-cielo/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-19-libro-de-adivinanzas@didakora.es
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270420
+SUMMARY:Didákora: Un libro de adivinanzas de animales
+DESCRIPTION:Día Mundial del Libro · 23 de abril · Primaria. Para el Día del Libro\, cada pareja escribe una adivinanza de animales y la clase publica su propio libro. https://didakora.es/sesion/libro-de-adivinanzas/
+URL:https://didakora.es/sesion/libro-de-adivinanzas/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-26-capas-de-musica@didakora.es
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270427
+SUMMARY:Didákora: Capas de música
+DESCRIPTION:Día Internacional del Jazz · 30 de abril. Como en una banda\, cada sonido es una capa: las reconocen y componen una pieza que entra y sale. Después\, comparadla con un tema de jazz. https://didakora.es/sesion/capas-de-musica/
+URL:https://didakora.es/sesion/capas-de-musica/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-03-frances-con-video@didakora.es
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270504
+SUMMARY:Didákora: Francés: entender un vídeo
+DESCRIPTION:Día de Europa · 9 de mayo · Secundaria. Una lengua vecina: entienden un vídeo en francés y preparan un diálogo con sus palabras clave. https://didakora.es/sesion/frances-con-video/
+URL:https://didakora.es/sesion/frances-con-video/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-10-laboratorio-con-prediccion@didakora.es
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270511
+SUMMARY:Didákora: Laboratorio con predicción
+DESCRIPTION:Día Internacional de la Luz · 16 de mayo. Con la simulación de circuitos predicen si la bombilla brillará más o menos y lo comprueban cambiando una sola cosa cada vez. https://didakora.es/sesion/laboratorio-con-prediccion/
+URL:https://didakora.es/sesion/laboratorio-con-prediccion/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-17-memoria-de-animales@didakora.es
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
+SUMMARY:Didákora: Memoria de animales
+DESCRIPTION:Día Internacional de la Diversidad Biológica · 22 de mayo · Infantil. Juegan a la memoria con animales de la granja\, del bosque y del mar y deciden dónde vive cada uno. https://didakora.es/sesion/memoria-de-animales/
+URL:https://didakora.es/sesion/memoria-de-animales/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-24-la-rubrica-antes-del-trabajo@didakora.es
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270525
+SUMMARY:Didákora: La rúbrica antes del trabajo
+DESCRIPTION:Recta final del curso · Secundaria. Si cerráis el curso con exposiciones orales\, hacen la rúbrica entre todos y la prueban con su pareja antes de que cuente. https://didakora.es/sesion/la-rubrica-antes-del-trabajo/
+URL:https://didakora.es/sesion/la-rubrica-antes-del-trabajo/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-31-viaje-con-preguntas@didakora.es
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:Didákora: Un viaje con preguntas
+DESCRIPTION:Día Mundial del Medio Ambiente · 5 de junio. Con las imágenes históricas de Google Earth comparan un mismo lugar en dos fechas y se preguntan qué ha cambiado y por qué. https://didakora.es/sesion/viaje-con-preguntas/
+URL:https://didakora.es/sesion/viaje-con-preguntas/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-07-el-camino-a-casa@didakora.es
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270608
+SUMMARY:Didákora: El camino a casa
+DESCRIPTION:Día Internacional del Juego · 11 de junio. Primero juegan a ser un robot que solo obedece tres órdenes. Después llevan a su personaje hasta casa con bloques. https://didakora.es/sesion/el-camino-a-casa/
+URL:https://didakora.es/sesion/el-camino-a-casa/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-14-cuestionario-y-mesas-de-expertos@didakora.es
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270615
+SUMMARY:Didákora: Cuestionario y mesas de expertos
+DESCRIPTION:Antes de la evaluación final. Un cuestionario rápido les muestra qué fallan y en las mesas de expertos se lo explican entre ellos antes del examen. https://didakora.es/sesion/cuestionario-y-mesas-de-expertos/
+URL:https://didakora.es/sesion/cuestionario-y-mesas-de-expertos/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-21-las-estaciones-en-un-puzle@didakora.es
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270622
+SUMMARY:Didákora: Las estaciones en un puzle
+DESCRIPTION:Día Internacional de la Celebración del Solsticio · 21 de junio · Infantil. Empieza el verano: relacionan la ropa y los objetos con cada estación\, primero en la pantalla y después en los aros del suelo. https://didakora.es/sesion/las-estaciones-en-un-puzle/
+URL:https://didakora.es/sesion/las-estaciones-en-un-puzle/
+END:VEVENT
+END:VCALENDAR
