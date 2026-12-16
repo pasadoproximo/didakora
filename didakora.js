@@ -275,7 +275,7 @@ addEventListener('beforeprint',()=>document.querySelectorAll('.faq details').for
   if(!n){el.innerHTML='';return}
   const tabs='<div class="mc-tb" role="tablist" aria-label="Lo que hay en la caja">'+['h','s'].map(k=>'<button type="button" role="tab" id="mc-'+k+'" aria-controls="mc-pn" aria-selected="'+(tab===k)+'" tabindex="'+(tab===k?0:-1)+'" data-t="'+k+'"'+(d[k].length?'':' disabled')+'>'+(k==='h'?'Herramientas':'Sesiones')+' <span>'+d[k].length+'</span></button>').join('')+'</div>';
   const acc='<div class="mc-ac">'+(ver?'<button type="button" class="mc-b on" data-a="todo">'+IG+'<span>Guardarlo en mi caja</span></button><a class="mc-b" href="'+B+'/mi-caja/">Ver la mía</a>':
-   '<button type="button" class="mc-b on" data-a="copia" aria-label="Copiar el enlace de tu caja">'+IL+'<span>Copiar el enlace</span></button><button type="button" class="mc-b mc-v" data-a="vacia" aria-label="'+VACIAR+'" title="'+VACIAR+'">'+IP+'<span aria-hidden="true">¿Vaciar?</span></button>')+'</div>';
+   '<button type="button" class="mc-b mc-m" data-movil>'+SV('M8.6 2.5h6.8a2.1 2.1 0 0 1 2.1 2.1v14.8a2.1 2.1 0 0 1-2.1 2.1H8.6a2.1 2.1 0 0 1-2.1-2.1V4.6a2.1 2.1 0 0 1 2.1-2.1zM10.5 18h3')+'<span>Añadir al móvil</span></button><button type="button" class="mc-b on" data-a="copia" aria-label="Copiar el enlace de tu caja">'+IL+'<span>Copiar el enlace</span></button><button type="button" class="mc-b mc-v" data-a="vacia" aria-label="'+VACIAR+'" title="'+VACIAR+'">'+IP+'<span aria-hidden="true">¿Vaciar?</span></button>')+'</div>';
   const quita=(k,i,t)=>ver?'':'<button type="button" class="mc-x" data-q="'+k+':'+i+'" aria-label="Quitar '+esc(t)+'">'+X+'</button>';
   const lista=tab==='h'?d.h.map(i=>{const x=D.h[i];return '<li class="mc-i" data-id="'+i+'"><a href="'+B+'/'+i+'/"><span class="lg">'+(x[1]?img(i,44):esc(x[0].charAt(0)))+'</span><b>'+esc(x[0])+'</b></a>'+quita('h',i,x[0])+'</li>'}).join(''):
    d.s.map(i=>{const x=D.s[i];return '<li class="mc-s" data-id="'+i+'"><a href="'+B+'/sesion/'+i+'/"><b>'+esc(x[0])+'</b><span class="mc-si">'+x[1]+' min · '+esc(x[2])+'</span><span class="mc-sb" aria-hidden="true">'+x[3].map(p=>'<i'+(p[1]?' class="on"':'')+' style="flex:'+p[0]+' 1 0"></i>').join('')+'</span><span class="mc-sf"><span class="mc-st">'+x[4].map(h=>img(h,24,D.h[h]?D.h[h][0]:'')).join('')+'</span><span class="mc-sv">'+FL+'</span></span></a>'+quita('s',i,x[0])+'</li>'}).join('');
@@ -331,3 +331,19 @@ document.querySelectorAll('.ci-b').forEach(b => b.addEventListener('click', () =
 }));
 (()=>{const fh=document.querySelector('.fh')||document.querySelector('main.se .pg-h'),bm=document.querySelector('.bm');if(!fh||!bm)return;
  const v=()=>bm.classList.toggle('vis',fh.getBoundingClientRect().bottom<0);addEventListener('scroll',v,{passive:true});v()})();
+(()=>{
+ const app=matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
+ if(app){document.documentElement.classList.add('dk-app');return}
+ let ins=null;const tactil=matchMedia('(pointer:coarse)').matches;
+ const ya=()=>document.querySelectorAll('.dkm-ya').forEach(b=>b.hidden=!ins);
+ addEventListener('beforeinstallprompt',e=>{e.preventDefault();if(tactil){ins=e;ya()}});
+ addEventListener('appinstalled',()=>{ins=null;document.documentElement.classList.add('dk-app')});
+ const pasos=()=>{const m=document.getElementById('movil');if(!m)return;m.hidden=false;ya();
+  const quieto=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  requestAnimationFrame(()=>{m.scrollIntoView({behavior:quieto?'auto':'smooth',block:'start'});m.focus({preventScroll:true})})};
+ const instala=async()=>{if(!ins)return false;const e=ins;ins=null;ya();e.prompt();try{await e.userChoice}catch(_){}return true};
+ document.addEventListener('click',async e=>{
+  const b=e.target.closest('[data-movil]');if(b){e.preventDefault();if(!(await instala()))pasos();return}
+  if(e.target.closest('.dkm-ya')){e.preventDefault();instala()}});
+ if(location.hash==='#movil')addEventListener('load',()=>setTimeout(pasos,60));
+})();
