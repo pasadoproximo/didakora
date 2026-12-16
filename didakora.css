@@ -543,7 +543,7 @@ a.tag:hover{background:var(--coral3)}
 @media (prefers-reduced-motion:no-preference){.mc-cj.ab .mc-tr path{animation:mc-abre .9s cubic-bezier(.3,.7,.3,1.4) backwards}.mc-in.sube>span{animation:mc-sube .55s cubic-bezier(.3,.7,.3,1.2) backwards}.mc-in>span{transition:transform .45s cubic-bezier(.3,.7,.3,1.2)}}
 @media (prefers-reduced-motion:reduce){.mc-g li,.mc-s a,.mc-i .lg{transition:none!important}.mc-s a:hover,.mc-i a:hover .lg{transform:none}}
 @keyframes mc-abre{from{transform:rotate(0)}}@keyframes mc-sube{from{opacity:0;translate:0 40px}}
-.mc-bar{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;margin:0 0 16px}
+.mc-bar{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;margin:0 0 28px}
 .mc-tb,.mc-ac{display:inline-flex;flex-wrap:wrap;gap:4px;background:#fff;box-shadow:0 0 0 1px var(--line);border-radius:999px;padding:4px}
 .mc-tb button,.mc-b{display:inline-flex;align-items:center;gap:8px;border:0;background:none;border-radius:999px;padding:10px 18px;font:700 16px var(--f-body);color:var(--navy);text-decoration:none;cursor:pointer;transition:background .2s,color .2s}
 .mc-tb button[aria-selected=true]{background:var(--navy);color:#fff}.mc-tb button span{opacity:.6}.mc-tb button:disabled{opacity:.45;cursor:default}
@@ -906,7 +906,8 @@ main:has(> .bol:last-child) + .fin{margin-top:56px}
 .pg-h p{text-wrap:balance}
 @media (max-width:640px){.js .bm{transition:transform .45s cubic-bezier(.3,.7,.3,1.2),opacity .3s,visibility 0s .3s}.js .bm:not(.vis),.js body:has(.mm-b[aria-expanded="true"]) .bm{visibility:hidden}.js .bm.vis{visibility:visible;transition-delay:0s}}
 .co-l .g-it{align-items:start}.co-l .g-it>.lg{margin-top:2px}
-@media (max-width:640px){.ft{justify-content:center;text-align:center}.ft p{flex-basis:100%}.ft-pv,.ft-pv.s{margin:0 8px}}
+@media (max-width:640px){.ft{justify-content:center;text-align:center}.ft p{flex-basis:100%;order:9}.ft-pv,.ft-pv.s{margin:0 8px}}
+@media (max-width:400px){.ft{column-gap:6px}.ft-pv,.ft-pv.s{margin:0 6px}}
 .comp.c.sem-cp{margin:0 0 30px;padding-top:0;border-top:0;justify-content:space-between}.sem-cp .lab{display:none}.sem-cp .comp-i{order:1}.sem-cp .comp-ok{order:2}.sem-cp .sem-dl{order:3;margin-left:auto}
 @media (max-width:640px){.comp.c.sem-cp{justify-content:center;margin-left:0;margin-right:0}.sem-cp .comp-i{width:100%;justify-content:center}.sem-cp .sem-dl{margin:8px auto 0}}
 .hz5 .sf-fr,.hz5 .sf-bk{box-shadow:0 2px 6px rgba(6,16,51,.10),0 24px 40px -16px rgba(6,16,51,.45)}
@@ -943,7 +944,7 @@ main:has(> .bol:last-child) + .fin{margin-top:56px}
 .lsk .ls{margin:0}.lsk .ls-sl{height:52px}
 @media (max-width:640px){.lsk{border-radius:34px;padding:8px;margin:0 0 14px}.lsk .ls{gap:8px}.lsk .hs-r{gap:8px}.lsk .ls-bt{gap:8px}}
 .dk-i{display:grid;place-items:center;aspect-ratio:1;background:#fff;border-radius:24%;flex:none}.dk-i svg{width:66%;height:auto}
-.dkm{scroll-margin-top:96px;background:#fff;border:1px solid var(--line);border-radius:26px;padding:22px;margin:28px 0 0;outline:none}
+.dkm{scroll-margin-top:96px;background:#fff;border:1px solid var(--line);border-radius:26px;padding:22px;margin:110px 0 0;outline:none}
 .dkm-h{display:flex;gap:14px;align-items:center;margin-bottom:16px}.dkm-h .dk-i{width:54px;box-shadow:0 2px 8px rgba(6,16,51,.14)}.dkm-h>div{flex:1;min-width:0}
 .dkm h2{margin:0;font:800 19px/1.2 var(--f-disp);letter-spacing:-.01em;color:var(--navy)}.dkm-h p{margin:2px 0 0;color:var(--mut);font-size:15.5px;line-height:1.4}
 .dk-p{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.dk-p>div{background:var(--bg);border-radius:18px;padding:14px 16px}
@@ -975,3 +976,5 @@ main:has(> .bol:last-child) + .fin{margin-top:56px}
 @media (max-width:900px),(pointer:coarse){.dkm-b{grid-template-columns:minmax(0,1fr)}.dkm-qr{display:none}.dkm-b .dk-p{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:600px){.dkm-b .dk-p{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:640px),(pointer:coarse){.dqr{display:none}}
+body:has(#mc-e[hidden]) .fin,body:has(#mc-e[hidden]) .dkm{margin-top:34px}
+@media (min-width:601px){.mc-bar{margin-bottom:86px}body:has(#mc-e[hidden]) .fin,body:has(#mc-e[hidden]) .dkm{margin-top:100px}}
