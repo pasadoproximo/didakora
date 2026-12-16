@@ -343,7 +343,7 @@ document.querySelectorAll('.ci-b').forEach(b => b.addEventListener('click', () =
   requestAnimationFrame(()=>{m.scrollIntoView({behavior:quieto?'auto':'smooth',block:'start'});m.focus({preventScroll:true})})};
  const instala=async()=>{if(!ins)return false;const e=ins;ins=null;ya();e.prompt();try{await e.userChoice}catch(_){}return true};
  document.addEventListener('click',async e=>{
-  const b=e.target.closest('[data-movil]');if(b){e.preventDefault();if(!(await instala()))pasos();return}
+  const b=e.target.closest('[data-movil]');if(b){e.preventDefault();if(await instala())return;if(document.getElementById('movil'))pasos();else if(b.href)location.href=b.href;return}
   if(e.target.closest('.dkm-ya')){e.preventDefault();instala()}});
  if(location.hash==='#movil')addEventListener('load',()=>setTimeout(pasos,60));
 })();
