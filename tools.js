@@ -295,7 +295,7 @@ const TOOLS = [
     c:"Primaria, ESO y Bachillerato", disp:"Uno por alumno (móvil, tablet u ordenador) o proyectado", cta:"No necesita: entra con un código (las clases con tareas sí piden cuenta)", coste:"Gratuito",
     datos:"Con menos de 14 años, la cuenta la crea la familia. Para jugar y para los retos no hace falta" },
   { id:"runningreality", rev:"2026-12-17", s:"aula", cat:"geohis", st:"nueva", n:"Running Reality", url:"https://www.runningreality.org/",
-    a:"Explora el mundo en cualquier fecha desde el 3000 a. C. hasta hoy, con fronteras, ciudades y escenas en 2D y 3D (en inglés).",
+    a:"Mapa histórico de la historia del mundo: elige cualquier fecha desde el 3000 a. C. hasta hoy y ve fronteras, ciudades y escenas en 2D y 3D (en inglés).",
     i:["Ver el mundo el día de la caída de Constantinopla","Comparar Europa en 1492 y en 1648","Recorrer en 3D una ciudad de otra época"],
     c:"ESO y Bachillerato", disp:"Uno por pareja o proyectado (mejor en ordenador)", cta:"No necesita: el docente comparte un enlace", coste:"Gratuito con anuncios (extras de pago)",
     datos:"Lleva anuncios de Google sin iniciar sesión: el enlace para el alumnado los quita. Caminar, hablar con personajes y sincronizar la clase son de pago" },
@@ -980,7 +980,7 @@ const TOOLS = [
 ];
 const RECIENTES = [
   { id:"educathyssen", txt:"Documentales y textos sobre las obras del Thyssen.", q:["Museo Thyssen", "recursos del Museo Thyssen", "docuwebs de arte"] },
-  { id:"runningreality", txt:"El mundo en cualquier fecha, del 3000 a. C. a hoy.", q:["mapa del mundo en cualquier año", "historia del mundo en 3D"] },
+  { id:"runningreality", txt:"El mundo en cualquier fecha, del 3000 a. C. a hoy.", q:["historia del mundo", "mapa histórico del mundo por fechas", "mapa del mundo en cualquier año", "historia del mundo en 3D"] },
   { id:"tuthor", txt:"Juegos de repaso y retos de clase, sin cuenta.", q:["juegos de repaso", "retos de clase con código", "escape room de Navidad"] },
   { id:"classtools", txt:"Perfiles falsos de personajes históricos y más plantillas.", q:["perfil falso de personaje histórico", "Fakebook", "red social de un personaje histórico"] },
   { id:"hemeroteca", txt:"Prensa histórica española, para leer y buscar.", q:["prensa histórica", "periódicos antiguos", "hemeroteca"] },

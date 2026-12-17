@@ -54,7 +54,7 @@ function dkMotor(TOOLS,SECTIONS,CAJA){
  const STOP=new Set('de la el los las un una unos unas y o a en con para por del al que se su sus mi me lo como pero'.split(' '));
  const FLOJAS=new Set('sin no quiero hacer puedo algo herramienta herramientas alumno alumnos alumnado clase educacion aprendizaje registre registren registrar registrarse registro login alternativa alternativas parecida parecido'.split(' '));
  const GRATIS=new Set('gratis gratuito gratuita gratuitas gratuitos free'.split(' '));
- const SYN={evaluacion:['evaluar','rubrica','calificar','corregir'],evaluar:['evaluacion','rubrica','calificar','corregir'],rubrica:['evaluacion','evaluar'],
+ const SYN={universal:['mundo','mundial'],evaluacion:['evaluar','rubrica','calificar','corregir'],evaluar:['evaluacion','rubrica','calificar','corregir'],rubrica:['evaluacion','evaluar'],
   cuestionario:['quiz','test','preguntas','encuesta'],quiz:['cuestionario','test','preguntas'],test:['cuestionario','quiz','preguntas'],
   video:['audiovisual','grabar'],mapa:['cartografia'],imagen:['foto','fotografia','ilustracion'],foto:['imagen','fotografia'],podcast:['audio','radio'],
   presentacion:['diapositivas','exposicion'],diapositivas:['presentacion'],cronologia:['linea del tiempo','eje cronologico'],
@@ -124,7 +124,7 @@ function dkMotor(TOOLS,SECTIONS,CAJA){
    web=!SEINSTALAN.has(t.id)&&!(/se instala/i.test(t.disp||'')&&!/navegador/i.test(t.disp)),
    tok=[ads?'':'sinanuncios',!ads&&(NOANUNCIOS.has(t.id)||/sin (anuncios|publicidad)/.test(norm((t.coste||'')+' '+(t.datos||''))))?'adfree':'',web?'enweb':''].filter(Boolean).join(' ');
   const ideas=joinPh(norm((t.i||[]).join(' ')+' '+(c[4]||''))),coreJ=joinPh(core)+(tok?' '+tok:''),name=joinPh(norm(t.n));
-  IDX[t.id]={nc:norm(t.n.replace(/\s*\(.*\)/,'')).replace(/[^a-z0-9ñ]/g,''),nt:flat(name),ct:flat(coreJ),it:flat(ideas),nw:words(name),cwl:words(coreJ),sw:new Set(words(joinPh(norm(SUBJ[t.id]||''))).map(stem)),cw:new Set(words(coreJ).map(stem)),iw:new Set(words(ideas).map(stem))};});
+  IDX[t.id]={cq:' '+words(coreJ).filter(w=>!STOP.has(w)).join(' ')+' ',nc:norm(t.n.replace(/\s*\(.*\)/,'')).replace(/[^a-z0-9ñ]/g,''),nt:flat(name),ct:flat(coreJ),it:flat(ideas),nw:words(name),cwl:words(coreJ),sw:new Set(words(joinPh(norm(SUBJ[t.id]||''))).map(stem)),cw:new Set(words(coreJ).map(stem)),iw:new Set(words(ideas).map(stem))};});
  const forms=w=>[w,...(SYNS[stem(w)]||[])];
  const NOVERB=new Set('solar lunar polar nuclear familiar escolar popular lugar militar hogar collar mujer taller primer ayer placer alfiler cancer caracter lider super similar particular regular titular auxiliar peculiar singular vulgar dolar azucar'.split(' '));
  const verbo=w=>w.length<5||NOVERB.has(w)||/(ular|ilar|olar)$/.test(w)?null:/[ae]r$/.test(w)?w.slice(0,-1):/ir$/.test(w)?w.slice(0,-2)+'e':null;
@@ -170,11 +170,11 @@ function dkMotor(TOOLS,SECTIONS,CAJA){
    const r=buscar(al.resto,cand);r.alt=al.t;return r;}
   const qs=query(raw);if(!qs.length)return {qs,exactas:pool,parecidas:[]};
   const sg=qs.filter(w=>!GRATIS.has(w)),pr=sg.length===1&&sg[0].length>=4?TOOLS.filter(o=>IDX[o.id].nc.startsWith(sg[0])):[],tg=sg.length===1&&qs.length>1&&(NOMBRES[sg[0]]||(pr.length===1&&pr[0]));if(tg&&pool.includes(tg))return {qs:sg,exactas:[tg],parecidas:[]};
-  const sc=pool.map(t=>{const X=IDX[t.id],v=qs.map(w=>wordScore(X,w));return {t,v,hits:v.filter(Boolean).length,sum:v.reduce((a,b)=>a+b,0)};});
+  const sc=pool.map(t=>{const X=IDX[t.id],v=qs.map(w=>wordScore(X,w));const fr=qs.length>1&&X.cq.includes(' '+qs.join(' ')+' ')?3:0;return {t,v,fr,hits:v.filter(Boolean).length,sum:v.reduce((a,b)=>a+b,0)+fr};});
   const by=(a,b)=>b.sum-a.sum;
   const pes=qs.map(w=>1/Math.log2(2+pool.filter(t=>wordScore(IDX[t.id],w)).length));
   const exactas=sc.filter(x=>x.hits===qs.length).sort(by).map(x=>x.t);
-  const val=x=>x.v.reduce((a,n,i)=>a+n*pes[i],0);
+  const val=x=>x.v.reduce((a,n,i)=>a+n*pes[i],0)+x.fr*Math.min(...pes);
   let parecidas=exactas.length?[]:sc.filter(x=>x.hits>0).sort((a,b)=>val(b)-val(a));
   if(parecidas.length){const top=val(parecidas[0]);parecidas=parecidas.filter(x=>val(x)>=top*.6&&val(x)>=2*Math.min(...pes)).slice(0,12);}
   parecidas=parecidas.map(x=>x.t);
