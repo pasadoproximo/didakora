@@ -6,7 +6,16 @@
   <atom:link href="https://didakora.es/rss.xml" rel="self" type="application/rss+xml"/>
   <description>Noticias de educación digital para docentes: herramientas, IA, recomendaciones oficiales e ideas para clase.</description>
   <language>es-ES</language>
-  <lastBuildDate>Tue, 15 Dec 2026 00:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 00:00:00 +0000</lastBuildDate>
+  <item>
+   <title>Protección de datos en clase según la AEPD.</title>
+   <link>https://didakora.es/actualidad/proteccion-datos-clase-aepd/</link>
+   <guid isPermaLink="true">https://didakora.es/actualidad/proteccion-datos-clase-aepd/</guid>
+   <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+   <description>La AEPD publicó el 30 de noviembre una guía de protección de datos para la comunidad educativa. Te contamos lo que afecta a tu aula y cómo encaja con el semáforo de Didákora.</description>
+   <author>jorgedelagui@gmail.com (Jorge Delgado Aguilera)</author>
+   <category>Protección de datos</category>
+  </item>
   <item>
    <title>Quiz de Navidad para clase con Kahoot!, Blooket y Wayground.</title>
    <link>https://didakora.es/actualidad/quiz-navideno-blooket-kahoot-wayground/</link>
