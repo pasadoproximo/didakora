@@ -38,6 +38,8 @@ document.addEventListener('click',e=>{const b=e.target.closest('.brand');if(!b||
  e.preventDefault();b.classList.remove('tap');void b.offsetWidth;b.classList.add('tap');
  setTimeout(()=>{if(new URL(b.href).pathname!==location.pathname||location.search||location.hash)location.href=b.href;},480);
 });
+document.addEventListener('click',e=>{const b=e.target.closest('.comp [data-red]');if(!b||!window.goatcounter||!window.goatcounter.count)return;
+ window.goatcounter.count({path:'/compartir/'+b.dataset.red+location.pathname,title:'Compartido por '+b.dataset.red+': '+document.title,event:true});});
 document.addEventListener('click',async e=>{const b=e.target.closest('[data-copia]');if(!b)return;
  const ok=b.closest('.comp').querySelector('.comp-ok');
  try{await navigator.clipboard.writeText(b.dataset.copia);ok.textContent='Enlace copiado';}catch(err){ok.textContent=b.dataset.copia;}
