@@ -6,7 +6,25 @@
   <atom:link href="https://didakora.es/rss.xml" rel="self" type="application/rss+xml"/>
   <description>Noticias de educación digital para docentes: herramientas, IA, recomendaciones oficiales e ideas para clase.</description>
   <language>es-ES</language>
-  <lastBuildDate>Thu, 17 Dec 2026 00:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 18 Dec 2026 00:00:00 +0000</lastBuildDate>
+  <item>
+   <title>Pictogramas en clase con ARASAAC y Pictotraductor.</title>
+   <link>https://didakora.es/actualidad/pictogramas-arasaac-pictotraductor-clase/</link>
+   <guid isPermaLink="true">https://didakora.es/actualidad/pictogramas-arasaac-pictotraductor-clase/</guid>
+   <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+   <description>ARASAAC te da los pictogramas y Pictotraductor convierte una frase en pictogramas mientras escribes. Te contamos cómo usarlos en clase, cómo montar un horario visual paso a paso y cómo citar su licencia.</description>
+   <author>jorgedelagui@gmail.com (Jorge Delgado Aguilera)</author>
+   <category>Atención a la diversidad</category>
+  </item>
+  <item>
+   <title>Chrome Music Lab: actividades en clase de música.</title>
+   <link>https://didakora.es/actualidad/chrome-music-lab-actividades-clase-musica/</link>
+   <guid isPermaLink="true">https://didakora.es/actualidad/chrome-music-lab-actividades-clase-musica/</guid>
+   <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+   <description>Chrome Music Lab sirve para hacer música en clase sin cuenta y sin instalar nada. Aquí tienes seis actividades de Infantil a la ESO con cómo prepararlas y evaluarlas.</description>
+   <author>jorgedelagui@gmail.com (Jorge Delgado Aguilera)</author>
+   <category>Herramientas</category>
+  </item>
   <item>
    <title>Protección de datos en clase según la AEPD.</title>
    <link>https://didakora.es/actualidad/proteccion-datos-clase-aepd/</link>

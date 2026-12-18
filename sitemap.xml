@@ -101,15 +101,15 @@
 <url><loc>https://didakora.es/semaforo/</loc></url>
 <url><loc>https://didakora.es/privacidad/</loc></url>
 <url><loc>https://didakora.es/categorias/participar-y-repasar/</loc><lastmod>2026-12-17</lastmod></url>
-<url><loc>https://didakora.es/categorias/crear-y-presentar/</loc><lastmod>2026-12-15</lastmod></url>
+<url><loc>https://didakora.es/categorias/crear-y-presentar/</loc><lastmod>2026-12-18</lastmod></url>
 <url><loc>https://didakora.es/categorias/colaborar-y-organizar/</loc><lastmod>2026-12-15</lastmod></url>
-<url><loc>https://didakora.es/categorias/explorar-por-materias/</loc><lastmod>2026-12-17</lastmod></url>
-<url><loc>https://didakora.es/categorias/programacion-y-diseno-3d/</loc><lastmod>2026-12-15</lastmod></url>
+<url><loc>https://didakora.es/categorias/explorar-por-materias/</loc><lastmod>2026-12-18</lastmod></url>
+<url><loc>https://didakora.es/categorias/programacion-y-diseno-3d/</loc><lastmod>2026-12-18</lastmod></url>
 <url><loc>https://didakora.es/categorias/inteligencia-artificial/</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://didakora.es/categorias/evaluacion-y-seguimiento/</loc><lastmod>2026-11-26</lastmod></url>
 <url><loc>https://didakora.es/categorias/gestion-del-aula/</loc><lastmod>2026-12-15</lastmod></url>
 <url><loc>https://didakora.es/categorias/aulas-virtuales/</loc><lastmod>2026-12-15</lastmod></url>
-<url><loc>https://didakora.es/categorias/bancos-de-recursos/</loc><lastmod>2026-12-15</lastmod></url>
+<url><loc>https://didakora.es/categorias/bancos-de-recursos/</loc><lastmod>2026-12-18</lastmod></url>
 <url><loc>https://didakora.es/kahoot/</loc><lastmod>2026-11-24</lastmod></url>
 <url><loc>https://didakora.es/wayground/</loc><lastmod>2026-12-15</lastmod></url>
 <url><loc>https://didakora.es/wooclap/</loc><lastmod>2026-12-15</lastmod></url>
@@ -212,6 +212,7 @@
 <url><loc>https://didakora.es/gnucash/</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://didakora.es/tinkercad/</loc><lastmod>2026-10-23</lastmod></url>
 <url><loc>https://didakora.es/freecad/</loc><lastmod>2026-12-10</lastmod></url>
+<url><loc>https://didakora.es/cura/</loc><lastmod>2026-12-18</lastmod></url>
 <url><loc>https://didakora.es/wokwi/</loc><lastmod>2026-12-15</lastmod></url>
 <url><loc>https://didakora.es/scratch/</loc><lastmod>2026-11-24</lastmod></url>
 <url><loc>https://didakora.es/scratchjr/</loc><lastmod>2026-11-24</lastmod></url>
@@ -235,7 +236,7 @@
 <url><loc>https://didakora.es/pspp/</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://didakora.es/biomodel/</loc><lastmod>2026-12-16</lastmod></url>
 <url><loc>https://didakora.es/ptable/</loc><lastmod>2026-12-02</lastmod></url>
-<url><loc>https://didakora.es/olecode/</loc><lastmod>2026-12-15</lastmod></url>
+<url><loc>https://didakora.es/olecode/</loc><lastmod>2026-12-18</lastmod></url>
 <url><loc>https://didakora.es/pilasbloques/</loc><lastmod>2026-12-11</lastmod></url>
 <url><loc>https://didakora.es/pseint/</loc><lastmod>2026-12-11</lastmod></url>
 <url><loc>https://didakora.es/gobstones/</loc><lastmod>2026-12-11</lastmod></url>
@@ -248,12 +249,14 @@
 <url><loc>https://didakora.es/incredibox/</loc><lastmod>2026-10-23</lastmod></url>
 <url><loc>https://didakora.es/musiclab/</loc><lastmod>2026-12-15</lastmod></url>
 <url><loc>https://didakora.es/musictheory/</loc><lastmod>2026-10-23</lastmod></url>
+<url><loc>https://didakora.es/musicca/</loc><lastmod>2026-12-18</lastmod></url>
 <url><loc>https://didakora.es/librecad/</loc><lastmod>2026-10-23</lastmod></url>
 <url><loc>https://didakora.es/learningmusic/</loc><lastmod>2026-11-24</lastmod></url>
 <url><loc>https://didakora.es/lmms/</loc><lastmod>2026-12-11</lastmod></url>
 <url><loc>https://didakora.es/virtualmusical/</loc><lastmod>2026-12-02</lastmod></url>
 <url><loc>https://didakora.es/krita/</loc><lastmod>2026-11-24</lastmod></url>
 <url><loc>https://didakora.es/gimp/</loc><lastmod>2026-11-26</lastmod></url>
+<url><loc>https://didakora.es/photopea/</loc><lastmod>2026-12-18</lastmod></url>
 <url><loc>https://didakora.es/inkscape/</loc><lastmod>2026-12-11</lastmod></url>
 <url><loc>https://didakora.es/pencil2d/</loc><lastmod>2026-12-11</lastmod></url>
 <url><loc>https://didakora.es/educathyssen/</loc><lastmod>2026-12-17</lastmod></url>
@@ -289,7 +292,7 @@
 <url><loc>https://didakora.es/brisk/</loc><lastmod>2026-10-23</lastmod></url>
 <url><loc>https://didakora.es/chatpdf/</loc><lastmod>2026-11-24</lastmod></url>
 <url><loc>https://didakora.es/lexica/</loc><lastmod>2026-10-23</lastmod></url>
-<url><loc>https://didakora.es/exelearning/</loc><lastmod>2026-10-23</lastmod></url>
+<url><loc>https://didakora.es/exelearning/</loc><lastmod>2026-12-18</lastmod></url>
 <url><loc>https://didakora.es/gamma/</loc><lastmod>2026-11-24</lastmod></url>
 <url><loc>https://didakora.es/fliki/</loc><lastmod>2026-10-23</lastmod></url>
 <url><loc>https://didakora.es/elevenlabs/</loc><lastmod>2026-10-23</lastmod></url>
@@ -298,6 +301,7 @@
 <url><loc>https://didakora.es/picsart/</loc><lastmod>2026-11-24</lastmod></url>
 <url><loc>https://didakora.es/arasaac/</loc><lastmod>2026-11-24</lastmod></url>
 <url><loc>https://didakora.es/calibre/</loc><lastmod>2026-11-26</lastmod></url>
+<url><loc>https://didakora.es/sigil/</loc><lastmod>2026-12-18</lastmod></url>
 <url><loc>https://didakora.es/lumi/</loc><lastmod>2026-12-11</lastmod></url>
 <url><loc>https://didakora.es/ardora/</loc><lastmod>2026-12-15</lastmod></url>
 <url><loc>https://didakora.es/pictotraductor/</loc><lastmod>2026-12-11</lastmod></url>
@@ -347,6 +351,9 @@
 <url><loc>https://didakora.es/sketchfab/</loc><lastmod>2026-11-24</lastmod></url>
 <url><loc>https://didakora.es/coolors/</loc><lastmod>2026-10-23</lastmod></url>
 <url><loc>https://didakora.es/cervantes/</loc><lastmod>2026-11-24</lastmod></url>
+<url><loc>https://didakora.es/emtic/</loc><lastmod>2026-12-18</lastmod></url>
+<url><loc>https://didakora.es/openclipart/</loc><lastmod>2026-12-18</lastmod></url>
+<url><loc>https://didakora.es/wikisource/</loc><lastmod>2026-12-18</lastmod></url>
 <url><loc>https://didakora.es/intef/</loc><lastmod>2026-10-23</lastmod></url>
 <url><loc>https://didakora.es/educagob/</loc><lastmod>2026-10-23</lastmod></url>
 <url><loc>https://didakora.es/edu30/</loc><lastmod>2026-10-23</lastmod></url>
@@ -374,4 +381,6 @@
 <url><loc>https://didakora.es/actualidad/primer-dia-clase-despues-navidad/</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://didakora.es/actualidad/quiz-navideno-blooket-kahoot-wayground/</loc><lastmod>2026-12-15</lastmod></url>
 <url><loc>https://didakora.es/actualidad/proteccion-datos-clase-aepd/</loc><lastmod>2026-12-17</lastmod></url>
+<url><loc>https://didakora.es/actualidad/chrome-music-lab-actividades-clase-musica/</loc><lastmod>2026-12-18</lastmod></url>
+<url><loc>https://didakora.es/actualidad/pictogramas-arasaac-pictotraductor-clase/</loc><lastmod>2026-12-18</lastmod></url>
 </urlset>
