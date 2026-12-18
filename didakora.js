@@ -218,7 +218,7 @@ function cajaListado(){
   const note=r.alt&&list.length?`<p class="aprox">Alternativas a ${esc(an)}, primero las de su mismo apartado. <a href="${B}/${r.alt.id}/#h-alt">Cuándo elegir cada una, en su ficha →</a></p>`:aprox?`<p class="aprox">Ninguna herramienta tiene todas las palabras de «${esc(st.q)}». Estas tienen alguna:</p>`:'';
   if(!list.length&&st.q&&!st.nivel&&!st.cat&&!st.libre&&!st.verde)sinRes(st.q);else clearTimeout(sinT);
   $('lgrid').innerHTML=list.length?note+list.map(card).join(''):`<div class="empty"><p>No hay resultados${st.q?` para «${esc(st.q)}»`:''}.</p><p>Prueba con otra palabra o con lo que quieres hacer, por ejemplo «evaluar» o «vídeo»${st.nivel||st.cat||st.libre||st.verde?', o quita los filtros':''}.</p><p>¿Falta una herramienta? <a href="#contacto">Propónmela</a> y la reviso.</p><button type="button" class="btn solid" data-reset>Ver todas</button></div>`;
-  document.querySelectorAll('#lcats button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.cat===st.cat));
+  document.querySelectorAll('#lcats button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.cat===st.cat));const lcd=$('lcd');if(lcd&&lcd.dkSet)lcd.dkSet(st.cat);
   const extra=[st.nivel?NV[st.nivel]:'',st.libre?'Software libre':'',st.verde?'Semáforo verde':''].filter(Boolean).join(' · ');$('lsl').setAttribute('aria-pressed',st.libre);$('lsv').setAttribute('aria-pressed',st.verde);
   $('lcount').textContent=`${list.length} ${list.length===1?'herramienta':'herramientas'}${aprox?(list.length===1?' parecida':' parecidas'):''}${extra?' · '+extra:''}`;
   const u=new URLSearchParams();if(st.q)u.set('q',st.q);if(st.nivel)u.set('nivel',st.nivel);if(st.cat)u.set('cat',st.cat);if(st.libre)u.set('libre','1');if(st.verde)u.set('verde','1');
@@ -227,6 +227,7 @@ function cajaListado(){
  qEl.addEventListener('input',()=>{st.q=qEl.value;render();});
  nEl.addEventListener('change',()=>{st.nivel=nEl.querySelector('input').value;render();});
  $('lcats').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;st.cat=b.dataset.cat;render();});
+ if($('lcd'))$('lcd').addEventListener('change',()=>{st.cat=$('lcd').querySelector('input').value;render();});
  $('lsl').addEventListener('click',()=>{st.libre=!st.libre;render();});
  $('lsv').addEventListener('click',()=>{st.verde=!st.verde;render();});
  document.addEventListener('click',e=>{if(e.target.closest('[data-reset]')){Object.assign(st,{q:'',nivel:'',cat:'',libre:false,verde:false});qEl.value='';setNv('');render();qEl.focus();}});
