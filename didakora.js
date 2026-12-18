@@ -351,3 +351,9 @@ document.querySelectorAll('.ci-b').forEach(b => b.addEventListener('click', () =
   if(e.target.closest('.dkm-ya')){e.preventDefault();instala()}});
  if(location.hash==='#movil')addEventListener('load',()=>setTimeout(pasos,60));
 })();
+(function(){var n=document.querySelector('.mF');if(!n)return;var S=[].slice.call(document.querySelectorAll('section.sub[data-m]')),sl=n.querySelector('select');
+function ver(m){[].forEach.call(n.querySelectorAll('a[data-m]'),function(x){x.classList.toggle('on',x.dataset.m===m)});S.forEach(function(s){s.hidden=m!=='*'&&s.dataset.m!==m});if(sl)sl.value=m;
+history.replaceState(null,'',m==='*'?location.pathname:'#'+m)}
+n.addEventListener('click',function(e){var a=e.target.closest('a[data-m]');if(!a)return;e.preventDefault();ver(a.dataset.m)});
+if(sl)sl.addEventListener('change',function(){ver(sl.value)});
+var h=decodeURIComponent(location.hash.slice(1));if(h&&n.querySelector('a[data-m="'+h+'"]'))ver(h)})();
