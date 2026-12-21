@@ -2,7 +2,7 @@
 
 > Catálogo de herramientas digitales para docentes de Infantil, Primaria, Secundaria y Bachillerato en España. Cada ficha explica qué es la herramienta, para qué sirve en clase, en qué dispositivos funciona, si pide cuenta y la edad mínima cuando sus condiciones la indican. La hace Jorge Delgado Aguilera, profesor de Geografía e Historia y diseñador de materiales educativos digitales. Un equipo de agentes de IA le propone cambios y él los comprueba antes de publicarlos.
 
-Herramientas: 251. Última revisión: diciembre de 2026.
+Herramientas: 255. Última revisión: diciembre de 2026.
 
 ## Páginas principales
 
@@ -78,6 +78,7 @@ Cuestionarios, juegos y concursos para participar en clase y repasar.
 Presentaciones, vídeo, audio, cómic y publicaciones del alumnado y del docente.
 
 - [MindMup](https://didakora.es/mindmup/): MindMup sirve para hacer mapas mentales en el navegador.
+- [Because](https://didakora.es/because/): Because es un editor de mapas de argumentos que funciona en el navegador, sin instalar nada.
 - [draw.io](https://didakora.es/drawio/): draw.io, que también se conoce como diagrams.net, es un editor de diagramas que se usa en el navegador o como aplicación de escritorio.
 - [Minecraft Education](https://didakora.es/minecraftedu/): Minecraft Education es la edición educativa del videojuego de construcción.
 - [Canva para Educación](https://didakora.es/canva/): Canva es una herramienta de diseño gráfico con miles de plantillas.
@@ -90,6 +91,7 @@ Presentaciones, vídeo, audio, cómic y publicaciones del alumnado y del docente
 - [Stop Motion Studio](https://didakora.es/stopmotion/): Stop Motion Studio es una aplicación para hacer animaciones foto a foto.
 - [ChatterPix Kids](https://didakora.es/chatterpix/): ChatterPix Kids es una aplicación para hacer hablar a una imagen.
 - [Tux Paint](https://didakora.es/tuxpaint/): Tux Paint es un programa de dibujo libre y gratuito para niños de 3 a 12 años.
+- [JS Paint](https://didakora.es/jspaint/): JS Paint es una réplica del Paint de Microsoft, hecha al detalle, que funciona en el navegador sin instalar nada.
 - [CapCut](https://didakora.es/capcut/): CapCut es un editor de vídeo para móvil y ordenador con plantillas, efectos y subtítulos automáticos.
 - [Clipchamp](https://didakora.es/clipchamp/): Clipchamp es el editor de vídeo de Microsoft.
 - [Shotcut](https://didakora.es/shotcut/): Shotcut es un editor de vídeo libre para Windows, macOS y Linux.
@@ -203,6 +205,7 @@ Las materias de primaria, secundaria y bachillerato, con las herramientas que le
 - [Chrome Music Lab](https://didakora.es/musiclab/): Chrome Music Lab es una web de Google con experimentos para aprender música jugando.
 - [musictheory.net](https://didakora.es/musictheory/): musictheory.net ofrece lecciones y ejercicios gratuitos de lenguaje musical: lectura de notas, intervalos, escalas, acordes y entrenamiento auditivo.
 - [Musicca](https://didakora.es/musicca/): Musicca es una web de teoría musical en español con ejercicios y herramientas para la clase de Música.
+- [BeepBox](https://didakora.es/beepbox/): BeepBox es una herramienta en línea para esbozar y compartir música instrumental.
 - [LibreCAD](https://didakora.es/librecad/): LibreCAD es un programa libre y gratuito de dibujo técnico en 2D.
 - [Learning Music](https://didakora.es/learningmusic/): Learning Music es una web de Ableton con lecciones interactivas para empezar a componer.
 - [LMMS](https://didakora.es/lmms/): LMMS es una estación de producción musical libre, gratuita y hecha por una comunidad, para componer en el ordenador.
@@ -339,6 +342,7 @@ Situaciones de aprendizaje, formación, imágenes y recursos abiertos.
 - [Banco de imágenes de EMTIC](https://didakora.es/emtic/): El Banco de imágenes de EMTIC es una colección de imágenes para materiales escolares de la Dirección General de Innovación e Inclusión Educativa de la Junta de Extremadura.
 - [Openclipart](https://didakora.es/openclipart/): Openclipart es una colección de gráficos vectoriales que comparten sus artistas para que cualquiera los use en sus trabajos.
 - [Wikisource en español](https://didakora.es/wikisource/): Wikisource en español es una biblioteca libre que todos pueden editar, con textos completos de obras en español.
+- [Filosofía en español](https://didakora.es/filosofiaes/): Filosofía en español es un proyecto en línea, en marcha desde 1996, que reúne textos de filosofía escrita en español.
 - [INTEF](https://didakora.es/intef/): El INTEF es el Instituto Nacional de Tecnologías Educativas y de Formación del Profesorado.
 - [Educagob](https://didakora.es/educagob/): Educagob es el portal del Ministerio de Educación con información sobre el currículo, la normativa y recursos para el profesorado de todas las etapas.
 - [Educación 3.0](https://didakora.es/edu30/): Educación 3.0 es una revista sobre innovación educativa, tecnología y recursos para el aula, con experiencias de docentes y recopilaciones de herramientas.
@@ -349,6 +353,8 @@ Situaciones de aprendizaje, formación, imágenes y recursos abiertos.
 
 ## Actualidad
 
+- [Para qué sirve Microsoft Loop en clase](https://didakora.es/actualidad/microsoft-loop-para-que-sirve-clase/): Para qué sirve Microsoft Loop en clase. Qué son sus componentes, páginas y áreas de trabajo, qué necesita tu centro y cómo usarlo con el alumnado. (publicado el 18 de diciembre de 2026)
+- [Mapas interactivos para clase de Geografía e Historia](https://didakora.es/actualidad/mapas-interactivos-geografia-historia/): Qué mapas interactivos usar en clase de Geografía e Historia según lo que quieras enseñar. Iberpix, uMap, Gapminder y Chronas, con ideas de clase. (publicado el 18 de diciembre de 2026)
 - [Pictogramas en clase con ARASAAC y Pictotraductor](https://didakora.es/actualidad/pictogramas-arasaac-pictotraductor-clase/): Cómo usar ARASAAC y Pictotraductor en clase. Un horario visual con pictogramas en cinco pasos y cómo citar la licencia al compartir. (publicado el 18 de diciembre de 2026)
 - [Chrome Music Lab: actividades en clase de música](https://didakora.es/actualidad/chrome-music-lab-actividades-clase-musica/): Actividades con Chrome Music Lab en clase de música, de Infantil a la ESO. Sin cuenta ni instalar nada, con pasos para prepararlas y evaluarlas. (publicado el 18 de diciembre de 2026)
 - [Protección de datos en clase según la AEPD](https://didakora.es/actualidad/proteccion-datos-clase-aepd/): La guía de protección de datos de la AEPD para el ámbito educativo, explicada para docentes. Apps, IA, WhatsApp y fotos del alumnado. (publicado el 17 de diciembre de 2026)
