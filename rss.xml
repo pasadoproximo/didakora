@@ -6,7 +6,16 @@
   <atom:link href="https://didakora.es/rss.xml" rel="self" type="application/rss+xml"/>
   <description>Noticias de educación digital para docentes: herramientas, IA, recomendaciones oficiales e ideas para clase.</description>
   <language>es-ES</language>
-  <lastBuildDate>Fri, 18 Dec 2026 00:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 00:00:00 +0000</lastBuildDate>
+  <item>
+   <title>Qué es Blooket y cómo jugar en clase.</title>
+   <link>https://didakora.es/actualidad/que-es-blooket-como-jugar-clase/</link>
+   <guid isPermaLink="true">https://didakora.es/actualidad/que-es-blooket-como-jugar-clase/</guid>
+   <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+   <description>Blooket convierte tus preguntas en juegos a los que el alumnado entra con un código y sin cuenta. Te contamos si es gratis, qué modo elegir y cómo preparar tu primera partida.</description>
+   <author>jorgedelagui@gmail.com (Jorge Delgado Aguilera)</author>
+   <category>Herramientas</category>
+  </item>
   <item>
    <title>Para qué sirve Microsoft Loop en clase.</title>
    <link>https://didakora.es/actualidad/microsoft-loop-para-que-sirve-clase/</link>

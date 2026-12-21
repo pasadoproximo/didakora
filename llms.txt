@@ -2,7 +2,7 @@
 
 > Catálogo de herramientas digitales para docentes de Infantil, Primaria, Secundaria y Bachillerato en España. Cada ficha explica qué es la herramienta, para qué sirve en clase, en qué dispositivos funciona, si pide cuenta y la edad mínima cuando sus condiciones la indican. La hace Jorge Delgado Aguilera, profesor de Geografía e Historia y diseñador de materiales educativos digitales. Un equipo de agentes de IA le propone cambios y él los comprueba antes de publicarlos.
 
-Herramientas: 255. Última revisión: diciembre de 2026.
+Herramientas: 260. Última revisión: diciembre de 2026.
 
 ## Páginas principales
 
@@ -54,6 +54,7 @@ Cuestionarios, juegos y concursos para participar en clase y repasar.
 - [Wayground](https://didakora.es/wayground/): Wayground, que antes se llamaba Quizizz, es una herramienta de cuestionarios y lecciones interactivas.
 - [Wooclap](https://didakora.es/wooclap/): Wooclap convierte la explicación en una conversación.
 - [Mentimeter](https://didakora.es/mentimeter/): Mentimeter es una herramienta de presentaciones interactivas.
+- [Conexión en Directo](https://didakora.es/directo/): Conexión en Directo es una colección de diez herramientas de Juan José de Haro para que toda la clase participe a la vez.
 - [Plickers](https://didakora.es/plickers/): Plickers permite hacer preguntas rápidas a toda la clase sin que el alumnado use dispositivos.
 - [Blooket](https://didakora.es/blooket/): Blooket es una plataforma de cuestionarios en forma de juego: las mismas preguntas se juegan en distintos modos, como carreras, torres o tiendas.
 - [Wordwall](https://didakora.es/wordwall/): Wordwall sirve para crear actividades interactivas e imprimibles a partir de plantillas.
@@ -85,6 +86,7 @@ Presentaciones, vídeo, audio, cómic y publicaciones del alumnado y del docente
 - [Genially](https://didakora.es/genially/): Genially sirve para crear contenidos interactivos: presentaciones, infografías, imágenes con puntos que se pueden pulsar, juegos y escape rooms.
 - [Book Creator](https://didakora.es/bookcreator/): Book Creator permite crear libros digitales combinando texto, imágenes, dibujos, audio y vídeo.
 - [Sway](https://didakora.es/sway/): Sway es la herramienta de Microsoft para crear presentaciones que se leen como una página web.
+- [LibreOffice](https://didakora.es/libreoffice/): LibreOffice es un paquete de oficina libre y gratuito para el ordenador.
 - [Timetoast](https://didakora.es/timetoast/): Timetoast sirve para crear líneas del tiempo interactivas.
 - [StoryMap JS](https://didakora.es/storymap/): StoryMap JS es una herramienta gratuita para contar historias sobre un mapa.
 - [Twine](https://didakora.es/twine/): Twine es una herramienta de código abierto para contar historias interactivas y no lineales, en las que el lector elige el camino.
@@ -124,6 +126,7 @@ Murales, mapas mentales, pizarras y herramientas para organizar recursos.
 - [Mindomo](https://didakora.es/mindomo/): Mindomo sirve para crear mapas mentales, mapas conceptuales y esquemas.
 - [Stormboard](https://didakora.es/stormboard/): Stormboard es una pizarra digital compartida con notas adhesivas.
 - [Microsoft Loop](https://didakora.es/loop/): Microsoft Loop es un espacio de trabajo compartido con listas de tareas, tablas y notas que se actualizan en tiempo real para todo el equipo.
+- [CryptPad](https://didakora.es/cryptpad/): CryptPad es un paquete de oficina en línea, de código abierto y cifrado de extremo a extremo, para trabajar en grupo desde el navegador.
 - [Trello](https://didakora.es/trello/): Trello organiza el trabajo en tableros con columnas, por ejemplo «pendiente», «en curso» y «hecho».
 - [ProjectLibre](https://didakora.es/projectlibre/): ProjectLibre es un programa libre de gestión de proyectos, presentado como alternativa gratuita a Microsoft Project.
 - [Kialo Edu](https://didakora.es/kialo/): Kialo Edu es una plataforma para debatir por escrito en clase.
@@ -196,6 +199,7 @@ Las materias de primaria, secundaria y bachillerato, con las herramientas que le
 - [Falstad](https://didakora.es/falstad/): Falstad es un simulador de circuitos eléctricos y electrónicos, libre y gratuito.
 - [Seeing Theory](https://didakora.es/seeingtheory/): Seeing Theory, que en español se llama Viendo la Teoría, es una introducción visual a la probabilidad y la estadística creada en la Universidad de Brown.
 - [PSPP](https://didakora.es/pspp/): PSPP es un programa libre de análisis estadístico de datos, del proyecto GNU, pensado como sustituto de SPSS.
+- [LabPlot](https://didakora.es/labplot/): LabPlot es un programa libre de KDE para representar y analizar datos.
 - [Biomodel](https://didakora.es/biomodel/): Biomodel es una web de la Universidad de Alcalá para estudiar bioquímica y biología molecular.
 - [Ptable](https://didakora.es/ptable/): Ptable es una tabla periódica interactiva, en español, que diseña y mantiene Michael Dayah.
 - [ChemCollective](https://didakora.es/chemcollective/): ChemCollective reúne recursos para enseñar y aprender química.
@@ -303,6 +307,7 @@ Rutinas de clase, cuaderno del docente y comunicación con las familias.
 - [Classroomscreen](https://didakora.es/classroomscreen/): Classroomscreen es una pantalla para proyectar en clase con herramientas para gestionar la sesión: temporizador, semáforo, medidor de ruido, selector al azar, instrucciones de trabajo y mucho más.
 - [Fastboard](https://didakora.es/fastboard/): Fastboard es una pizarra en línea para dibujar y escribir a la vez con otras personas.
 - [OpenBoard](https://didakora.es/openboard/): OpenBoard es una pizarra interactiva de código abierto pensada para dar clase en escuelas y universidades.
+- [VLC](https://didakora.es/vlc/): VLC es un reproductor multimedia libre y de código abierto, de VideoLAN.
 - [Koalendar](https://didakora.es/koalendar/): Koalendar es una agenda en línea para que otras personas reserven cita contigo.
 
 ## Aulas virtuales
@@ -353,6 +358,7 @@ Situaciones de aprendizaje, formación, imágenes y recursos abiertos.
 
 ## Actualidad
 
+- [Qué es Blooket y cómo jugar en clase](https://didakora.es/actualidad/que-es-blooket-como-jugar-clase/): Qué es Blooket, si es gratis y cómo se juega en clase. Cinco modos de juego, los pasos para la primera partida y qué datos pide al alumnado. (publicado el 21 de diciembre de 2026)
 - [Para qué sirve Microsoft Loop en clase](https://didakora.es/actualidad/microsoft-loop-para-que-sirve-clase/): Para qué sirve Microsoft Loop en clase. Qué son sus componentes, páginas y áreas de trabajo, qué necesita tu centro y cómo usarlo con el alumnado. (publicado el 18 de diciembre de 2026)
 - [Mapas interactivos para clase de Geografía e Historia](https://didakora.es/actualidad/mapas-interactivos-geografia-historia/): Qué mapas interactivos usar en clase de Geografía e Historia según lo que quieras enseñar. Iberpix, uMap, Gapminder y Chronas, con ideas de clase. (publicado el 18 de diciembre de 2026)
 - [Pictogramas en clase con ARASAAC y Pictotraductor](https://didakora.es/actualidad/pictogramas-arasaac-pictotraductor-clase/): Cómo usar ARASAAC y Pictotraductor en clase. Un horario visual con pictogramas en cinco pasos y cómo citar la licencia al compartir. (publicado el 18 de diciembre de 2026)
