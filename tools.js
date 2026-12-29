@@ -163,7 +163,7 @@ const TOOLS = [
     a:"Gira un globo que muestra dónde estaban los continentes hace hasta 1.000 millones de años.",
     i:["Tectónica de placas","Formación del relieve peninsular","Situar tu ciudad en otra era geológica"],
     c:"Toda la etapa", disp:"Uno por pareja o proyectado", cta:"No necesita" },
-  { id:"atlasign", rev:"2026-11-24", s:"aula", cat:"geohis", st:"nueva", n:"Atlas Didáctico del IGN", url:"https://educativo.ign.es/atlas-didactico/",
+  { id:"atlasign", rev:"2026-12-29", s:"aula", cat:"geohis", st:"nueva", n:"Atlas Didáctico del IGN", url:"https://educativo.ign.es/atlas-didactico/",
     a:"Estudia la geografía de España por temas, con mapas interactivos y actividades.",
     i:["Estudiar el clima con mapas interactivos","Repasar términos con el glosario","Leer un mapa del relieve en parejas"],
     c:"ESO y Bachillerato", disp:"Uno por pareja o proyectado", cta:"No necesita", coste:"Gratuito", datos:"Carga Google Analytics sin pedir permiso y parte de sus actividades abre Genially o Educaplay" },
@@ -876,9 +876,9 @@ const TOOLS = [
   { id:"pictotraductor", rev:"2026-12-11", s:"docente", cat:"crear", st:"nueva", n:"Pictotraductor", url:"https://www.pictotraductor.com/",
     p:"Escribe una frase y conviértela en pictogramas de ARASAAC para imprimirla o compartirla.",
     i:["Normas de clase con pictogramas","Aviso de un cambio en la rutina","Instrucciones de una actividad"], coste:"Gratuito", datos:"Úsala sin crear cuenta ni subir fotos del alumnado y cita la autoría de los pictogramas" },
-  { id:"caligrafia", rev:"2026-12-28", s:"docente", cat:"crear", st:"nueva", n:"Generador de caligrafía de Salamantija", url:"https://salamantija.com/generador-de-caligrafia",
+  { id:"caligrafia", rev:"2026-12-29", s:"docente", cat:"crear", st:"nueva", n:"Generador de caligrafía de Salamantija", url:"https://salamantija.com/generador-de-caligrafia",
     p:"Hace planas de caligrafía para imprimir con el texto que escribas, en letra cursiva, de imprenta o punteada.",
-    i:["Repasar palabras con letra punteada","Practicar sílabas con pauta Montessori","Copiar el abecedario en cursiva"], coste:"Gratuito", datos:"Úsalo sin crear cuenta en el resto de la web" },
+    i:["Repasar palabras con letra punteada","Practicar sílabas con pauta Montessori","Copiar el abecedario en cursiva"], coste:"Gratuito", datos:"El generador no pide cuenta. El resto de la web tiene cuentas y cuadernos de pago" },
   { id:"olesur", rev:"2026-12-14", s:"docente", cat:"crear", st:"nueva", n:"Olesur (fichas de cálculo)", url:"https://www.olesur.com/educacion/f_calculo.php",
     p:"Genera fichas de cuentas en vertical para Primaria y las descarga en PDF, con o sin soluciones.",
     i:["Fichas de refuerzo de divisiones para 4.º","Repaso de sumas y restas llevando","Cuentas para un plan sin pantallas"], coste:"Gratuito con anuncios", datos:"La página lleva anuncios y pide aceptar la publicidad personalizada antes de descargar" },
@@ -989,6 +989,8 @@ const TOOLS = [
     d:"Más de 250 situaciones de aprendizaje abiertas de la Junta de Andalucía, con guía docente y enfoque DUA." },
   { id:"edia", rev:"2026-10-23", s:"recursos", cat:"sa", st:"vigente", n:"Proyecto EDIA (INTEF)", url:"https://cedec.intef.es/proyecto-edia/",
     d:"Situaciones de aprendizaje con plantillas, guías y rúbricas, desde Infantil hasta FP." },
+  { id:"aventuraaprender", rev:"2026-12-29", s:"recursos", cat:"sa", st:"nueva", n:"La aventura de aprender (INTEF)", url:"https://laaventuradeaprender.intef.es/",
+    d:"Guías y vídeos del INTEF para hacer proyectos en grupo, de ciencia ciudadana o de memoria democrática." },
   { id:"bnescolar", rev:"2026-11-24", s:"recursos", cat:"sa", st:"nueva", n:"BNEscolar", url:"https://bnescolar.bne.es/",
     d:"Reúne secuencias, talleres, desafíos y vídeos con fondos de la Biblioteca Nacional.", coste:"Gratuito", datos:"Carga Google Analytics antes de elegir en el aviso de cookies: no registres al alumnado en «Mi BNEscolar»" },
   { id:"matesgg", rev:"2026-12-15", s:"recursos", cat:"sa", st:"nueva", n:"MatesGG (INTEF)", url:"https://intef.es/recursos-educativos/matesgg/",
@@ -1052,6 +1054,7 @@ const TOOLS = [
     d:"Web del INTEF con recursos para proteger a los menores en internet, para docentes, familias y alumnado." },
 ];
 const RECIENTES = [
+  { id:"aventuraaprender", txt:"Guías y vídeos del INTEF para hacer proyectos en grupo.", q:["guías de proyectos", "ciencia ciudadana", "memoria democrática"] },
   { id:"caligrafia", txt:"Planas de caligrafía con el texto que quieras.", q:["caligrafía", "letra punteada", "pauta Montessori"] },
   { id:"wheelofnames", txt:"Una ruleta para sortear turnos, temas o preguntas.", q:["ruleta", "elegir al azar", "sortear turnos"] },
   { id:"jsantibulos", txt:"Un juego para detectar bulos en redes simuladas.", q:["detectar bulos", "noticias falsas", "redes sociales"] },
@@ -1062,8 +1065,7 @@ const RECIENTES = [
   { id:"directo", txt:"Votaciones, nubes de palabras y muros, sin cuenta.", q:["ticket de salida", "nube de palabras", "votación rápida", "muro de notas"] },
   { id:"vlc", txt:"Pon en clase cualquier vídeo o audio, sin anuncios.", q:["reproductor de vídeo", "vídeo con subtítulos", "reproductor de audio"] },
   { id:"libreoffice", txt:"Textos, hojas de cálculo y presentaciones, gratis y sin cuenta.", q:["procesador de textos", "hoja de cálculo", "paquete de oficina"] },
-  { id:"jspaint", txt:"El Paint de siempre, en el navegador.", q:["dibujar en el ordenador", "dibujo digital", "ilustrar un cuento"] },
-  { id:"beepbox", txt:"Compón melodías en cuadrícula y compártelas con un enlace.", q:["componer melodía", "componer canción", "compartir canción"] }
+  { id:"jspaint", txt:"El Paint de siempre, en el navegador.", q:["dibujar en el ordenador", "dibujo digital", "ilustrar un cuento"] }
 ];
 const CHANGES = [
   { n:"SnatchBot", what:"Su web no responde desde noviembre de 2026 y su dominio está suspendido. No consta aviso de cierre.", alt:"Crear un asistente con Gemini, con la cuenta del centro" },
