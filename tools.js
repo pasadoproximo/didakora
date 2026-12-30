@@ -913,6 +913,9 @@ const TOOLS = [
   { id:"wheelofnames", rev:"2026-12-28", s:"docente", cat:"gestion", st:"nueva", n:"Wheel of Names", url:"https://wheelofnames.com/es",
     p:"Ruleta para proyectar que permite elegir al azar un número, un tema o una pregunta.",
     i:["Sortear turnos por número de lista","Elegir la pregunta de repaso","Repartir los temas de un trabajo"], coste:"Gratuito con anuncios", datos:"La página lleva anuncios. Usa números en lugar de nombres del alumnado" },
+  { id:"classroomtoolsnow", rev:"2026-12-30", s:"docente", cat:"gestion", st:"nueva", n:"Classroom Tools Now", url:"https://classroomtoolsnow.com/",
+    p:"Agenda visual, temporizadores, grupos al azar y medidor de ruido para proyectar, sin cuenta ni anuncios.",
+    i:["Proyectar los pasos de la actividad","Formar grupos al azar","Controlar el ruido del aula"], coste:"Gratuito", datos:"Usa números de lista o apodos en lugar de nombres y deja apagada la analítica opcional. La web está en inglés" },
   { id:"fastboard", rev:"2026-12-15", s:"docente", cat:"gestion", st:"vigente", n:"Fastboard", url:"https://fastboard.io",
     p:"Pizarra en línea para dibujar a la vez con el alumnado, sin registrarse.",
     i:["Explicar sobre un mapa o un esquema","Pizarra compartida en clase","Dibujar a la vez en grupo"],
@@ -1054,6 +1057,7 @@ const TOOLS = [
     d:"Web del INTEF con recursos para proteger a los menores en internet, para docentes, familias y alumnado." },
 ];
 const RECIENTES = [
+  { id:"classroomtoolsnow", txt:"Los pasos de la clase, proyectados y sin cuenta.", q:["agenda visual", "pasos de la actividad", "grupos al azar"] },
   { id:"aventuraaprender", txt:"Guías y vídeos del INTEF para hacer proyectos en grupo.", q:["guías de proyectos", "ciencia ciudadana", "memoria democrática"] },
   { id:"caligrafia", txt:"Planas de caligrafía con el texto que quieras.", q:["caligrafía", "letra punteada", "pauta Montessori"] },
   { id:"wheelofnames", txt:"Una ruleta para sortear turnos, temas o preguntas.", q:["ruleta", "elegir al azar", "sortear turnos"] },
@@ -1064,8 +1068,7 @@ const RECIENTES = [
   { id:"cryptpad", txt:"Documentos en grupo con un enlace, cifrados y sin cuenta.", q:["documento compartido", "trabajo en grupo", "hoja de cálculo compartida"] },
   { id:"directo", txt:"Votaciones, nubes de palabras y muros, sin cuenta.", q:["ticket de salida", "nube de palabras", "votación rápida", "muro de notas"] },
   { id:"vlc", txt:"Pon en clase cualquier vídeo o audio, sin anuncios.", q:["reproductor de vídeo", "vídeo con subtítulos", "reproductor de audio"] },
-  { id:"libreoffice", txt:"Textos, hojas de cálculo y presentaciones, gratis y sin cuenta.", q:["procesador de textos", "hoja de cálculo", "paquete de oficina"] },
-  { id:"jspaint", txt:"El Paint de siempre, en el navegador.", q:["dibujar en el ordenador", "dibujo digital", "ilustrar un cuento"] }
+  { id:"libreoffice", txt:"Textos, hojas de cálculo y presentaciones, gratis y sin cuenta.", q:["procesador de textos", "hoja de cálculo", "paquete de oficina"] }
 ];
 const CHANGES = [
   { n:"SnatchBot", what:"Su web no responde desde noviembre de 2026 y su dominio está suspendido. No consta aviso de cierre.", alt:"Crear un asistente con Gemini, con la cuenta del centro" },
