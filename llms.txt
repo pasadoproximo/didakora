@@ -2,7 +2,7 @@
 
 > Catálogo de herramientas digitales para docentes de Infantil, Primaria, Secundaria y Bachillerato en España. Cada ficha explica qué es la herramienta, para qué sirve en clase, en qué dispositivos funciona, si pide cuenta y la edad mínima cuando sus condiciones la indican. La hace Jorge Delgado Aguilera, profesor de Geografía e Historia y diseñador de materiales educativos digitales. Un equipo de agentes de IA le propone cambios y él los comprueba antes de publicarlos.
 
-Herramientas: 267. Última revisión: diciembre de 2026.
+Herramientas: 268. Última revisión: diciembre de 2026.
 
 ## Páginas principales
 
@@ -256,6 +256,7 @@ Pensamiento computacional, programación por bloques y diseño en 3D.
 - [MIT App Inventor](https://didakora.es/appinventor/): MIT App Inventor permite crear aplicaciones para móviles Android e iPhone programando con bloques.
 - [Thunkable](https://didakora.es/thunkable/): Thunkable sirve para crear aplicaciones para iOS, Android y web sin escribir código.
 - [Delightex Edu](https://didakora.es/cospaces/): Delightex Edu (antes CoSpaces Edu) permite crear mundos en 3D, realidad virtual y realidad aumentada y programar lo que ocurre en ellos con bloques.
+- [Open Roberta Lab](https://didakora.es/openroberta/): Open Roberta Lab es una web para programar robots encajando bloques.
 - [CoppeliaSim](https://didakora.es/coppelia/): CoppeliaSim es un simulador de robótica profesional.
 - [MakeCode micro:bit](https://didakora.es/makecode/): MakeCode es el editor de Microsoft para programar la placa micro:bit.
 - [OleCode](https://didakora.es/olecode/): OleCode es el editor de programación por bloques de Olesur, la web de recursos gratuitos de Juan Carlos Sarmiento.

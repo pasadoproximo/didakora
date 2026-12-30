@@ -533,6 +533,10 @@ const TOOLS = [
     a:"Crea mundos 3D y de realidad virtual o aumentada y los programa con bloques.",
     i:["Recrear un espacio histórico en 3D","Museo virtual del alumnado","Escena interactiva"],
     c:"Toda la etapa", disp:"Uno por alumno o pareja", cta:"Código de clase" },
+  { id:"openroberta", rev:"2026-12-30", s:"aula", cat:"cienc", st:"nueva", n:"Open Roberta Lab", url:"https://lab.open-roberta.org/",
+    a:"Programa robots con bloques y pruébalos en el simulador del navegador, sin tener ninguno.",
+    i:["Seguir una línea negra con el sensor de color","Parar el robot antes de chocar","Pasar el mismo programa a un robot LEGO o mBot"],
+    c:"Tercer ciclo de Primaria y ESO", disp:"Un ordenador por pareja", cta:"No necesita", coste:"Gratuito y libre", datos:"Úsalo sin registro. La guía del INTEF lo da en verde solo así" },
   { id:"coppelia", rev:"2026-12-14", s:"aula", cat:"cienc", st:"vigente", n:"CoppeliaSim", url:"https://www.coppeliarobotics.com",
     a:"Simula robots y brazos robóticos y los programa en Python o Lua.",
     i:["Robótica sin robot físico","Programar un brazo articulado","Bachillerato tecnológico"],
@@ -1057,6 +1061,7 @@ const TOOLS = [
     d:"Web del INTEF con recursos para proteger a los menores en internet, para docentes, familias y alumnado." },
 ];
 const RECIENTES = [
+  { id:"openroberta", txt:"Robots que se programan con bloques, aunque no tengas ninguno.", q:["robótica", "programar un robot", "simulador de robots"] },
   { id:"classroomtoolsnow", txt:"Los pasos de la clase, proyectados y sin cuenta.", q:["agenda visual", "pasos de la actividad", "grupos al azar"] },
   { id:"aventuraaprender", txt:"Guías y vídeos del INTEF para hacer proyectos en grupo.", q:["guías de proyectos", "ciencia ciudadana", "memoria democrática"] },
   { id:"caligrafia", txt:"Planas de caligrafía con el texto que quieras.", q:["caligrafía", "letra punteada", "pauta Montessori"] },
@@ -1067,8 +1072,7 @@ const RECIENTES = [
   { id:"labplot", txt:"Gráficas de laboratorio con su recta o su curva de ajuste.", q:["gráfica de datos", "ajustar una curva", "recta de regresión"] },
   { id:"cryptpad", txt:"Documentos en grupo con un enlace, cifrados y sin cuenta.", q:["documento compartido", "trabajo en grupo", "hoja de cálculo compartida"] },
   { id:"directo", txt:"Votaciones, nubes de palabras y muros, sin cuenta.", q:["ticket de salida", "nube de palabras", "votación rápida", "muro de notas"] },
-  { id:"vlc", txt:"Pon en clase cualquier vídeo o audio, sin anuncios.", q:["reproductor de vídeo", "vídeo con subtítulos", "reproductor de audio"] },
-  { id:"libreoffice", txt:"Textos, hojas de cálculo y presentaciones, gratis y sin cuenta.", q:["procesador de textos", "hoja de cálculo", "paquete de oficina"] }
+  { id:"vlc", txt:"Pon en clase cualquier vídeo o audio, sin anuncios.", q:["reproductor de vídeo", "vídeo con subtítulos", "reproductor de audio"] }
 ];
 const CHANGES = [
   { n:"SnatchBot", what:"Su web no responde desde noviembre de 2026 y su dominio está suspendido. No consta aviso de cierre.", alt:"Crear un asistente con Gemini, con la cuenta del centro" },
