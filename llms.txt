@@ -366,6 +366,7 @@ Situaciones de aprendizaje, formación, imágenes y recursos abiertos.
 
 ## Actualidad
 
+- [Claude Code para docentes que no programan](https://didakora.es/actualidad/claude-code-para-docentes/): Qué es Claude Code y cómo lo usa un docente que no programa. Abrirlo en una carpeta, encargos para clase, skills y qué datos no enseñarle. (publicado el 31 de diciembre de 2026)
 - [Cómo usar SDAconIA para tu situación de aprendizaje](https://didakora.es/actualidad/sdaconia-situacion-aprendizaje-ia/): Cómo usar SDAconIA, la herramienta de la Junta de Andalucía para crear una situación de aprendizaje con IA. Pasos, prompts y qué revisar. (actualizado el 31 de diciembre de 2026)
 - [Qué es Blooket y cómo jugar en clase](https://didakora.es/actualidad/que-es-blooket-como-jugar-clase/): Qué es Blooket, si es gratis y cómo se juega en clase. Cinco modos de juego, los pasos para la primera partida y qué datos pide al alumnado. (publicado el 21 de diciembre de 2026)
 - [Para qué sirve Microsoft Loop en clase](https://didakora.es/actualidad/microsoft-loop-para-que-sirve-clase/): Para qué sirve Microsoft Loop en clase. Qué son sus componentes, páginas y áreas de trabajo, qué necesita tu centro y cómo usarlo con el alumnado. (publicado el 18 de diciembre de 2026)

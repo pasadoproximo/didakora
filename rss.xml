@@ -6,7 +6,16 @@
   <atom:link href="https://didakora.es/rss.xml" rel="self" type="application/rss+xml"/>
   <description>Noticias de educación digital para docentes: herramientas, IA, recomendaciones oficiales e ideas para clase.</description>
   <language>es-ES</language>
-  <lastBuildDate>Tue, 29 Dec 2026 00:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 00:00:00 +0000</lastBuildDate>
+  <item>
+   <title>Claude Code para docentes que no programan.</title>
+   <link>https://didakora.es/actualidad/claude-code-para-docentes/</link>
+   <guid isPermaLink="true">https://didakora.es/actualidad/claude-code-para-docentes/</guid>
+   <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+   <description>Claude Code trabaja con los archivos de tu ordenador y crea pequeñas webs para clase. Te contamos para qué sirve a un docente, cómo empezar y qué no debes dejarle ver.</description>
+   <author>jorgedelagui@gmail.com (Jorge Delgado Aguilera)</author>
+   <category>IA</category>
+  </item>
   <item>
    <title>Cómo usar SDAconIA para tu situación de aprendizaje.</title>
    <link>https://didakora.es/actualidad/sdaconia-situacion-aprendizaje-ia/</link>

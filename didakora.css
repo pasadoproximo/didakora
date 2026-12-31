@@ -270,7 +270,7 @@ a.tag:hover{background:var(--coral3)}
 .pa-caja{border-radius:24px;padding:28px 30px}
 .t-cielo{background:var(--sky)}.t-coral{background:var(--coral2)}.t-hielo{background:var(--ice)}
 .pa-caja + .pa-caja{margin-top:20px}
-.pa-dest > p:first-of-type{font-size:1.05em}
+.pa-dest > p:first-of-type{font-size:1.05em}.pa-dest .pa-img{margin-top:24px}
 .pa-of{border-left:4px solid var(--sky);padding:8px 0 10px 26px}
 .pa-of.pa-caja{border-left:0;padding-left:30px}
 .pa-lista{list-style:none;padding:0;margin-top:18px;display:grid;counter-reset:pa}
