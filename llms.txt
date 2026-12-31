@@ -1,6 +1,6 @@
 # Didákora
 
-> Catálogo de herramientas digitales para docentes de Infantil, Primaria, Secundaria y Bachillerato en España. Cada ficha explica qué es la herramienta, para qué sirve en clase, en qué dispositivos funciona, si pide cuenta y la edad mínima cuando sus condiciones la indican. La hace Jorge Delgado Aguilera, profesor de Geografía e Historia y diseñador de materiales educativos digitales. Un equipo de agentes de IA le propone cambios y él los comprueba antes de publicarlos.
+> Web gratuita para docentes de Infantil, Primaria, Secundaria y Bachillerato en España, con herramientas digitales explicadas, sesiones listas para clase y cursos cortos. Cada ficha explica qué es la herramienta, para qué sirve en clase, en qué dispositivos funciona, si pide cuenta y la edad mínima cuando sus condiciones la indican. La hace Jorge Delgado Aguilera, profesor de Geografía e Historia y diseñador de materiales educativos digitales. Un equipo de agentes de IA le propone cambios y él los comprueba antes de publicarlos.
 
 Herramientas: 268. Última revisión: diciembre de 2026.
 
@@ -15,6 +15,13 @@ Herramientas: 268. Última revisión: diciembre de 2026.
 - [Comparar herramientas](https://didakora.es/comparar/): dos o tres herramientas lado a lado, con lo que cambia entre ellas
 - [Alternativas](https://didakora.es/alternativas/): qué usar en lugar de una herramienta y cuándo conviene cada una
 - [Colecciones](https://didakora.es/colecciones/): herramientas agrupadas por situaciones de clase
+
+## Cursos
+
+- [¿Puedo usar esta app en clase?](https://didakora.es/cursos/puedo-usar-esta-app/): Curso gratuito para docentes: aprende a ver si una app trata datos de tu alumnado, qué color le da el INTEF y qué hacer con ella. Dura 10 minutos.
+- [Diseña tu situación de aprendizaje con IA](https://didakora.es/cursos/situacion-de-aprendizaje-con-ia/): Curso gratuito para docentes: decide el criterio, el reto y el producto, escribe el prompt y revisa la situación de aprendizaje que te da la IA. Dura 12 minutos.
+- [Crea un escape room con Genially](https://didakora.es/cursos/escape-room-con-genially/): Curso gratuito para docentes: juega un escape room, aprende cómo está hecho y monta el tuyo con el plan gratuito de Genially. Dura 10 minutos.
+- [Crea agentes de IA para tus clases](https://didakora.es/cursos/agentes-de-ia/): Curso gratuito para docentes: qué es un agente de IA, cómo montar dos que se reparten el trabajo y qué peligros tiene. Con sus fuentes. Dura 25 minutos.
 
 ## Colecciones
 
