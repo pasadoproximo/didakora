@@ -10,6 +10,7 @@ Herramientas: 268. Última revisión: diciembre de 2026.
 - [Elige tu sesión](https://didakora.es/sesion/): sesiones completas por etapa, dispositivos y materia, con minutos, preparación y plan sin wifi
 - [Sobre mí](https://didakora.es/sobre-mi/): quién hace Didákora y cómo se revisa
 - [Portfolio de Jorge Delgado Aguilera](https://pasadoproximo.github.io/)
+- [Cursos](https://didakora.es/cursos/): cursos cortos y gratuitos para docentes, sin registro
 - [Actualidad](https://didakora.es/actualidad/): noticias de educación digital para docentes
 - [Comparar herramientas](https://didakora.es/comparar/): dos o tres herramientas lado a lado, con lo que cambia entre ellas
 - [Alternativas](https://didakora.es/alternativas/): qué usar en lugar de una herramienta y cuándo conviene cada una
